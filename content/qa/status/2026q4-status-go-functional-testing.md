@@ -77,3 +77,5 @@ Select concrete scenarios from the existing backlog and issues found during desk
 - [test(functional): cover thread section unread and thread URL RPC](https://github.com/status-im/status-go/pull/8083)
 - [test(functional): cover community membership gated by SNT and an admin token](https://github.com/status-im/status-go/pull/8081)
 - [test(functional): extend keycard tests coverage](https://github.com/status-im/status-go/pull/8062)
+- [status-im/status-go#8112](https://github.com/status-im/status-go/pull/8112) test(functional): keep the full root text when a thread name is not present
+- [status-im/status-go#8107](https://github.com/status-im/status-go/pull/8107) test(functional): extend wakuext thread coverage for permissions, follow, and section unread

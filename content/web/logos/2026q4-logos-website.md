@@ -94,6 +94,25 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [perf(web): fail stalled media downloads fast](https://github.com/logos-co/logos-web/pull/332)
 - [docs(funnel): keep admin-acid details to the api contract](https://github.com/logos-co/logos-web/pull/333)
 - [fix(web): Railgun button arrow consistency](https://github.com/logos-co/logos-web/pull/337)
+- Restored `cms-press.logos.co`, the article publishing backend.
+- [logos-co/logos-web#342](https://github.com/logos-co/logos-web/pull/342) Fix Markdown front matter parsing
+- [logos-co/logos-web#343](https://github.com/logos-co/logos-web/pull/343) Sanitise media rich text
+- [logos-co/logos-web#377](https://github.com/logos-co/logos-web/pull/377) fix(web): build media calendars from event snapshots
+- [logos-co/logos-web#378](https://github.com/logos-co/logos-web/pull/378) chore(web): refresh published press backup snapshot
+- [logos-co/logos-web#380](https://github.com/logos-co/logos-web/pull/380) feat(web): highlight syntax in media code blocks
+- [logos-co/logos-web#376](https://github.com/logos-co/logos-web/pull/376) fix(web): correct propose a circle button spelling
+- [logos-co/logos-web#346](https://github.com/logos-co/logos-web/pull/346) docs(repo): sync docs with develop (up to adc41b5)
+- [logos-co/logos-web#356](https://github.com/logos-co/logos-web/pull/356) docs(repo): sync docs with develop (up to 4e015f4)
+- [logos-co/logos-web#345](https://github.com/logos-co/logos-web/pull/345) chore(analytics): move umami to analytic.logos.co
+- [logos-co/logos-web#375](https://github.com/logos-co/logos-web/issues/375) feat: author press articles in the Logos CMS (index)
+- [logos-co/logos-web#352](https://github.com/logos-co/logos-web/pull/352) fix(cms): restrict credentialed requests to the CMS origin
+- [logos-co/logos-web#364](https://github.com/logos-co/logos-web/pull/364) fix(cms): require a session to read content and hide health details
+- [logos-co/logos-web#351](https://github.com/logos-co/logos-web/pull/351) fix(web): restrict Strapi HTML file downloads
+- [logos-co/logos-web#361](https://github.com/logos-co/logos-web/pull/361) fix(web): harden Strapi slugs, Field Guide HTML and author data
+- [logos-co/logos-web#355](https://github.com/logos-co/logos-web/pull/355) fix(logos-crm): require a shared access token
+- [logos-co/logos-web#350](https://github.com/logos-co/logos-web/pull/350) fix(logos-demos): harden message handling and proxy limits
+- [logos-co/logos-web#363](https://github.com/logos-co/logos-web/pull/363) chore(repo): security follow-ups
+- [logos-co/logos-web#354](https://github.com/logos-co/logos-web/pull/354) fix(api): validate funnel ids and bind hCaptcha tokens
 
 ### Past Present Future: content update and migration
 
@@ -121,6 +140,9 @@ Document ownership, dependencies, and acceptance criteria before work that cross
 - Agency handover and review notes for any work requiring external creative or technical collaboration.
 - [logos-co/logos-web#194](https://github.com/logos-co/logos-web/pull/194) feat(web): add Amanda film to past-present-future
 - [logos-co/logos-web#269](https://github.com/logos-co/logos-web/pull/269) feat(web): add Nedu to Life's Choices
+- [logos-co/logos-web#344](https://github.com/logos-co/logos-web/pull/344) Add TomorrowMart to Past Present Future
+- [logos-co/logos-web#348](https://github.com/logos-co/logos-web/pull/348) Update TomorrowMart's Morocco inflation rate
+- Published [TomorrowMart](https://logos.co/past-present-future/tomorrowmart) with country/year controls, search, basket and receipt interactions, background video and social artwork.
 
 ### Logos Zine
 
@@ -152,8 +174,8 @@ Before implementation, collect the final PDF, approved copy and assets, and a de
 ### Node Program landing page
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-website:node-program-lp`
-- owner: Jinho/JulesFiliot
-- status: not started
+- owner: Jinho
+- status: in progress (90%)
 - start-date: 2026/10/01
 - end-date: 2026/10/31
 
@@ -190,6 +212,7 @@ Make the page more explanatory, expand its content, and focus it on conversion.
 - [logos-co/logos-web#238](https://github.com/logos-co/logos-web/pull/238) feat(web): renew Basecamp landing page
 - [logos-co/logos-web#253](https://github.com/logos-co/logos-web/pull/253) fix(web): use full-resolution Basecamp build screenshot
 - [logos-co/logos-web#259](https://github.com/logos-co/logos-web/pull/259) fix(web): clarify Basecamp participation copy
+- [logos-co/logos-web#347](https://github.com/logos-co/logos-web/pull/347) fix: update Basecamp node guide version label
 
 ### RFP and Lambda Prize landing page updates
 
@@ -212,6 +235,7 @@ Audit the current pages and agree a design strategy with Comms before starting t
 - [logos-co/logos-web#255](https://github.com/logos-co/logos-web/pull/255) feat(web): add developer programmes and Lambda Prize v3 pages
 - [logos-co/logos-web#279](https://github.com/logos-co/logos-web/pull/279) feat(web): refresh RFP programme page
 - [Use GitHub data across programme pages](https://github.com/logos-co/logos-web/pull/315)
+- [logos-co/logos-web#365](https://github.com/logos-co/logos-web/pull/365) fix(web): update Railgun developer programmes copy
 
 ### Parallel Societies campaign landing page
 
@@ -275,7 +299,7 @@ Design and production ownership (in-house or agency) is still to be decided. Con
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-website:ad-hoc-features`
 - owner: Jinho/JulesFiliot
-- status: done
+- status: in progress (90%)
 - start-date: 2026/10/01
 - end-date: 2026/10/20
 
@@ -312,3 +336,7 @@ Create dedicated roadmap tasks when a request grows into a substantial project.
 - [Fix the mobile RAILGUN diagram width](https://github.com/logos-co/logos-web/pull/339)
 - [fix(web): align the Muster hero logos](https://github.com/logos-co/logos-web/pull/311)
 - [fix(web): refine the Muster cover logo alignment](https://github.com/logos-co/logos-web/pull/313)
+- [logos-co/logos-web#349](https://github.com/logos-co/logos-web/pull/349) feat(web): add Field Station case study
+- [logos-co/logos-web#357](https://github.com/logos-co/logos-web/pull/357) fix(web): restore Field Station button feedback and content motion
+- [logos-co/logos-web#359](https://github.com/logos-co/logos-web/pull/359) fix(web): update Field Station OG image to 30 residents
+- Published the [Field Station case study](https://logos.co/case-studies/field-station) with a responsive project carousel and Basecamp diagram.

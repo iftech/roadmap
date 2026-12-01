@@ -121,3 +121,22 @@ Prototype an AI code analysis workflow covering:
 - [maintainRegistrations drops a Confirmed registration whose registrar left the bucket and refills it (F-467e83c0)](https://github.com/iftech/nim-libp2p/issues/3496)
 - [cbRecords turns lookup results into decoded record objects, not encoded Advertisement bytes (F-f4edee23)](https://github.com/logos-co/logos-libp2p-module/issues/129)
 - [discoStartAdvertising and discoLookup require a serviceData argument the spec signatures lack (F-458b0005)](https://github.com/logos-co/logos-libp2p-module/issues/130)
+- [iftech/bork#23](https://github.com/iftech/bork/pull/23) feat(spec): record a spec's source and check it at ship, filing and triage
+- [iftech/bork#24](https://github.com/iftech/bork/pull/24) feat(image): a base image and variants built on top of it
+- [iftech/bork#26](https://github.com/iftech/bork/pull/26) feat(audit): label refused verifiers and overloaded turns, check PRs before filing
+- [nim-libp2p service-discovery protocol QA report](https://app.notion.com/p/nim-libp2p-2-5-0-logos-libp2p-module-2-0-0-4278f96fb65c81e8b5a7f48b87e74d11)
+- [Zerokit QA report](https://app.notion.com/p/master-3ede28e6d-rln-3-1-0-4278f96fb65c81d1b183ceb5f0aaf4bc)
+- [vacp2p/zerokit#447](https://github.com/vacp2p/zerokit/issues/447) verify() returns Err(Synthesis), not Ok(false), for proof values of the wrong mode or slot count (F-d058ac14)
+- [vacp2p/zerokit#448](https://github.com/vacp2p/zerokit/issues/448) No upper bound on user_message_limit: out-of-range witness builds and proves but never verifies (F-69400794)
+- [vacp2p/zerokit#449](https://github.com/vacp2p/zerokit/issues/449) Non-bit identity_path_index entries pass build() and generate_proof() and yield an invalid proof (F-8e9d9348)
+- [vacp2p/zerokit#450](https://github.com/vacp2p/zerokit/issues/450) Proof generation holds the identity secret in a plain Vec&lt;Fr&gt; assignment and frees it unwiped (F-f3507fc6)
+- [vacp2p/zerokit#451](https://github.com/vacp2p/zerokit/issues/451) Signal x = 0 is accepted end to end, so the public proof value y equals the identity secret (F-dd469a54)
+- [vacp2p/zerokit#452](https://github.com/vacp2p/zerokit/issues/452) OptimalMerkleTree::update_hashes skips odd-aligned ancestors, so set_range leaves a stale root (F-21b0a598)
+- [vacp2p/zerokit#453](https://github.com/vacp2p/zerokit/issues/453) init_tree_with_leaves swaps a persistent PmTree for T::default(), a new temporary sled database (F-d2ac3998)
+- [vacp2p/zerokit#454](https://github.com/vacp2p/zerokit/issues/454) set_leaves_from with no leaves moves next_index on OptimalMerkleTree, not on Full or PmTree (F-ccf40960)
+- [vacp2p/zerokit#455](https://github.com/vacp2p/zerokit/issues/455) get_empty_leaves_indices reads a written-bitmap, not leaf values; PmTree answer flips on reopen (F-e10c4c1f)
+- [vacp2p/zerokit#456](https://github.com/vacp2p/zerokit/issues/456) rln::prelude omits FullMerkleTree, OptimalMerkleTree, the tree/hasher traits and error types (F-d62c7f4d)
+- [vacp2p/zerokit#457](https://github.com/vacp2p/zerokit/issues/457) OptimalMerkleTree::proof underflows its level counter on a depth-0 tree and panics (F-8a9cfe65)
+- [vacp2p/zerokit#458](https://github.com/vacp2p/zerokit/issues/458) FFI slashing functions return the recovered secret as opaque FFI_SecretFr, not a plain FFI_Fr (F-d5a673a0)
+- [vacp2p/zerokit#459](https://github.com/vacp2p/zerokit/issues/459) generateProof traps on a zkey/graph pair from different circuits instead of returning an error (F-17e8e7d1)
+- [iftech/qa-audits#48](https://github.com/iftech/qa-audits/issues/48) \[REPORT\] \[RFP-004\] Privacy-Preserving Decentralized Exchange (DEX): QA audit report (lez-programs@1cfaa5e)

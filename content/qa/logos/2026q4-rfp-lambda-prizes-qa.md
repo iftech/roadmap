@@ -20,8 +20,8 @@ Define concrete testing scope with the program and project owners as deliverable
 ### RFP deliverables QA
 
 * fully qualified name: `ift-ts:qa:logos:2026q4-rfp-lambda-prizes-qa:rfp-qa`
-* owner: TBD
-* status: not started
+* owner: Radek
+* status: in progress (50%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -35,6 +35,10 @@ Define concrete testing scope with the program and project owners as deliverable
 
 - Acceptance checklists and test reports for the RFP deliverables reviewed during Q4.
 - Tracked defects, verification results, and remaining coverage gaps.
+- [iftech/qa-audits#31](https://github.com/iftech/qa-audits/issues/31) \[REPORT\] \[RFP-019\] On-Chain TWAP Oracle: QA audit report (lez-programs@1cfaa5e)
+- [iftech/qa-audits#47](https://github.com/iftech/qa-audits/issues/47) \[REPORT\] \[RFP-013\] Reflexive Stablecoin: QA audit report (lez-programs@1cfaa5e)
+- [iftech/qa-audits#64](https://github.com/iftech/qa-audits/issues/64) \[REPORT\] \[RFP-003\] Atomic Swaps: QA audit report (lez-atomic-swaps@5cea5f4)
+- Completed audits for the TWAP oracle, reflexive stablecoin protocol, atomic swaps and RedStone oracle adaptor; RedStone findings processing remains outstanding.
 
 ### Lambda Prizes submissions QA
 

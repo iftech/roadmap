@@ -22,13 +22,13 @@ TBD
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-logos-core-consulting:consulting`
 * owner: Gabe
-* status: in progress (35%)
+* status: in progress (65%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
 #### Description
 
-TBD
+Maintain the Logos libp2p module interfaces used by Logos Core. Fix service-discovery advertisement encoding, move event delivery off the Nim event thread, and improve stream-submission error reporting, with changes recorded in module pull requests.
 
 #### Deliverables
 - [logos-co/logos-libp2p-module#119](https://github.com/logos-co/logos-libp2p-module/pull/119) chore: pin flake inputs to a commit hashes, update nim-libp2p
@@ -37,3 +37,6 @@ TBD
 - [logos-co/logos-libp2p-module#123](https://github.com/logos-co/logos-libp2p-module/pull/123) fix: close a dialed stream before releasing it
 - [logos-co/logos-libp2p-module#125](https://github.com/logos-co/logos-libp2p-module/pull/125) fix(gossipsub)!: deliver binary payloads as base64
 - [logos-co/logos-libp2p-module#124](https://github.com/logos-co/logos-libp2p-module/pull/124) fix(stream): send the read timeout to Nim
+- [logos-co/logos-libp2p-module#132](https://github.com/logos-co/logos-libp2p-module/pull/132) fix(service-disco): return encoded advertisements from lookup
+- [logos-co/logos-libp2p-module#127](https://github.com/logos-co/logos-libp2p-module/pull/127) fix(events): move event delivery off the Nim event thread
+- [logos-co/logos-libp2p-module#128](https://github.com/logos-co/logos-libp2p-module/pull/128) fix(stream): log the submit failure reason in callAsync

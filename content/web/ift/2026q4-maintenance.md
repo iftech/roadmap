@@ -53,3 +53,7 @@ Resolve shared infrastructure or tooling failures, coordinate with Infra where n
 - [fix(security): update Node to 24.22.3](https://github.com/acid-info/admin-acid.logos.co/pull/112)
 - [fix(status-js): cap decompressed share-link data size](https://github.com/status-im/status-web/pull/1372)
 - [fix(status-js): skip messages with malformed signatures](https://github.com/status-im/status-web/pull/1374)
+- Built and deployed the Freequencies website in Portuguese and English: [Commit](https://github.com/acid-info/freequencies-web/commit/d060b76e6a61df0ec22b8d397a769a6b5bd739d7), [Landing page](https://freequencies-web.vercel.app/), [English](https://freequencies-web.vercel.app/en)
+- Updated the team section and services section at [free.technology](https://free.technology/): [Commit](https://github.com/acid-info/free.technology/commit/36c3bcfb380443b7e34a0699bf208d5cb6249a2a)
+- Updated Vercel environment variables for [Keycard documentation](https://docs.keycard.tech/).
+- [logos-co/logos-docs#636](https://github.com/logos-co/logos-docs/pull/636) chore(analytics): move umami to analytic.logos.co

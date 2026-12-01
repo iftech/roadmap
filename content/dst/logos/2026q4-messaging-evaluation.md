@@ -26,7 +26,7 @@ Do this monthly, reliably, with documentation of findings.
 
 * fully qualified name: `ift-ts:dst:logos:2026q4-messaging-evaluation:regression-testing`
 * owner: Alan
-* status: in progress (25%)
+* status: in progress (50%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -53,6 +53,9 @@ and ensure they don't happen again.
     - Updated the [Logos Delivery v0.40.0-rc.1 regression report](https://app.notion.com/p/40e8f96fb65c819aa6ddd04a3a8c106a) with rc.2 and rc.3 results from 1,000-node runs.
     - Confirmed the Store connection fix in v0.40.0-rc.2 and the Edge-to-Core lightpush delivery fix in rc.3 at 1,000 nodes.
     - Ran v0.40.0-rc.2 with 60 minutes of message sending to examine where relay connection counts level off.
+    - Ran logos-delivery v0.41.0-rc.0 regression tests at 1,000 nodes and found Edge nodes stopped receiving filter-server messages after about a minute.
+    - [logos-messaging/logos-delivery#4842](https://github.com/logos-messaging/logos-delivery/issues/4842) Filter push streams leak over QUIC with nim-libp2p 2.5, Edge nodes stop receiving
+    - Confirmed the filter-stream fix in logos-delivery v0.41.0-rc.2 against v0.40.0 using 1 KB and 50 KB messages.
 
 
 ### Messaging API — General Availability

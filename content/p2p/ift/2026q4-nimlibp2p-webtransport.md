@@ -43,8 +43,8 @@ cleanup for rejected or closed sessions.
 ### libp2p Transport Integration
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-webtransport:transport`
-* owner: not assigned yet
-* status: not started
+* owner: Richard
+* status: in progress (25%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -58,6 +58,8 @@ shutdown so browser clients can use libp2p protocols over the transport.
 
 - WebTransport endpoint integrated with nim-libp2p
 - Documented endpoint and browser connection configuration
+- [litespeedtech/lsquic#735](https://github.com/litespeedtech/lsquic/pull/735) feat(http3): allow opt-in certificate selection without SNI
+- [litespeedtech/lsquic#737](https://github.com/litespeedtech/lsquic/pull/737) fix(webtransport): fix MSVC build errors
 
 
 ### Browser Interoperability

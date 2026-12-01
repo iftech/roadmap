@@ -81,12 +81,14 @@ Perform exploratory and regression testing, test new features in each release, a
 - [tests(@e2e): keycard applet 4.0 coverage](https://github.com/status-im/status-app/pull/23123)
 - [test(functional): extend keycard tests coverage](https://github.com/status-im/status-go/pull/8062)
 - Revised the Threads test plan three times for product decisions, adding five requirements.
+- [status-im/status-app#23311](https://github.com/status-im/status-app/issues/23311) \[Android\] One-to-one chat link leaves the Messages list open
+- [status-im/status-app#23334](https://github.com/status-im/status-app/pull/23334) fix(StatusSectionLayout): forward link navigation to portrait view
 
 ### Maintenance
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-mobile:maintenance`
 * owner: Magnus
-* status: in progress (25%)
+* status: in progress (50%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -108,6 +110,15 @@ Address flaky tests and assist developers with test changes in pull requests as 
 - [CI: Android e2e on GitHub Actions, follow-up after #23159](https://github.com/status-im/status-app/issues/23191)
 - [ci: run PR builds and tests on GitHub Actions](https://github.com/status-im/status-app/pull/23149)
 - Ran Android end-to-end tests on the first APK built by GitHub Actions.
+- [status-im/status-app#22808](https://github.com/status-im/status-app/pull/22808) test(e2e_appium): run the gate on the iOS simulator
+- [status-im/status-app#23396](https://github.com/status-im/status-app/pull/23396) ci: run Android e2e on label or manual dispatch
+- [status-im/status-app#19837](https://github.com/status-im/status-app/pull/19837) test(e2e-mobile): add object names to popups for test ids
+- [status-im/status-app#23038](https://github.com/status-im/status-app/pull/23038) test(e2e): expose login error, composer buttons and join button to accessibility
+- The first scheduled Android e2e nightly runs passed; a provisional BrowserStack run passed 62 tests with 2 reruns.
+- [status-im/status-app#23257](https://github.com/status-im/status-app/pull/23257) tests: e2e own driver
+- [status-im/status-app#23281](https://github.com/status-im/status-app/pull/23281) ci(e2e): run the critical desktop suite on GitHub Actions
+- [status-im/status-app#23403](https://github.com/status-im/status-app/pull/23403) ci: add AI review on ai-review label (one-week trial, off by default)
+- [status-im/status-app#23386](https://github.com/status-im/status-app/issues/23386) \[Android\] App stops responding when the browser opens under UiAutomator2
 
 ### Coverage for existing features
 

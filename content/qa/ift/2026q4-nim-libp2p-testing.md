@@ -89,7 +89,7 @@ Test GossipSub topic streams ([stack 3274](https://github.com/iftech/nim-libp2p/
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:gossipsub-byte-queues`
 * owner: Radek
-* status: in progress (50%)
+* status: in progress (75%)
 * start-date: 2026/11/03
 * end-date: 2026/12/31
 
@@ -111,7 +111,7 @@ Test GossipSub byte queues and queue limits ([PR 3255](https://github.com/iftech
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:waggle`
 * owner: Radek
-* status: not started
+* status: in progress (50%)
 * start-date: 2026/11/03
 * end-date: 2026/12/31
 
@@ -122,6 +122,16 @@ Test Waggle protocol behavior and interoperability ([stack 3352](https://github.
 #### Deliverables
 
 - PRs adding Waggle tests.
+- [iftech/nim-libp2p#3505](https://github.com/iftech/nim-libp2p/pull/3505) test(waggle): switch over QUIC and publishFanout + fix addConnection \[1\]
+- [iftech/nim-libp2p#3516](https://github.com/iftech/nim-libp2p/pull/3516) test(waggle): receiving, forwardFanout updates and publishing after received metadata \[2\]
+- [iftech/nim-libp2p#3522](https://github.com/iftech/nim-libp2p/pull/3522) test(waggle): topic and stream limits, and restarting Waggle \[3\]
+- [iftech/nim-libp2p#3542](https://github.com/iftech/nim-libp2p/pull/3542) test(waggle): received messages and inbound subscription handshakes \[4\]
+- [iftech/nim-libp2p#3562](https://github.com/iftech/nim-libp2p/pull/3562) test(waggle): direct streams, queue limits and recursive failure events \[5\]
+- [iftech/nim-libp2p#3515](https://github.com/iftech/nim-libp2p/issues/3515) waggle: unsubscribe and removeObject keep the topic state of a topic the node only publishes to, so it still counts toward maxTopics
+- [iftech/nim-libp2p#3518](https://github.com/iftech/nim-libp2p/issues/3518) waggle: over QUIC, a node that unsubscribes or restarts Waggle cannot subscribe again
+- [iftech/nim-libp2p#3530](https://github.com/iftech/nim-libp2p/issues/3530) waggle: a subscription refused by the node's own stream limit is reported as InvalidData against the subscriber
+- [iftech/nim-libp2p#3539](https://github.com/iftech/nim-libp2p/issues/3539) waggle: a subscription stream reset before its handshake is reported as InvalidData
+- [iftech/nim-libp2p#3559](https://github.com/iftech/nim-libp2p/issues/3559) waggle: a queued send returns ok(false) when the active write fails, while the peer is subscribed on another connection
 
 ### Early Negotiation and Optimistic Protocol Selection
 
