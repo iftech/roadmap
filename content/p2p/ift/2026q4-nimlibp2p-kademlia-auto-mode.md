@@ -45,9 +45,9 @@ Implementation baseline: nim-libp2p master at `5309dc87cb4b4385a4a37e4339cdeefca
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-kademlia-auto-mode:stability`
 * owner: Gabe
-* status: in progress (55%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/01
 
 #### Description
 
@@ -71,15 +71,18 @@ including loss of the last confirmed address in v2.
 - [iftech/nim-libp2p#3319](https://github.com/iftech/nim-libp2p/pull/3319) chore(kad): auto mode transition policy
 - [iftech/nim-libp2p#3389](https://github.com/iftech/nim-libp2p/pull/3389) test(kad): copy each reachability step before the polling check
 - [feat(kad): apply auto mode timing windows](https://github.com/iftech/nim-libp2p/pull/3460)
+- [iftech/nim-libp2p#3508](https://github.com/iftech/nim-libp2p/pull/3508) test(kad): auto mode timing through AutoNAT v2
+- [iftech/nim-libp2p#3507](https://github.com/iftech/nim-libp2p/pull/3507) test(kad): auto mode timing through AutoNAT v1
+- [iftech/nim-libp2p#3509](https://github.com/iftech/nim-libp2p/pull/3509) feat(kad): mode and transition metrics
 
 
 ### Fixed Modes And Service Lifecycle
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-kademlia-auto-mode:lifecycle`
 * owner: Gabe
-* status: in progress (30%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/01
 
 #### Description
 
@@ -97,3 +100,4 @@ subscriptions. Fix defects identified by these tests.
 - Fixes and regression coverage for lifecycle defects found during validation
 - [iftech/nim-libp2p#3351](https://github.com/iftech/nim-libp2p/pull/3351) fix(kad): auto mode ignores verdicts while stopped and restarts from current reachability
 - [iftech/nim-libp2p#3329](https://github.com/iftech/nim-libp2p/pull/3329) test(kad): fixed modes ignore reachability changes
+- [iftech/nim-libp2p#3503](https://github.com/iftech/nim-libp2p/pull/3503) feat(kad): stop advertising the Kad codec in client mode

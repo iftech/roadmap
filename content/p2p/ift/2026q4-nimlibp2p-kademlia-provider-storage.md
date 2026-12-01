@@ -25,7 +25,7 @@ operations, expiration, and iteration.
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-kademlia-provider-storage:interface`
 * owner: Gabe
-* status: in progress (65%)
+* status: in progress (85%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -52,7 +52,7 @@ semantics, adding other operations only where existing DHT behavior requires the
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-kademlia-provider-storage:integration`
 * owner: Gabe
-* status: in progress (60%)
+* status: in progress (75%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -69,3 +69,5 @@ expiration, and locally provided key iteration across backends.
 - Example custom backend and storage contract tests
 - [iftech/nim-libp2p#3359](https://github.com/iftech/nim-libp2p/pull/3359) feat(kad): in-memory store for provided keys
 - [iftech/nim-libp2p#3356](https://github.com/iftech/nim-libp2p/pull/3356) feat(kad): in-memory store for provider records
+- [iftech/nim-libp2p#3532](https://github.com/iftech/nim-libp2p/pull/3532) test(kad): custom store serves every storage call
+- [iftech/nim-libp2p#3535](https://github.com/iftech/nim-libp2p/pull/3535) feat(kad): store record gauges and store error counter

@@ -63,6 +63,18 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [docs(repo): sync docs with develop (up to 0b22656)](https://github.com/status-im/status-web/pull/1392)
 - [docs(repo): sync docs with develop (up to b96f885)](https://github.com/status-im/status-web/pull/1396)
 - [docs(repo): sync docs with develop (up to ca1b12a)](https://github.com/status-im/status-web/pull/1398)
+- Restored [status.network](https://status.network/) with the infra team.
+- [status-im/status-web#1405](https://github.com/status-im/status-web/pull/1405) Upgrade Next.js to 16.4.6
+- [status-im/status-web#1416](https://github.com/status-im/status-web/pull/1416) fix: restore blogs and reduce Ghost request load
+- [status-im/status-web#1407](https://github.com/status-im/status-web/pull/1407) docs(repo): sync docs with develop (up to eaaa062)
+- [status-im/status-web#1415](https://github.com/status-im/status-web/pull/1415) docs(repo): sync docs with develop (up to 494b40a)
+- [status-im/status-web#1417](https://github.com/status-im/status-web/pull/1417) docs(repo): sync docs with develop (up to 9094368)
+- [status-im/status-web#1418](https://github.com/status-im/status-web/pull/1418) docs(repo): sync docs with develop (up to 8470f22)
+- [status-im/status-web#1409](https://github.com/status-im/status-web/pull/1409) chore(analytics): move umami to analytic.status.im
+- [status-im/status-web#1411](https://github.com/status-im/status-web/pull/1411) perf(status.app): install only status.app deps on vercel
+- [status-im/status-web#1412](https://github.com/status-im/status-web/pull/1412) perf(status.app): prerender localized pages only under \[locale\]
+- [status-im/status-web#1413](https://github.com/status-im/status-web/pull/1413) perf(status.app): fail fast on unreachable Ghost during build
+- Restored the [Status blog](https://status.app/blog) and [Status Network blog](https://status.network/blog) with complete Ghost article collections, build-time indexes and pagination.
 
 ### Website revamp: UI design and copy update
 

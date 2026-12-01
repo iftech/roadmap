@@ -21,7 +21,7 @@ Build on the Q3 development track and review how Messaging, Storage, and Nimbus 
 
 * fully qualified name: `ift-ts:nim:ift:2026q4-nimble:development`
 * owner: Juan/Constantine
-* status: in progress (50%)
+* status: in progress (75%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -76,6 +76,11 @@ Add regression coverage for fixes and update usage documentation when behavior c
 - [PubGrub as default solver](https://github.com/nim-lang/nimble/pull/1941)
 - [PubGrub lazy fetches](https://github.com/nim-lang/nimble/pull/1940)
 - [Fix discovery losing a package that shares its repository with another](https://github.com/nim-lang/nimble/pull/1938)
+- [nim-lang/nimble#1949](https://github.com/nim-lang/nimble/pull/1949) Re-download a cached package that came from a different URL
+- [nim-lang/nimble#1948](https://github.com/nim-lang/nimble/pull/1948) Read namedBin in nimble dump however it is written (fixes #1946)
+- [nim-lang/nimble#1947](https://github.com/nim-lang/nimble/pull/1947) Read a package's checkout like its tags during version discovery
+- [nim-lang/nimble#1945](https://github.com/nim-lang/nimble/pull/1945) Bump 0.28.0
+- [nim-lang/nimble#1944](https://github.com/nim-lang/nimble/pull/1944) Fix develop Nim builds leaving 1.9 GB of csources next to the Nim
 
 ### CI integration review
 

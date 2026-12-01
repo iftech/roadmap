@@ -96,7 +96,7 @@ TBD
 
 * fully qualified name: `ift-ts:dst:logos:2026q4-anoncomms-evaluation:discovery-vs-discv5`
 * owner: Alberto
-* status: in progress (75%)
+* status: in progress (90%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -106,7 +106,10 @@ TBD
 #### Deliverables
 - Code:
 - Reports:
+    - [Service discovery vs discv5 report](https://app.notion.com/p/Service-discovery-vs-Discv5-4258f96fb65c80df97dec31b181a5c5e)
 - Other:
     - Implemented an experiment comparing service discovery with discv5.
     - Created an image with custom service-discovery changes for the comparison.
     - Measured both discovery processes: discv5 was faster in the normal scenario; service discovery showed unexpected connection reports and did not work in the scenario intended to favor it.
+    - Implemented separate network-wide discovery and node-to-node discovery experiments comparing discv5 with service discovery.
+    - Created new measurements and plots for the service-discovery comparison.

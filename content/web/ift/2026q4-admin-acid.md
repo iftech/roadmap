@@ -92,3 +92,18 @@ Create a dedicated roadmap task when a request grows into a substantial project.
 - [acid-info/admin-acid.logos.co#101](https://github.com/acid-info/admin-acid.logos.co/pull/101) fix(cities): fold city districts into their city
 - Tested every admin-acid feature after the security-hardening merge and confirmed readiness for production.
 - Refreshed the admin-acid tokens.
+- Restored `admin-acid.logos.co`, the newsletter and auto-reply email backend.
+- [acid-info/admin-acid.logos.co#111](https://github.com/acid-info/admin-acid.logos.co/issues/111) logos-web:  Security scan report 18 Nov. 2026
+- [acid-info/admin-acid.logos.co#114](https://github.com/acid-info/admin-acid.logos.co/pull/114) test: group suites and add pnpm test
+- [acid-info/admin-acid.logos.co#115](https://github.com/acid-info/admin-acid.logos.co/pull/115) ci: run lint, tests and integration as separate checks
+- [acid-info/admin-acid.logos.co#116](https://github.com/acid-info/admin-acid.logos.co/pull/116) ci: add nightly and weekly checks with failure issues
+- [acid-info/admin-acid.logos.co#117](https://github.com/acid-info/admin-acid.logos.co/pull/117) test: report coverage and gate changed lines
+- [acid-info/admin-acid.logos.co#120](https://github.com/acid-info/admin-acid.logos.co/pull/120) test(api): split backend suite, check auth per method and public contracts
+- [acid-info/admin-acid.logos.co#121](https://github.com/acid-info/admin-acid.logos.co/pull/121) test: cover email rendering, filters and webhook parsing
+- [acid-info/admin-acid.logos.co#122](https://github.com/acid-info/admin-acid.logos.co/pull/122) test: cover job polling and table editing hooks
+- [acid-info/admin-acid.logos.co#123](https://github.com/acid-info/admin-acid.logos.co/pull/123) test: run route handlers and database code against Postgres
+- [acid-info/admin-acid.logos.co#124](https://github.com/acid-info/admin-acid.logos.co/pull/124) test(api): collect server coverage in the nightly run
+- [acid-info/admin-acid.logos.co#125](https://github.com/acid-info/admin-acid.logos.co/pull/125) test(e2e): add nightly Playwright flows
+- [acid-info/admin-acid.logos.co#126](https://github.com/acid-info/admin-acid.logos.co/pull/126) test: add weekly flake detection and mutation testing
+- [acid-info/admin-acid.logos.co#127](https://github.com/acid-info/admin-acid.logos.co/pull/127) test: cover the newsletter queue, Ghost services and local events dispatch
+- Shipped the Admin Acid test-suite rework with separate CI checks, nightly runs and line coverage increased from 17% to 62%.

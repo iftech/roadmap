@@ -29,7 +29,7 @@ ensuring that nim-libp2p remains functional and usable for its primary users —
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-maintenance:maintenance`
 * owner: Richard/Vlado/Gabe
-* status: in progress (58%)
+* status: in progress (65%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -240,3 +240,34 @@ as issues arise during the quarter.
 - [fix: keep C++ and Rust listener handlers alive while a callback can run](https://github.com/logos-messaging/nim-ffi/pull/253)
 - [fix: build with --ic:on on Nim 2.4](https://github.com/logos-messaging/nim-ffi/pull/256)
 - [fix: a failed callback-mode ctor gives its pool slot back](https://github.com/logos-messaging/nim-ffi/pull/252)
+- [iftech/nim-libp2p#3569](https://github.com/iftech/nim-libp2p/pull/3569) refactor(address-manager): refine observed address handling
+- [iftech/nim-libp2p#3564](https://github.com/iftech/nim-libp2p/pull/3564) fix(dcutr): restrict hole punching to relayed peers
+- [iftech/nim-libp2p#3570](https://github.com/iftech/nim-libp2p/pull/3570) perf(pubsub): skip message ID generation for unsubscribed topics
+- [iftech/nim-libp2p#3566](https://github.com/iftech/nim-libp2p/pull/3566) fix(rendezvous): bound registration storage
+- [iftech/nim-libp2p#3571](https://github.com/iftech/nim-libp2p/pull/3571) perf(gossipsub): avoid copying backoff tables
+- [iftech/nim-libp2p#3572](https://github.com/iftech/nim-libp2p/pull/3572) fix(multistream): bound optimistic close wait
+- [iftech/nim-libp2p#3565](https://github.com/iftech/nim-libp2p/pull/3565) fix(muxers): reset streams after handler returns
+- [iftech/nim-libp2p#3563](https://github.com/iftech/nim-libp2p/pull/3563) fix(multiaddress): cap address length and component count
+- [iftech/nim-libp2p#3541](https://github.com/iftech/nim-libp2p/pull/3541) perf(gossipsub): avoid full queue scans when cancelling relays
+- [iftech/nim-libp2p#3543](https://github.com/iftech/nim-libp2p/pull/3543) fix(waggle): reclaim unused topic capacity and reserve subscriptions
+- [iftech/nim-libp2p#3538](https://github.com/iftech/nim-libp2p/pull/3538) chore: make internal state private and reach it from tests via privateAccess
+- [iftech/nim-libp2p#3519](https://github.com/iftech/nim-libp2p/pull/3519) fix(nameresolving): support large DNS responses with TCP fallback
+- [iftech/nim-libp2p#3520](https://github.com/iftech/nim-libp2p/pull/3520) docs(protocol): clarify incoming handler stream ownership
+- Confirmed that nim-lsquic supports post-quantum key exchanges.
+- [iftech/nim-libp2p#3513](https://github.com/iftech/nim-libp2p/pull/3513) fix(pubsub): stop retries for peers without pubsub support
+- [iftech/nim-libp2p#3514](https://github.com/iftech/nim-libp2p/pull/3514) fix(multistream): expose optimistic protocol before acknowledgement
+- [iftech/nim-libp2p#3506](https://github.com/iftech/nim-libp2p/pull/3506) chore: add Anthropic OSS Scanner configuration
+- [logos-co/nim-libp2p-mix#99](https://github.com/logos-co/nim-libp2p-mix/pull/99) chore(deps): bump nim-libp2p to v2.5.0
+- [logos-messaging/logos-delivery#4828](https://github.com/logos-messaging/logos-delivery/pull/4828) chore(deps): remove JWT and finish libp2p 2.5 test updates
+- [iftech/nim-libp2p#3568](https://github.com/iftech/nim-libp2p/pull/3568) chore: IpAddress type usage cleanups
+- [iftech/nim-libp2p#3567](https://github.com/iftech/nim-libp2p/pull/3567) docs(readme): modules section update
+- [iftech/nim-libp2p#3497](https://github.com/iftech/nim-libp2p/pull/3497) test: add shared cancellation wait helper
+- [iftech/nim-libp2p#3561](https://github.com/iftech/nim-libp2p/pull/3561) feat(cbind): separate tcp and quic transport flags
+- [iftech/nim-libp2p#3510](https://github.com/iftech/nim-libp2p/pull/3510) fix(cbind): release resets a dialed stream
+- [iftech/nim-libp2p#3540](https://github.com/iftech/nim-libp2p/pull/3540) fix(service-discovery): close outbound mplex streams after reply
+- [iftech/nim-libp2p#3533](https://github.com/iftech/nim-libp2p/pull/3533) test(kad): per-peer cap without network
+- [iftech/nim-libp2p#3500](https://github.com/iftech/nim-libp2p/pull/3500) refactor(utils): extract BlockingPool from SystemResolver
+- [iftech/nim-libp2p#3501](https://github.com/iftech/nim-libp2p/pull/3501) fix(service-disco): read limit must fit F_return ads
+- [iftech/nim-libp2p#3504](https://github.com/iftech/nim-libp2p/pull/3504) fix(relay): RelayClient serves v1 hop only when circuitRelayV1 is set
+- [iftech/nim-libp2p#3502](https://github.com/iftech/nim-libp2p/pull/3502) fix(relay): let a reservation holder refresh on a full relay
+- [iftech/nim-libp2p#3499](https://github.com/iftech/nim-libp2p/pull/3499) fix(service-disco): keep the full waiting time as the registrar lower limit

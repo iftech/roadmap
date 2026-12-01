@@ -23,7 +23,7 @@ Continue Windows performance testing. macOS and Linux performance work remains t
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-desktop:release-testing`
 * owner: Nastya
-* status: in progress (25%)
+* status: in progress (50%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -47,12 +47,15 @@ Report bugs and release risks and verify fixes with the Status team.
 - [status-im/status-app#23055](https://github.com/status-im/status-app/issues/23055) Wrong password / wrong PIN validation is gone
 - [status-im/status-app#23047](https://github.com/status-im/status-app/issues/23047) Wallet settings main view is blank after opening it from Profile (flaky)
 - [status-im/status-app#23046](https://github.com/status-im/status-app/issues/23046) Send message button does nothing if emoji conversion throws an error
+- [status-im/status-app#23392](https://github.com/status-im/status-app/issues/23392) \[SWAPs\] Migrate to Quote v3 Relay endpoints
+- [status-im/status-app#23358](https://github.com/status-im/status-app/pull/23358) fix(threads): back from main-pane thread uses correct parent chat id
+- [status-im/status-app#23225](https://github.com/status-im/status-app/issues/23225) Threads: Replies tab stays disabled after a thread reply
 
 ### Maintenance
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-desktop:maintenance`
 * owner: Nastya
-* status: in progress (25%)
+* status: in progress (50%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -86,6 +89,15 @@ Assist developers with test changes in pull requests.
 - [status-im/status-app#23084](https://github.com/status-im/status-app/pull/23084) fix(e2e): unlock Secret Service for linux tests
 - [status-im/status-app#23058](https://github.com/status-im/status-app/issues/23058) Keycard: Move profile to Keycard blocked — Stay logged in credential delete fails (Secret Service unavailable)
 - [chore(@e2e): migrate tests to Squish 9.3](https://github.com/status-im/status-app/pull/23148)
+- [status-im/status-app#23391](https://github.com/status-im/status-app/pull/23391) chore(@e2e): inspector colors and Relay bridge direction
+- [status-im/status-app#23357](https://github.com/status-im/status-app/pull/23357) ci: add nightly jobs for e2e
+- [status-im/status-app#23353](https://github.com/status-im/status-app/pull/23353) ci: make linux required
+- [status-im/status-app#23281](https://github.com/status-im/status-app/pull/23281) ci(e2e): run the critical desktop suite on GitHub Actions
+- [status-im/status-app#23275](https://github.com/status-im/status-app/pull/23275) fix(@e2e): scroll by a fixed step instead of the clipped global offset
+- [status-im/status-app#23257](https://github.com/status-im/status-app/pull/23257) tests: e2e own driver
+- [status-im/status-app#23248](https://github.com/status-im/status-app/pull/23248) test(e2e): run the desktop suite without Squish
+- [status-im/status-app#23247](https://github.com/status-im/status-app/pull/23247) fix(e2e): wait for the browser start page before typing an address
+- [status-im/status-app#23363](https://github.com/status-im/status-app/issues/23363) \[QA - Desktop\] Open with: what to test in 2.40
 
 ### Performance tests for desktop application on Windows
 
@@ -139,6 +151,8 @@ Choose scenarios as feature scope and the automation backlog are clarified with 
 - [fix(communities): keep file URI for banner crop JSON paths](https://github.com/status-im/status-app/pull/23114)
 - [tests(@e2e): add tests to cover save password feature](https://github.com/status-im/status-app/pull/23126)
 - [tests(@e2e): keycard applet 4.0 coverage](https://github.com/status-im/status-app/pull/23123)
+- [status-im/status-app#23298](https://github.com/status-im/status-app/pull/23298) test(@qml): display zoom confirmation when restart is unsupported
+- [status-im/status-app#22895](https://github.com/status-im/status-app/pull/22895) tests(@e2e): tests for threads
 
 ### Performance tests for desktop application on Mac
 

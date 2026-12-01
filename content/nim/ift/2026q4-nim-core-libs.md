@@ -72,9 +72,9 @@ Triage issues, address regressions and compatibility problems, support downstrea
 
 * fully qualified name: `ift-ts:nim:ift:2026q4-nim-core-libs:nimlangserver`
 * owner: Juan/Esteban/Constantine
-* status: in progress (90%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/01
 
 #### Description
 
@@ -160,6 +160,13 @@ Use the nim-web3 approach as the model for the LSP implementation:
 - [Update binaries workflow `macos-15`](https://github.com/nim-lang/langserver/pull/535)
 - [Remove `%*` JsonNode conversions](https://github.com/nim-lang/langserver/pull/534)
 - [Bump to v1.18.0](https://github.com/nim-lang/langserver/pull/532)
+- [nim-lang/langserver#548](https://github.com/nim-lang/langserver/pull/548) Avoid starting nimsuggest on open file notification
+- [nim-lang/langserver#546](https://github.com/nim-lang/langserver/pull/546) Ensure nimsuggest stops when marked failed
+- [nim-lang/langserver#544](https://github.com/nim-lang/langserver/pull/544) `protocol/types`: add regression tests
+- [nim-lang/langserver#543](https://github.com/nim-lang/langserver/pull/543) Follow LSP spec types
+- [nim-lang/langserver#542](https://github.com/nim-lang/langserver/pull/542) `protocol/types`: use plain objects with `extends` instead of ref's
+- [status-im/nim-chronos#741](https://github.com/status-im/nim-chronos/pull/741) Fix `POSIX_SPAWN` flags &amp; avoid inheriting `SIG_IGN` in spawned processes
+- [nim-lang/Nim#26798](https://github.com/nim-lang/Nim/pull/26798) `getTypeImpl`: copy field and parameter name nodes
 
 ### Nimlangserver and nimsuggest support for IFT projects
 
@@ -184,8 +191,8 @@ Validate fixes against each project's real codebase and workflows.
 ### Nim 2.4.x upgrades for IFT projects
 
 * fully qualified name: `ift-ts:nim:ift:2026q4-nim-core-libs:nim-2-4-upgrades`
-* owner: TBD
-* status: not started
+* owner: Esteban
+* status: in progress (25%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -200,6 +207,8 @@ Aim to benefit from incremental compilation and other applicable Nimony-related 
 - PRs upgrading the selected IFT projects and their CI toolchains to Nim 2.4.x.
 - Compatibility fixes and passing build and test results for each upgraded project.
 - Validation of available incremental-compilation and related toolchain improvements, with adoption notes for downstream teams.
+- [status-im/nimbus-eth2#9483](https://github.com/status-im/nimbus-eth2/pull/9483) Fix `LightClientManager` stop function
+- [nim-lang/Nim#26828](https://github.com/nim-lang/Nim/pull/26828) IC: fields of a generic instance from another module lose their line info
 
 ### Nim lint
 
@@ -233,3 +242,9 @@ Provide initial rules for IFT projects, such as flagging `asyncSpawn`, with seve
 - [feat: Linting: Check that all logged types have `formatIt` implemented or call `shortLog`](https://github.com/iftech/nim-libp2p/issues/3366)
 - Released Nim Lint 1.1.0.
 - Added linting to Nim Lint itself.
+- Released [Nim Lint 1.1.1](https://github.com/iftech/nim-lint/blob/develop/changelog.md#111-november-25-2026).
+- [iftech/nim-libp2p#3548](https://github.com/iftech/nim-libp2p/pull/3548) ci(lint): check implicit result usage
+- [iftech/nim-libp2p#3474](https://github.com/iftech/nim-libp2p/pull/3474) feat: formatIt and shortLog linter
+- [iftech/nim-libp2p#3556](https://github.com/iftech/nim-libp2p/pull/3556) ci(lint): avoid crashing on empty chronicles messages
+- [iftech/nim-libp2p#3555](https://github.com/iftech/nim-libp2p/pull/3555) ci(lint): enforce source license headers
+- [iftech/nim-libp2p#3554](https://github.com/iftech/nim-libp2p/pull/3554) ci(lint): require issue references in T&#79;DO comments

@@ -93,9 +93,9 @@ Re-run the complete static-export path with production-equivalent content access
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:production-deployment`
 - owner: Jinho
-- status: not started
+- status: done
 - start-date: 2026/10/12
-- end-date: 2026/10/30
+- end-date: 2026/12/01
 
 #### Description
 
@@ -111,6 +111,9 @@ Merge and deploy the migration only after the credentialed Jenkins build succeed
 - Representative article and podcast URLs returning 200 with the correct content, canonical, metadata, and structured data.
 - Media search, RSS and Atom feeds, sitemap, generated images, discussion, and podcast playback verified in production.
 - A recorded rollback point and named owner for launch-day issues.
+- [logos-co/logos-web#358](https://github.com/logos-co/logos-web/pull/358) feat(web): prepare Nomos and Codex media migration
+- [logos-co/logos-web#379](https://github.com/logos-co/logos-web/pull/379) chore(web): complete Nomos and Codex CMS handover
+- Imported 87 Nomos and Codex articles with 256 assets into Strapi and completed the handover of 41 Nomos and 46 Codex articles, including repaired links and footnotes.
 
 ### Cut over blog.logos.co redirects and feeds
 

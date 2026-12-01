@@ -41,6 +41,12 @@ records so discovery follows the current local network.
 - Record validation, address processing, and expiration
 - Tests for shutdown, network changes, and stale records
 - [chore(mdns): add socketoptions](https://github.com/iftech/nim-libp2p/pull/3452)
+- [iftech/nim-libp2p#3547](https://github.com/iftech/nim-libp2p/pull/3547) test(mdns): cosmetics
+- [iftech/nim-libp2p#3527](https://github.com/iftech/nim-libp2p/pull/3527) fix(mdns): rate limit multicast responses per interface
+- [iftech/nim-libp2p#3526](https://github.com/iftech/nim-libp2p/pull/3526) fix(mdns): multicast across interfaces and reply through ingress sockets
+- [iftech/nim-libp2p#3525](https://github.com/iftech/nim-libp2p/pull/3525) refactor(mdns): add interface binding primitives and indexed source matching
+- [iftech/nim-libp2p#3524](https://github.com/iftech/nim-libp2p/pull/3524) test(mdns): extract shared address fixtures
+- [iftech/nim-libp2p#3517](https://github.com/iftech/nim-libp2p/pull/3517) test(mdns): enable multicast tests on macOS
 
 
 ### Peerstore And Connection Policy
@@ -67,10 +73,10 @@ connection policy so applications decide whether to dial discovered peers.
 ### Cross-Implementation Interoperability
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-mdns:interop`
-* owner: not assigned yet
-* status: not started
+* owner: Vlado
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/01
 
 #### Description
 
@@ -81,3 +87,4 @@ implementations, including address updates and record expiration.
 
 - Reproducible cross-implementation mDNS tests
 - Interoperability results for discovery, address updates, and expiration
+- [iftech/nim-libp2p#3528](https://github.com/iftech/nim-libp2p/pull/3528) test(mdns): interop with rust peer

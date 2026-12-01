@@ -58,8 +58,11 @@ Should be made general when possible.
     - [Publish a run's logs, whole-run node metrics and specs to the dashboard](https://github.com/iftech/10ksim/pull/462)
     - [Dashboard: fail on datasets without rows, guard clears](https://github.com/iftech/10ksim/pull/459)
     - [Dashboard manifests: match what runs, dev Mongo to ClusterIP](https://github.com/iftech/10ksim/pull/460)
+    - [iftech/10ksim#464](https://github.com/iftech/10ksim/pull/464) Remove unreferenced modules, fixtures and dependencies
+    - [iftech/10ksim#466](https://github.com/iftech/10ksim/pull/466) Remove tests that restate the code
 - Reports:
 - Other:
     - Added an interactive message-propagation view for nim-libp2p runs.
     - Deployed the updated DST dashboard backend with storage and retrieval of run metrics, logs and deployment specifications.
     - Moved lab system-service deployments to the main branch of vaclab-2.
+    - Built a local DST dashboard run-page demo using a v2.5.0 run, with a run summary, standard charts and message propagation.
