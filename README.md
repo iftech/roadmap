@@ -16,7 +16,7 @@ If there is information you'd like to see included that isn't here, create and i
 
 [CI builds](https://ci.infra.status.im/job/website/job/roadmap.vac.dev/) `master` and pushes to `gh-pages` branch, which is hosted at <https://roadmap.vac.dev/>.
 
-The hosting is done using [Caddy server with Git plugin for handling GitHub webhooks](https://github.com/status-im/infra-sites/blob/master/ansible/roles/caddy-git).
+The site is temporarily hosted on Vercel.
 
 Information about deployed build can be also found in `/build.json` available on the website.
 
