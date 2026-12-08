@@ -29,7 +29,7 @@ ensuring that nim-libp2p remains functional and usable for its primary users —
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-maintenance:maintenance`
 * owner: Richard/Vlado/Gabe
-* status: in progress (65%)
+* status: in progress (73%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -271,3 +271,27 @@ as issues arise during the quarter.
 - [iftech/nim-libp2p#3504](https://github.com/iftech/nim-libp2p/pull/3504) fix(relay): RelayClient serves v1 hop only when circuitRelayV1 is set
 - [iftech/nim-libp2p#3502](https://github.com/iftech/nim-libp2p/pull/3502) fix(relay): let a reservation holder refresh on a full relay
 - [iftech/nim-libp2p#3499](https://github.com/iftech/nim-libp2p/pull/3499) fix(service-disco): keep the full waiting time as the registrar lower limit
+- [fix(noise): validate responder before completing handshake](https://github.com/iftech/nim-libp2p/pull/3602)
+- [fix(muxers): drop unread data after stream handlers return](https://github.com/iftech/nim-libp2p/pull/3585)
+- [fix(multicodec): reject oversized wire codes on 32-bit targets](https://github.com/iftech/nim-libp2p/pull/3586)
+- [refactor(peerid): use BoringSSL for table hashing](https://github.com/iftech/nim-libp2p/pull/3587)
+- [feat: expose SipHash-2-4 and bump to 0.0.17](https://github.com/iftech/nim-boringssl/pull/30)
+- [fix(stream): add explicit reset semantics](https://github.com/iftech/nim-lsquic/pull/188)
+- [refactor(PeerInfo): add replacement types](https://github.com/iftech/nim-libp2p/pull/3599)
+- [test: add `KeyPair.random()`](https://github.com/iftech/nim-libp2p/pull/3618)
+- [test: add `PrivateKey.random` utils](https://github.com/iftech/nim-libp2p/pull/3605)
+- [refactor: centralize address resolution in address manager](https://github.com/iftech/nim-libp2p/pull/3595)
+- [fix(crypto): add explicit key copy method](https://github.com/iftech/nim-libp2p/pull/3600)
+- [chore: `stripPeerId` to multiaddress file](https://github.com/iftech/nim-libp2p/pull/3601)
+- [test: improve flaky DNS TCP fallback tests on Windows](https://github.com/iftech/nim-libp2p/pull/3598)
+- [ci: bump test workflows timeout](https://github.com/iftech/nim-libp2p/pull/3604)
+- [fix: reconnect with bootnode](https://github.com/iftech/nim-libp2p-network-lab/pull/38)
+- [refactor: publish address snapshots atomically](https://github.com/iftech/nim-libp2p/pull/3594)
+- [refactor: extract shared address resolution types](https://github.com/iftech/nim-libp2p/pull/3593)
+- [perf(AddressManager): reduce allocations and repeated work](https://github.com/iftech/nim-libp2p/pull/3583)
+- [test: fix race in incoming connection limit tests](https://github.com/iftech/nim-libp2p/pull/3573)
+- [test: fix flaky DNS TCP fallback tests on Windows](https://github.com/iftech/nim-libp2p/pull/3574)
+- [fix(test): bootstrap tests need two non-empty buckets](https://github.com/iftech/nim-libp2p/pull/3592)
+- [ci(nimbus): retry the local testnet once](https://github.com/iftech/nim-libp2p/pull/3576)
+- [chore(ci): set parallelBuild once in tests/config.nims](https://github.com/iftech/nim-libp2p/pull/3579)
+- [refactor: make codecs a distinct ProtoCodec type](https://github.com/iftech/nim-libp2p/pull/3536)

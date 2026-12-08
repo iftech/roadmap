@@ -45,6 +45,7 @@ and ensure they don't happen again.
     - [iftech/10ksim#416](https://github.com/iftech/10ksim/pull/416) Subscribe the filter clients in full logos delivery and keep them subscribed
     - [iftech/10ksim#417](https://github.com/iftech/10ksim/pull/417) Check each store node's archive in full logos delivery
     - [iftech/10ksim#411](https://github.com/iftech/10ksim/pull/411) Delivery latency per path and resources per node type for logos delivery runs
+    - [logos-messaging: optional Store and Edge nodes](https://github.com/iftech/10ksim/pull/463)
 - Reports:
     - Completed a full relay, lightpush, filter, and store run for [Logos Messaging PR 4347](https://app.notion.com/p/3ea8f96fb65c812a9ae2dc71ef28860e).
     - Repeated the PR 4347 full delivery test three times at the configured publish rate to validate the [full delivery report](https://app.notion.com/p/3ea8f96fb65c812a9ae2dc71ef28860e).
@@ -56,6 +57,8 @@ and ensure they don't happen again.
     - Ran logos-delivery v0.41.0-rc.0 regression tests at 1,000 nodes and found Edge nodes stopped receiving filter-server messages after about a minute.
     - [logos-messaging/logos-delivery#4842](https://github.com/logos-messaging/logos-delivery/issues/4842) Filter push streams leak over QUIC with nim-libp2p 2.5, Edge nodes stop receiving
     - Confirmed the filter-stream fix in logos-delivery v0.41.0-rc.2 against v0.40.0 using 1 KB and 50 KB messages.
+    - [Logos Delivery v0.41.0-rc.0 regression report](https://github.com/iftech/dst-reports/blob/main/logos-delivery-regression/v0.41.0/v0.41.0-rc.0.md)
+    - [Logos Delivery v0.41.0-rc.2 regression report](https://github.com/iftech/dst-reports/blob/main/logos-delivery-regression/v0.41.0/v0.41.0-rc.2.md)
 
 
 ### Messaging API — General Availability

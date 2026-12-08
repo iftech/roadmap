@@ -79,3 +79,4 @@ Select concrete scenarios from the existing backlog and issues found during desk
 - [test(functional): extend keycard tests coverage](https://github.com/status-im/status-go/pull/8062)
 - [status-im/status-go#8112](https://github.com/status-im/status-go/pull/8112) test(functional): keep the full root text when a thread name is not present
 - [status-im/status-go#8107](https://github.com/status-im/status-go/pull/8107) test(functional): extend wakuext thread coverage for permissions, follow, and section unread
+- [test(functional): self chat test](https://github.com/status-im/status-go/pull/8148)

@@ -60,6 +60,8 @@ Should be made general when possible.
     - [Dashboard manifests: match what runs, dev Mongo to ClusterIP](https://github.com/iftech/10ksim/pull/460)
     - [iftech/10ksim#464](https://github.com/iftech/10ksim/pull/464) Remove unreferenced modules, fixtures and dependencies
     - [iftech/10ksim#466](https://github.com/iftech/10ksim/pull/466) Remove tests that restate the code
+    - [Remove the jswaku experiment and hand-applied waku and nimlibp2p manifests](https://github.com/iftech/10ksim/pull/468)
+    - [Waku builders for lightpush and filter servers and edge clients](https://github.com/iftech/10ksim/pull/414)
 - Reports:
 - Other:
     - Added an interactive message-propagation view for nim-libp2p runs.

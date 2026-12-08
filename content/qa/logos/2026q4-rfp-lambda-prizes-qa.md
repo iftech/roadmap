@@ -39,6 +39,9 @@ Define concrete testing scope with the program and project owners as deliverable
 - [iftech/qa-audits#47](https://github.com/iftech/qa-audits/issues/47) \[REPORT\] \[RFP-013\] Reflexive Stablecoin: QA audit report (lez-programs@1cfaa5e)
 - [iftech/qa-audits#64](https://github.com/iftech/qa-audits/issues/64) \[REPORT\] \[RFP-003\] Atomic Swaps: QA audit report (lez-atomic-swaps@5cea5f4)
 - Completed audits for the TWAP oracle, reflexive stablecoin protocol, atomic swaps and RedStone oracle adaptor; RedStone findings processing remains outstanding.
+- [\[REPORT\] \[RFP-020\] RedStone Oracle / Kanon: QA audit report (kanon@322e359)](https://github.com/iftech/qa-audits/issues/82)
+- [\[REPORT\] \[RFP-008\] Lending & Borrowing / Argo: QA audit report (argo@de4e523)](https://github.com/iftech/qa-audits/issues/84)
+- [\[REPORT\] \[RFP-016\] LBP Launchpad: QA audit report (lez-weighted-math@f99195f)](https://github.com/iftech/qa-audits/issues/128)
 
 ### Lambda Prizes submissions QA
 

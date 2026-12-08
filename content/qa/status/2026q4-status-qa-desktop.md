@@ -50,6 +50,9 @@ Report bugs and release risks and verify fixes with the Status team.
 - [status-im/status-app#23392](https://github.com/status-im/status-app/issues/23392) \[SWAPs\] Migrate to Quote v3 Relay endpoints
 - [status-im/status-app#23358](https://github.com/status-im/status-app/pull/23358) fix(threads): back from main-pane thread uses correct parent chat id
 - [status-im/status-app#23225](https://github.com/status-im/status-app/issues/23225) Threads: Replies tab stays disabled after a thread reply
+- [Wallet History tab stays on the skeleton (does not load)](https://github.com/status-im/status-app/issues/23518)
+- [SIGSEGV: Illegal storage access when opening Messages after local pairing with message restore](https://github.com/status-im/status-app/issues/22315)
+- [SIGSEGV on Discover Communities when most curated communities are unknown (including featured)](https://github.com/status-im/status-app/issues/22444)
 
 ### Maintenance
 
@@ -98,6 +101,17 @@ Assist developers with test changes in pull requests.
 - [status-im/status-app#23248](https://github.com/status-im/status-app/pull/23248) test(e2e): run the desktop suite without Squish
 - [status-im/status-app#23247](https://github.com/status-im/status-app/pull/23247) fix(e2e): wait for the browser start page before typing an address
 - [status-im/status-app#23363](https://github.com/status-im/status-app/issues/23363) \[QA - Desktop\] Open with: what to test in 2.40
+- [ci(e2e): run the nightly Windows benchmark on the commit that built it](https://github.com/status-im/status-app/pull/23525)
+- [chore(@e2e): add summary of existing tests](https://github.com/status-im/status-app/pull/23532)
+- [tests(@e2e): bring back transaction tests (except Relay-based)](https://github.com/status-im/status-app/pull/23522)
+- [chore(@e2e): cross platform fixes for nightly run](https://github.com/status-im/status-app/pull/23483)
+- [fix(e2e): set an author on the benchmark publish commit](https://github.com/status-im/status-app/pull/23486)
+- [test(e2e): pass a bare test name to the manual workflow as -k](https://github.com/status-im/status-app/pull/23453)
+- [ci(e2e): multi-platform nightly, manual runs, and reusable test inputs](https://github.com/status-im/status-app/pull/23415)
+- [chore(@e2e): update locator for threads names](https://github.com/status-im/status-app/pull/23428)
+- [chore(@e2e): fix failure summary script](https://github.com/status-im/status-app/pull/23421)
+- [Fix Windows nightly E2E: quit shortcut, testnet toggle, WSL fleet](https://github.com/status-im/status-app/pull/23472)
+- [chore(@e2e): skip keycard test on macOS temporarily](https://github.com/status-im/status-app/pull/23458)
 
 ### Performance tests for desktop application on Windows
 
@@ -153,6 +167,9 @@ Choose scenarios as feature scope and the automation backlog are clarified with 
 - [tests(@e2e): keycard applet 4.0 coverage](https://github.com/status-im/status-app/pull/23123)
 - [status-im/status-app#23298](https://github.com/status-im/status-app/pull/23298) test(@qml): display zoom confirmation when restart is unsupported
 - [status-im/status-app#22895](https://github.com/status-im/status-app/pull/22895) tests(@e2e): tests for threads
+- [test(e2e): fix deep links on Windows and Linux](https://github.com/status-im/status-app/pull/23516)
+- [test(e2e): cover desktop open-file handoff in e2e and nim](https://github.com/status-im/status-app/pull/23452)
+- [tests: stop hiding auto-login behind test mode](https://github.com/status-im/status-app/pull/23429)
 
 ### Performance tests for desktop application on Mac
 

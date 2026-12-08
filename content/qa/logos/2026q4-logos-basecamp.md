@@ -69,6 +69,7 @@ Run release smoke checks, report defects and release risks, and verify fixes.
 - [logos-co/logos-logoscore-cli#194](https://github.com/logos-co/logos-logoscore-cli/issues/194) `package install --root-hash` is accepted but never used: a hash that matches nothing still installs
 - [logos-co/logos-storage-module#111](https://github.com/logos-co/logos-storage-module/issues/111) Storage data is always under `$HOME/.logos_storage`, so a second Basecamp or logosctl on the same machine fails to start Storage
 - Ran the Basecamp 0.3.0 release checklist on macOS and Linux.
+- [fix(logosctl): download drops --root-hash](https://github.com/logos-co/logos-logoscore-cli/pull/192)
 
 ### Test coverage and maintenance
 

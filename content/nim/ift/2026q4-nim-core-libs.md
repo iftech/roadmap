@@ -167,6 +167,7 @@ Use the nim-web3 approach as the model for the LSP implementation:
 - [nim-lang/langserver#542](https://github.com/nim-lang/langserver/pull/542) `protocol/types`: use plain objects with `extends` instead of ref's
 - [status-im/nim-chronos#741](https://github.com/status-im/nim-chronos/pull/741) Fix `POSIX_SPAWN` flags &amp; avoid inheriting `SIG_IGN` in spawned processes
 - [nim-lang/Nim#26798](https://github.com/nim-lang/Nim/pull/26798) `getTypeImpl`: copy field and parameter name nodes
+- [Refactor `getNimsuggestPathAndVersion`](https://github.com/nim-lang/langserver/pull/549)
 
 ### Nimlangserver and nimsuggest support for IFT projects
 
@@ -209,6 +210,7 @@ Aim to benefit from incremental compilation and other applicable Nimony-related 
 - Validation of available incremental-compilation and related toolchain improvements, with adoption notes for downstream teams.
 - [status-im/nimbus-eth2#9483](https://github.com/status-im/nimbus-eth2/pull/9483) Fix `LightClientManager` stop function
 - [nim-lang/Nim#26828](https://github.com/nim-lang/Nim/pull/26828) IC: fields of a generic instance from another module lose their line info
+- [Fix #26826; IC: `localPassC` not applied to the extra C files of a split module](https://github.com/nim-lang/Nim/pull/26854)
 
 ### Nim lint
 
@@ -248,3 +250,10 @@ Provide initial rules for IFT projects, such as flagging `asyncSpawn`, with seve
 - [iftech/nim-libp2p#3556](https://github.com/iftech/nim-libp2p/pull/3556) ci(lint): avoid crashing on empty chronicles messages
 - [iftech/nim-libp2p#3555](https://github.com/iftech/nim-libp2p/pull/3555) ci(lint): enforce source license headers
 - [iftech/nim-libp2p#3554](https://github.com/iftech/nim-libp2p/pull/3554) ci(lint): require issue references in T&#79;DO comments
+- [ci(lint): prefer shared PeerId test helpers](https://github.com/iftech/nim-libp2p/pull/3551)
+- [ci(lint): flag redundant completed guards around cancel](https://github.com/iftech/nim-libp2p/pull/3550)
+- [ci(lint): lint against forbidden patterns](https://github.com/iftech/nim-libp2p/pull/3549)
+- [ci(lint): report each implicit result use at its source location](https://github.com/iftech/nim-libp2p/pull/3589)
+- Released Nim Lint 1.2.0 with improved targeted runs, source selection and ignored patterns, and the first stock header check.
+- Released Nim Lint 1.2.1 with a generic regular-expression pattern check.
+- Merged all 12 nim-libp2p lint checks, including two semantic checks.

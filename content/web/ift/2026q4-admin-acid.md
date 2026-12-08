@@ -59,6 +59,11 @@ Ship the template and trigger changes stakeholders request during the quarter, a
 - Archived newsletters that had never been published to.
 - Merged the old “Logos” newsletter subscribers into “Logos Newsletter” and archived the old newsletter.
 - Fixed an unreachable production Ghost API that broke newsletter subscriptions and other Ghost interactions ([incident thread](https://discord.com/channels/973324189794697286/1561775092537626717/1561775096060842067)).
+- [feat(email-templates): add export route](https://github.com/acid-info/admin-acid.logos.co/pull/137)
+- [feat(email-templates): add snapshot writer and restore script](https://github.com/acid-info/admin-acid.logos.co/pull/138)
+- [ci(email-templates): back up email templates nightly](https://github.com/acid-info/admin-acid.logos.co/pull/139)
+- [ci(nightly): split template backup age math for semgrep](https://github.com/acid-info/admin-acid.logos.co/pull/142)
+- [chore(forms): remove the unused take-action route](https://github.com/acid-info/admin-acid.logos.co/pull/147)
 
 ### Ad hoc requests
 
@@ -107,3 +112,12 @@ Create a dedicated roadmap task when a request grows into a substantial project.
 - [acid-info/admin-acid.logos.co#126](https://github.com/acid-info/admin-acid.logos.co/pull/126) test: add weekly flake detection and mutation testing
 - [acid-info/admin-acid.logos.co#127](https://github.com/acid-info/admin-acid.logos.co/pull/127) test: cover the newsletter queue, Ghost services and local events dispatch
 - Shipped the Admin Acid test-suite rework with separate CI checks, nightly runs and line coverage increased from 17% to 62%.
+- [Added authenticated calendar feed access to full event notes and audience metrics while keeping anonymous responses limited to existing public fields](https://github.com/acid-info/admin-acid.logos.co/pull/133)
+- [admin-acid.logos.co #134](https://github.com/acid-info/admin-acid.logos.co/pull/134) Documentation updates
+- [admin-acid.logos.co #141](https://github.com/acid-info/admin-acid.logos.co/pull/141) Documentation updates
+- [admin-acid.logos.co #146](https://github.com/acid-info/admin-acid.logos.co/pull/146) Documentation updates
+- [LW-21 media image rewriting](https://github.com/acid-info/admin-acid.logos.co/issues/136)
+- [November 24 security checklist](https://github.com/acid-info/admin-acid.logos.co/issues/131)
+- [fix(admin-acid.logos.co): bypass oauth on public API routes](https://github.com/status-im/infra-sites/issues/178)
+- [fix(runtime): update Node to 24.23.0 and patch Alpine CVEs](https://github.com/acid-info/admin-acid.logos.co/pull/144)
+- [fix(redis): pin 8.2.11 and renew advisory review](https://github.com/acid-info/admin-acid.logos.co/pull/145)
