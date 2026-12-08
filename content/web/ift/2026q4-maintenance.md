@@ -57,3 +57,9 @@ Resolve shared infrastructure or tooling failures, coordinate with Infra where n
 - Updated the team section and services section at [free.technology](https://free.technology/): [Commit](https://github.com/acid-info/free.technology/commit/36c3bcfb380443b7e34a0699bf208d5cb6249a2a)
 - Updated Vercel environment variables for [Keycard documentation](https://docs.keycard.tech/).
 - [logos-co/logos-docs#636](https://github.com/logos-co/logos-docs/pull/636) chore(analytics): move umami to analytic.logos.co
+- [Improved Freequencies technical SEO with production indexing, preview noindex, language alternates, localised metadata, social cards and structured data](https://github.com/acid-info/freequencies-web/pull/1)
+- [feat(route-access): probe admin-acid public and gated routes](https://github.com/acid-info/ift-pulse/pull/12)
+- [feat(route-access): alert on blocked and exposed routes](https://github.com/acid-info/ift-pulse/pull/13)
+- [feat(route-access): show route access on the dashboard](https://github.com/acid-info/ift-pulse/pull/14)
+- Restored roadmap.vac.dev, cms.logos.co, psc.logos.co and ps.logos.co with Infra.
+- Shut down guide.logos.co, peripatos.free.technology and assembly.logos.co with Infra.

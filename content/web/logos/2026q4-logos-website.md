@@ -113,6 +113,25 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [logos-co/logos-web#350](https://github.com/logos-co/logos-web/pull/350) fix(logos-demos): harden message handling and proxy limits
 - [logos-co/logos-web#363](https://github.com/logos-co/logos-web/pull/363) chore(repo): security follow-ups
 - [logos-co/logos-web#354](https://github.com/logos-co/logos-web/pull/354) fix(api): validate funnel ids and bind hCaptcha tokens
+- [Update Testnet legal pages and FAQs for v0.4](https://github.com/logos-co/logos-web/pull/381)
+- [Restore Testnet v0.4 website updates](https://github.com/logos-co/logos-web/pull/382)
+- [Fix Basecamp downloads for 0.4.0](https://github.com/logos-co/logos-web/pull/388)
+- [feat(web): report content sync for each production deployment](https://github.com/logos-co/logos-web/pull/389)
+- [ci: report content warnings on pull requests](https://github.com/logos-co/logos-web/pull/390)
+- [fix(web): import calendar snapshots from the admin dashboard](https://github.com/logos-co/logos-web/pull/391)
+- [fix(web): preserve alt text and titles when rewriting media images](https://github.com/logos-co/logos-web/pull/395)
+- [fix(cms): publish live without a staging build](https://github.com/logos-co/logos-web/pull/398)
+- [fix(web): add a reversible Logos newsletter signup route](https://github.com/logos-co/logos-web/pull/400)
+- [Use static city data in the footer and Connect forms](https://github.com/logos-co/logos-web/pull/406)
+- [Balance mobile footer link spacing](https://github.com/logos-co/logos-web/pull/407)
+- [fix(deps): patch Next.js and Payload undici](https://github.com/logos-co/logos-web/pull/408)
+- [docs(repo): sync docs with develop (up to 31c5b78)](https://github.com/logos-co/logos-web/pull/399)
+- [fix(cms): authorise content workflow merges and promotion](https://github.com/logos-co/logos-web/pull/353)
+- [perf(web): keep media image cache in node_modules](https://github.com/logos-co/logos-web/pull/384)
+- [perf(web): derive same-author articles from the article list](https://github.com/logos-co/logos-web/pull/385)
+- [perf(web): build pages from the media script's CMS read](https://github.com/logos-co/logos-web/pull/387)
+- [chore(repo): remove the logos-crm and logos-demos apps](https://github.com/logos-co/logos-web/pull/393)
+- Rotated the Logos CMS GitHub app secret keys with Jakub.
 
 ### Past Present Future: content update and migration
 
@@ -175,9 +194,9 @@ Before implementation, collect the final PDF, approved copy and assets, and a de
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-website:node-program-lp`
 - owner: Jinho
-- status: in progress (90%)
+- status: done
 - start-date: 2026/10/01
-- end-date: 2026/10/31
+- end-date: 2026/12/08
 
 #### Description
 
@@ -189,6 +208,8 @@ This is a large page, so kick off requirements, copy, and design with the Comms 
 - Approved page structure, copy, and design for the Node Referral Program.
 - A responsive landing page on `logos.co` with join flow links and participant resources.
 - Desktop and mobile QA, plus Umami tracking on key calls to action.
+- [feat(web): add standalone Logos Node Referral Programme page](https://github.com/logos-co/logos-web/pull/360)
+- [fix(web): replace the node programme landing page](https://github.com/logos-co/logos-web/pull/401)
 
 ### Basecamp landing page revamp
 

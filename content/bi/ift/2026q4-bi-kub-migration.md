@@ -20,7 +20,7 @@ Migrate GitHub data extraction to the new Kubernetes environment for Airbyte.
 
 * fully qualified name: `ift-ts:bi:ift:2026q4-bi-kub-migration:airbyte`
 * owner: alexis
-* status: in progress (10%)
+* status: in progress (25%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -31,3 +31,4 @@ Migrate GitHub data extraction to the new Kubernetes environment for Airbyte.
 #### Deliverables
 * GitHub extraction configured in Airbyte on the new Kubernetes environment.
 * Validation of a successful extraction run and availability of the extracted GitHub data in its destination.
+* Rebuilt the BI environment and restored Twitter, Forum and Umami data extractions.

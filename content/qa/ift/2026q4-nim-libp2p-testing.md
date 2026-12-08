@@ -132,6 +132,8 @@ Test Waggle protocol behavior and interoperability ([stack 3352](https://github.
 - [iftech/nim-libp2p#3530](https://github.com/iftech/nim-libp2p/issues/3530) waggle: a subscription refused by the node's own stream limit is reported as InvalidData against the subscriber
 - [iftech/nim-libp2p#3539](https://github.com/iftech/nim-libp2p/issues/3539) waggle: a subscription stream reset before its handshake is reported as InvalidData
 - [iftech/nim-libp2p#3559](https://github.com/iftech/nim-libp2p/issues/3559) waggle: a queued send returns ok(false) when the active write fails, while the peer is subscribed on another connection
+- [test(waggle): fanout limits, write and open failures, and pending stream opens \[6\]](https://github.com/iftech/nim-libp2p/pull/3578)
+- [test(waggle): connection registration, received metadata and publish refusals \[7\]](https://github.com/iftech/nim-libp2p/pull/3596)
 
 ### Early Negotiation and Optimistic Protocol Selection
 
@@ -153,7 +155,7 @@ Test early negotiation and optimistic protocol selection ([PR 3216](https://gith
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:logos-libp2p-module-coverage`
 * owner: Radek
-* status: not started
+* status: in progress (10%)
 * start-date: 2026/11/03
 * end-date: 2026/12/31
 

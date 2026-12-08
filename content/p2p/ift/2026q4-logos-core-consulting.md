@@ -22,7 +22,7 @@ TBD
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-logos-core-consulting:consulting`
 * owner: Gabe
-* status: in progress (65%)
+* status: in progress (73%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -40,3 +40,4 @@ Maintain the Logos libp2p module interfaces used by Logos Core. Fix service-disc
 - [logos-co/logos-libp2p-module#132](https://github.com/logos-co/logos-libp2p-module/pull/132) fix(service-disco): return encoded advertisements from lookup
 - [logos-co/logos-libp2p-module#127](https://github.com/logos-co/logos-libp2p-module/pull/127) fix(events): move event delivery off the Nim event thread
 - [logos-co/logos-libp2p-module#128](https://github.com/logos-co/logos-libp2p-module/pull/128) fix(stream): log the submit failure reason in callAsync
+- [feat(cbind): separate tcp and quic transport flags](https://github.com/iftech/nim-libp2p/pull/3561)

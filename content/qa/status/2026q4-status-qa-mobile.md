@@ -83,6 +83,17 @@ Perform exploratory and regression testing, test new features in each release, a
 - Revised the Threads test plan three times for product decisions, adding five requirements.
 - [status-im/status-app#23311](https://github.com/status-im/status-app/issues/23311) \[Android\] One-to-one chat link leaves the Messages list open
 - [status-im/status-app#23334](https://github.com/status-im/status-app/pull/23334) fix(StatusSectionLayout): forward link navigation to portrait view
+- [\[QA - Android\] Zero onboarding: e2e](https://github.com/status-im/status-app/issues/23485)
+- [\[QA - Mobile\] Zero onboarding: Back up recovery phrase asks a zero profile for a password](https://github.com/status-im/status-app/issues/23492)
+- [\[QA - Mobile & Desktop\] Remember password: what to test in 2.40](https://github.com/status-im/status-app/issues/22525)
+- [\[QA - Mobile & Desktop\] Self chat: what to test in 2.40](https://github.com/status-im/status-app/issues/22530)
+- [\[QA - Desktop\] Open with: what to test in 2.40](https://github.com/status-im/status-app/issues/23363)
+- [tests(@e2e): bring back transaction tests (except Relay-based)](https://github.com/status-im/status-app/pull/23522)
+- [\[QA - Mobile\] Zero onboarding: exploratory](https://github.com/status-im/status-app/issues/23487)
+- [\[QA - Mobile & Desktop\] Zero onboarding: dev tests](https://github.com/status-im/status-app/issues/23488)
+- [\[QA - Mobile & Desktop\] Zero onboarding: status-backend](https://github.com/status-im/status-app/issues/23489)
+- [\[QA - Mobile\] Zero onboarding: compatibility](https://github.com/status-im/status-app/issues/23490)
+- [\[QA - Mobile & Desktop\] Zero onboarding: security](https://github.com/status-im/status-app/issues/23491)
 
 ### Maintenance
 
@@ -119,6 +130,7 @@ Address flaky tests and assist developers with test changes in pull requests as 
 - [status-im/status-app#23281](https://github.com/status-im/status-app/pull/23281) ci(e2e): run the critical desktop suite on GitHub Actions
 - [status-im/status-app#23403](https://github.com/status-im/status-app/pull/23403) ci: add AI review on ai-review label (one-week trial, off by default)
 - [status-im/status-app#23386](https://github.com/status-im/status-app/issues/23386) \[Android\] App stops responding when the browser opens under UiAutomator2
+- [ci(ai-review): trigger on pull_request instead of pull_request_target](https://github.com/status-im/status-app/pull/23502)
 
 ### Coverage for existing features
 

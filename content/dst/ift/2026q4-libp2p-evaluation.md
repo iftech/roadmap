@@ -52,6 +52,7 @@ and ensure they don't happen again.
     - [iftech/10ksim#420](https://github.com/iftech/10ksim/pull/420) Partition cut scenario: cut a formed network in two and heal it
 - Reports:
     - Tested Kademlia liveness-loop and bucket-rotation changes and updated the [nim-libp2p v2.4.0 regression report](https://app.notion.com/p/3dd8f96fb65c81c194b8ce51ea753a52).
+    - [nim-libp2p v2.5.0 regression report](https://github.com/iftech/dst-reports/blob/main/nim-libp2p-regression/v2.5.0/v2.5.0.md)
 - Other:
     - Ran nim-libp2p v2.5.0 regression tests at 1,000 nodes on Kubernetes and Shadow, including degraded, churn and partition scenarios.
     - Ran the cluster matrix at cap 1,100 to compare with v2.4.0.

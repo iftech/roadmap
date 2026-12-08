@@ -85,7 +85,7 @@ Reuse the ai-review pipeline's shape -- reusable workflow, zero npm dependencies
 
 * fully qualified name: `ift-ts:web:ift:2026q4-ai-tooling:ai-docs-sync`
 * owner: JulesFiliot
-* status: in progress (80%)
+* status: in progress (90%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -128,3 +128,5 @@ Finish [acid-info/ai-docs-sync](https://github.com/acid-info/ai-docs-sync), whic
 - [acid-info/admin-acid.logos.co#108](https://github.com/acid-info/admin-acid.logos.co/pull/108) ci: scope ai-docs-sync write permissions to the job
 - [logos-co/logos-web#286](https://github.com/logos-co/logos-web/pull/286) ci: scope ai-docs-sync write permissions to the job
 - [status-im/status-web#1362](https://github.com/status-im/status-web/pull/1362) ci: scope ai-docs-sync write permissions to the job
+- [docs(repo): sync docs with master (up to 55e2bf6)](https://github.com/acid-info/ai-tools/pull/28)
+- [fix(ai-docs-sync): stop documenting how secrets are generated](https://github.com/acid-info/ai-tools/pull/27)

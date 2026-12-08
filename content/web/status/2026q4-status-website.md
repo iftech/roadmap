@@ -75,6 +75,11 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [status-im/status-web#1412](https://github.com/status-im/status-web/pull/1412) perf(status.app): prerender localized pages only under \[locale\]
 - [status-im/status-web#1413](https://github.com/status-im/status-web/pull/1413) perf(status.app): fail fast on unreachable Ghost during build
 - Restored the [Status blog](https://status.app/blog) and [Status Network blog](https://status.network/blog) with complete Ghost article collections, build-time indexes and pagination.
+- [Update Status.app footer and legal notices](https://github.com/status-im/status-web/pull/1420)
+- [Update the Status.app legal disclaimer copy](https://github.com/status-im/status-web/pull/1421)
+- [\[Status app\] Update footer, Terms of Use, and Privacy Policy](https://github.com/status-im/status-web/issues/1419)
+- [docs(repo): sync docs with develop (up to ec77828)](https://github.com/status-im/status-web/pull/1425)
+- [fix(status.app): port the webpack build config to turbopack](https://github.com/status-im/status-web/pull/1414)
 
 ### Website revamp: UI design and copy update
 
@@ -180,3 +185,4 @@ Create dedicated roadmap tasks when a request grows into a substantial project.
 - PRs and released features with validation or stakeholder review results.
 - [status-im/status-web#1349](https://github.com/status-im/status-web/issues/1349) [Status app website] add support for Status app message links
 - [status-im/status-web#1352](https://github.com/status-im/status-web/pull/1352) feat(status.app): support message links
+- [feat(status.app): claim new iOS deep link paths in the AASA file](https://github.com/status-im/status-web/pull/1424)

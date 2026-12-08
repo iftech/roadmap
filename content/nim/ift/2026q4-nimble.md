@@ -81,6 +81,14 @@ Add regression coverage for fixes and update usage documentation when behavior c
 - [nim-lang/nimble#1947](https://github.com/nim-lang/nimble/pull/1947) Read a package's checkout like its tags during version discovery
 - [nim-lang/nimble#1945](https://github.com/nim-lang/nimble/pull/1945) Bump 0.28.0
 - [nim-lang/nimble#1944](https://github.com/nim-lang/nimble/pull/1944) Fix develop Nim builds leaving 1.9 GB of csources next to the Nim
+- [Skip the SAT retry after an unsat proof and restore -d: instrument builds](https://github.com/nim-lang/nimble/pull/1959)
+- [Remove the unused temporary-download fallback](https://github.com/nim-lang/nimble/pull/1958)
+- [Remove the unused temporary-download fallback](https://github.com/nim-lang/nimble/pull/1956)
+- [Remove the unused legacy install code](https://github.com/nim-lang/nimble/pull/1955)
+- [Keep the NimScript cache in the nimble dir](https://github.com/nim-lang/nimble/pull/1954)
+- [Make nimble build and nimble run debug builds again, as documented](https://github.com/nim-lang/nimble/pull/1953)
+- [Report a loop of package aliases instead of following it](https://github.com/nim-lang/nimble/pull/1952)
+- [Reject a second & in a version range before parsing the rest](https://github.com/nim-lang/nimble/pull/1951)
 
 ### CI integration review
 
