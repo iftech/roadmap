@@ -2,12 +2,13 @@
 title: Security Service Unit
 tags:
 - sec
-- vac
+- ift-ts
 ---
 
-## `vac:sec:`
+[[sec/preview|Roadmap Preview]]
+
+## 2027q1 `ift-ts:sec:`
 ---
 
-The Security roadmap is maintained in notion.
-
-
+### `ift:`
+* [[sec/ift/2027q1-internal-audit|internal-audit ]]
