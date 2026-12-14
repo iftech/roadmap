@@ -11,6 +11,12 @@ tags:
 
 [[nim/preview|Roadmap Preview]]
 
+## 2027q1
+
+### `ift:`
+* [[nim/ift/2027q1-nim-core-libs|nim-core-libs]]
+* [[nim/ift/2027q1-nimble|nimble]]
+
 ## 2026q4
 
 ### `ift:`
