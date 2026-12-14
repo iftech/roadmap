@@ -21,9 +21,9 @@ Define concrete testing scope with the program and project owners as deliverable
 
 * fully qualified name: `ift-ts:qa:logos:2026q4-rfp-lambda-prizes-qa:rfp-qa`
 * owner: Radek
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
