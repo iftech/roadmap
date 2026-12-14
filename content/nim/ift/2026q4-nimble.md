@@ -21,7 +21,7 @@ Build on the Q3 development track and review how Messaging, Storage, and Nimbus 
 
 * fully qualified name: `ift-ts:nim:ift:2026q4-nimble:development`
 * owner: Juan/Constantine
-* status: in progress (75%)
+* status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 

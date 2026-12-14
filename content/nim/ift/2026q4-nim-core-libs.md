@@ -40,7 +40,7 @@ Improve documentation tooling where it helps keep package documentation accurate
 
 * fully qualified name: `ift-ts:nim:ift:2026q4-nim-core-libs:maintenance`
 * owner: Constantine
-* status: in progress (25%)
+* status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -193,7 +193,7 @@ Validate fixes against each project's real codebase and workflows.
 
 * fully qualified name: `ift-ts:nim:ift:2026q4-nim-core-libs:nim-2-4-upgrades`
 * owner: Esteban
-* status: in progress (25%)
+* status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
