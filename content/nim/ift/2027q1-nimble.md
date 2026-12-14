@@ -36,7 +36,7 @@ Improve Nimble dependency resolution, lockfiles, package installation, and build
 ### CI integration review
 
 * fully qualified name: `ift-ts:nim:ift:2027q1-nimble:ci-integration-review`
-* owner: TBD
+* owner: Juan
 * status: not started
 * start-date: 2027/01/01
 * end-date: 2027/03/31

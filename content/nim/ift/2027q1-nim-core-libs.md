@@ -5,14 +5,14 @@ tags:
   - "nim"
   - "ift"
 draft: false
-description: Maintain Nim core libraries and tooling, expand IDE support, and add a BoringSSL TLS backend to Chronos.
+description: Maintain Nim core libraries and tooling.
 ---
 
 `ift-ts:nim:ift:2027q1-nim-core-libs`
 
 ## Description
 
-Maintain Nim core libraries and tooling, expand IDE support, and add a BoringSSL TLS backend to Chronos.
+Maintain Nim core libraries and tooling.
 
 ## Task List
 
@@ -29,14 +29,12 @@ Maintain Nim core libraries and tooling, expand IDE support, and add a BoringSSL
 Improve core-library API documentation, runnable examples, integration guidance, and documentation tooling for downstream teams.
 
 #### Deliverables
-
-- Documentation and tooling PRs.
-- Validated examples and documentation builds.
+- PRs
 
 ### Maintenance
 
 * fully qualified name: `ift-ts:nim:ift:2027q1-nim-core-libs:maintenance`
-* owner: Constantine
+* owner: Juan/Esteban/Constantine
 * status: not started
 * start-date: 2027/01/01
 * end-date: 2027/03/31
@@ -46,9 +44,7 @@ Improve core-library API documentation, runnable examples, integration guidance,
 Maintain Nim core libraries, resolve defects and toolchain compatibility issues, and support downstream builds, tests, and CI.
 
 #### Deliverables
-
-- Library and compatibility fixes with regression tests.
-- Tracked downstream issues and build or CI verification results.
+- PRs
 
 ### Nimlangserver maintenance and improvements
 
@@ -63,26 +59,7 @@ Maintain Nim core libraries, resolve defects and toolchain compatibility issues,
 Maintain and improve nimlangserver and nimsuggest reliability, protocol handling, performance, and regression coverage.
 
 #### Deliverables
-
-- Tooling fixes and improvements with regression tests.
-- Release or usage documentation and validation against representative projects.
-
-### Nimlangserver and nimsuggest support for IFT projects
-
-* fully qualified name: `ift-ts:nim:ift:2027q1-nim-core-libs:ift-project-ide-support`
-* owner: TBD
-* status: not started
-* start-date: 2027/01/01
-* end-date: 2027/03/31
-
-#### Description
-
-Improve nimlangserver and nimsuggest support one IFT project at a time, reproducing tooling problems and validating fixes against real development workflows.
-
-#### Deliverables
-
-- Project-specific tooling fixes and regression tests.
-- A record of supported projects, validation results, and remaining follow-ups.
+- PRs
 
 ### Nim 2.4.x upgrades for IFT projects
 
@@ -97,12 +74,24 @@ Improve nimlangserver and nimsuggest support one IFT project at a time, reproduc
 Continue upgrading major IFT projects to Nim 2.4.x, resolve compatibility issues, and validate supported builds, tests, and applicable incremental-compilation improvements.
 
 #### Deliverables
+- PRs
 
-- PRs upgrading remaining projects and their CI toolchains to Nim 2.4.x.
-- Compatibility fixes and build and test results for supported platforms.
-- Validation and adoption notes for available incremental-compilation improvements.
+### Enable incremental compilation for IFT projects
 
-### Nim Lint maintenance and new features
+* fully qualified name: `ift-ts:nim:ift:2027q1-nim-core-libs:enable-incremental-compilation`
+* owner: Esteban
+* status: not started
+* start-date: 2027/01/01
+* end-date: 2027/03/31
+
+#### Description
+
+Follow up on 2.4 upgrade to enable incremental compilation for IFT projects.
+
+#### Deliverables
+- PRs
+
+### Nim Lint maintenance and integration
 
 * fully qualified name: `ift-ts:nim:ift:2027q1-nim-core-libs:nim-lint`
 * owner: Constantine
@@ -112,30 +101,7 @@ Continue upgrading major IFT projects to Nim 2.4.x, resolve compatibility issues
 
 #### Description
 
-Maintain Nim Lint, extend prioritized rules and analysis capabilities, and improve CI integration for downstream projects.
+Maintain Nim Lint and integrate it across nim projects.
 
 #### Deliverables
-
-- Linter fixes, new rules or analysis features, and regression tests.
-- Updated rule documentation, CI integrations, and release notes.
-
-### Chronos BoringSSL TLS backend
-
-* fully qualified name: `ift-ts:nim:ift:2027q1-nim-core-libs:chronos-boringssl`
-* owner: nitely
-* status: not started
-* start-date: 2027/01/01
-* end-date: 2027/03/31
-
-#### Description
-
-Add a BoringSSL-backed Chronos TLS stream with TLS 1.2 and 1.3 support and a staged transition from BearSSL.
-
-#### Deliverables
-
-- PRs implementing the BoringSSL TLS stream and compile-time backend selection alongside BearSSL for a transition release.
-- Tests for TLS 1.2 and TLS 1.3 handshakes, graceful shutdown, half-close behavior where supported, and connection-close coordination.
-- Downstream validation of the Nimbus checkpoint-sync regression, including compatibility with the endpoint's required key-exchange group.
-- Build and dependency configuration, migration guidance, and criteria for retiring BearSSL after the transition release.
-
-References: [Chronos BoringSSL backend](https://github.com/status-im/nim-chronos/issues/696), [Nimbus checkpoint-sync compatibility](https://github.com/status-im/nimbus-eth2/issues/9613).
+- PRs
