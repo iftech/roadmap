@@ -23,9 +23,9 @@ Continue Windows performance testing. macOS and Linux performance work remains t
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-desktop:release-testing`
 * owner: Nastya
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -58,9 +58,9 @@ Report bugs and release risks and verify fixes with the Status team.
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-desktop:maintenance`
 * owner: Nastya
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -135,9 +135,9 @@ Maintain useful measurements for comparing releases and detecting performance re
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-desktop:new-tests`
 * owner: Nastya
-* status: in progress (75%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 

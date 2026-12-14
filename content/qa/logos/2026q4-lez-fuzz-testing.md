@@ -21,9 +21,9 @@ Keep targets compatible with upstream changes and preserve useful corpus handlin
 
 * fully qualified name: `ift-ts:qa:logos:2026q4-lez-fuzz-testing:framework-maintenance`
 * owner: Roman
-* status: in progress (25%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 

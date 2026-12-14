@@ -22,9 +22,9 @@ Maintain the performance suite and extend measurements to a loaded existing acco
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-mobile:release-testing`
 * owner: Magnus
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -99,9 +99,9 @@ Perform exploratory and regression testing, test new features in each release, a
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-mobile:maintenance`
 * owner: Magnus
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -136,9 +136,9 @@ Address flaky tests and assist developers with test changes in pull requests as 
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-mobile:coverage`
 * owner: Magnus
-* status: in progress (25%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -157,9 +157,9 @@ Prioritize gaps with the Status team based on user impact and the feasibility of
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-mobile:framework`
 * owner: Magnus
-* status: in progress (25%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -185,9 +185,9 @@ Improve the mobile test harness in the following areas:
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-qa-mobile:performance`
 * owner: Magnus
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 

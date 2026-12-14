@@ -43,9 +43,9 @@ Port the remaining scenarios to the repository's E2E workflow, preserve relevant
 
 * fully qualified name: `ift-ts:qa:logos:2026q4-messaging-testing:maintenance`
 * owner: Radek
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 

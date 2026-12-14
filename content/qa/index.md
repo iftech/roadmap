@@ -8,6 +8,25 @@ tags:
 
 [[qa/preview|Roadmap Preview]]
 
+## 2027q1 `ift-ts:qa:`
+---
+
+### `ift`
+* [[qa/ift/2027q1-nim-libp2p-testing|nim-libp2p-testing ]]
+
+### `status:`
+* [[qa/status/2027q1-status-go-functional-testing|status-go-functional-testing ]]
+* [[qa/status/2027q1-status-qa-desktop|status-qa-desktop ]]
+* [[qa/status/2027q1-status-qa-mobile|status-qa-mobile ]]
+
+### `logos:`
+* [[qa/logos/2027q1-logos-basecamp|logos-basecamp ]]
+* [[qa/logos/2027q1-logos-core|logos-core ]]
+* [[qa/logos/2027q1-rfp-lambda-prizes-qa|rfp-lambda-prizes-qa ]]
+* [[qa/logos/2027q1-messaging-testing|messaging-testing ]]
+* [[qa/logos/2027q1-source-code-level-qa|source-code-level-qa ]]
+* [[qa/logos/2027q1-specs|specs ]]
+
 ## 2026q4 `ift-ts:qa:`
 ---
 

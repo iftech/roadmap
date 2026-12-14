@@ -40,9 +40,9 @@ Cover address and transport preference, concurrent dial cancellation, failed-add
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:maintenance`
 * owner: Radek
-* status: in progress (25%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -58,9 +58,9 @@ Handle issue-driven validation that does not require a separate feature-specific
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:gossipsub-topic-streams`
 * owner: Radek
-* status: in progress (75%)
+* status: done
 * start-date: 2026/11/03
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -89,9 +89,9 @@ Test GossipSub topic streams ([stack 3274](https://github.com/iftech/nim-libp2p/
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:gossipsub-byte-queues`
 * owner: Radek
-* status: in progress (75%)
+* status: done
 * start-date: 2026/11/03
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
@@ -111,9 +111,9 @@ Test GossipSub byte queues and queue limits ([PR 3255](https://github.com/iftech
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:waggle`
 * owner: Radek
-* status: in progress (50%)
+* status: done
 * start-date: 2026/11/03
-* end-date: 2026/12/31
+* end-date: 2026/12/14
 
 #### Description
 
