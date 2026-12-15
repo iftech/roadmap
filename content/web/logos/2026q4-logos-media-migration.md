@@ -32,7 +32,7 @@ The cutover must preserve query strings, feed subscriber identity, canonical URL
 
 **What stays**
 
-- The existing Strapi content source remains in use. Moving content into the `logos-web` content stack is not part of this cutover.
+- The existing Strapi content source remains in use during the cutover. Moving content into the `logos-web` content stack is tracked separately in the "Move Logos media from Strapi to the Logos CMS" task below.
 - Article and podcast features delivered in the Q3 implementation remain: rich content, footnotes, table of contents, discussion, related content, media search, feeds, responsive images, and persistent podcast playback.
 - CMS and content operations continue while the public frontend moves to `logos.co`.
 
@@ -185,7 +185,40 @@ Track old URLs moving to redirect status and new `/media` URLs becoming the inde
 - Monitoring of 404s, redirect loops, media build failures, search failures, and playback errors, with issues linked and assigned.
 - A migration closeout note summarising completed cutover work, retained services, known follow-ups, and final ownership.
 
+### Move Logos media from Strapi to the Logos CMS
+
+- fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:strapi-to-logos-cms`
+- owner: JulesFiliot
+- status: in progress
+- start-date: 2026/11/26
+- end-date: 2026/12/31
+
+#### Description
+
+Articles and podcast episodes are still written in Strapi at `cms-press.logos.co`, and `apps/web` fetches them over GraphQL at build time. Move every Strapi feature into the Logos CMS (`apps/cms`) so all Logos media work lives in one place: records stored as files under `content/press/**` like every other content type, previewed in the admin, and published to `dev.logos.co` and `logos.co` from a button.
+
+The work is planned in [logos-co/logos-web#375](https://github.com/logos-co/logos-web/issues/375). The first steps are additive: collections, the shared article renderer, live preview, imported content and images, OG images and the publish flow, while `logos.co` keeps building from Strapi. Switching `/media` to `content/press` is the single cutover step and does not merge until the new flow has been tested end to end on staging. Retiring the Strapi importer and then the Strapi press CMS comes last.
+
+#### Deliverables
+
+- Press collections, schemas and loaders in the Logos CMS.
+- The media article renderer shared between `apps/web` and the CMS preview.
+- Live preview and one-click publish for press records.
+- Strapi articles, podcast episodes and images imported into `content/press`.
+- OG images generated for press records.
+- `/media` on `logos.co` reading from `content/press` instead of Strapi, after an end-to-end test on staging.
+- The Strapi press importer retired, then `cms-press.logos.co` handed to Infra for decommissioning.
+- [logos-co/logos-web#375](https://github.com/logos-co/logos-web/issues/375) feat: author press articles in the Logos CMS (index)
+- [logos-co/logos-web#427](https://github.com/logos-co/logos-web/pull/427) refactor(web): extract the media article renderer into a package
+- [logos-co/logos-web#433](https://github.com/logos-co/logos-web/pull/433) feat(cms): press collections, schemas and loaders
+- [logos-co/logos-web#435](https://github.com/logos-co/logos-web/pull/435) feat(web): generate OG images for press records
+- [logos-co/logos-web#440](https://github.com/logos-co/logos-web/pull/440) feat(cms): one-click publish for press records
+- [logos-co/logos-web#441](https://github.com/logos-co/logos-web/pull/441) feat(cms): live preview for press records
+- [logos-co/logos-web#444](https://github.com/logos-co/logos-web/pull/444) chore(content): import press content and images from Strapi
+- [logos-co/logos-web#451](https://github.com/logos-co/logos-web/pull/451) fix(content): request Actions permission only for Actions calls
+- [logos-co/logos-web#445](https://github.com/logos-co/logos-web/pull/445) feat(web): read /media from content/press instead of Strapi
+- [logos-co/logos-web#446](https://github.com/logos-co/logos-web/pull/446) chore(repo): retire the Strapi press importer
+
 ## Out of scope for Q4
 
-- Migrating article or podcast content out of Strapi into the `logos-web` content repository or another CMS.
 - New editorial, community, or podcast features unrelated to completing and stabilising the migration.

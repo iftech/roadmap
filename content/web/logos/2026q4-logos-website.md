@@ -104,7 +104,6 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [logos-co/logos-web#346](https://github.com/logos-co/logos-web/pull/346) docs(repo): sync docs with develop (up to adc41b5)
 - [logos-co/logos-web#356](https://github.com/logos-co/logos-web/pull/356) docs(repo): sync docs with develop (up to 4e015f4)
 - [logos-co/logos-web#345](https://github.com/logos-co/logos-web/pull/345) chore(analytics): move umami to analytic.logos.co
-- [logos-co/logos-web#375](https://github.com/logos-co/logos-web/issues/375) feat: author press articles in the Logos CMS (index)
 - [logos-co/logos-web#352](https://github.com/logos-co/logos-web/pull/352) fix(cms): restrict credentialed requests to the CMS origin
 - [logos-co/logos-web#364](https://github.com/logos-co/logos-web/pull/364) fix(cms): require a session to read content and hide health details
 - [logos-co/logos-web#351](https://github.com/logos-co/logos-web/pull/351) fix(web): restrict Strapi HTML file downloads
