@@ -167,7 +167,7 @@ When logs and workflow checks show that the legacy frontend is no longer require
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:post-cutover-monitoring`
 - owner: Jinho
-- status: not started
+- status: in progress (90%)
 - start-date: 2026/11/02
 - end-date: 2026/12/31
 
@@ -184,12 +184,14 @@ Track old URLs moving to redirect status and new `/media` URLs becoming the inde
 - Feed validation showing working endpoints and no archive-wide duplicate delivery.
 - Monitoring of 404s, redirect loops, media build failures, search failures, and playback errors, with issues linked and assigned.
 - A migration closeout note summarising completed cutover work, retained services, known follow-ups, and final ownership.
+- [fix(web): repair migrated article rendering and references](https://github.com/logos-co/logos-web/pull/410)
+- [fix(web): guard KaTeX formula rendering against stack overflow](https://github.com/logos-co/logos-web/pull/425)
 
 ### Move Logos media from Strapi to the Logos CMS
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:strapi-to-logos-cms`
 - owner: JulesFiliot
-- status: in progress
+- status: in progress (70%)
 - start-date: 2026/11/26
 - end-date: 2026/12/31
 

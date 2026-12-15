@@ -48,6 +48,12 @@ Keep new scenarios compatible with the existing test framework and track any sco
 - [logos-co/logos-basecamp#520](https://github.com/logos-co/logos-basecamp/pull/520) Test/MCP UI window hide-to-tray and restore preserves open docks
 - [logos-co/logos-basecamp#521](https://github.com/logos-co/logos-basecamp/pull/521) Test/MCP UI apps inspector unloading the visible app closes its dock
 - [logos-co/logos-basecamp#524](https://github.com/logos-co/logos-basecamp/pull/524) fix: Optimize A suite UI tests
+- [Test/MCP lifecycle B2: two local installs back-to-back, the second waits its turn](https://github.com/logos-co/logos-basecamp/pull/550)
+- [Test/MCP lifecycle B3: gate left unanswered stays open and still works when answered](https://github.com/logos-co/logos-basecamp/pull/551)
+- [Test/MCP lifecycle L4: reinstalling the same version, wording and no-op on disk](https://github.com/logos-co/logos-basecamp/pull/552)
+- [Test/MCP lifecycle L5: downgrade gate leads with warning wording](https://github.com/logos-co/logos-basecamp/pull/553)
+- [Test/MCP lifecycle L6: cancelling the upgrade gate keeps the old version](https://github.com/logos-co/logos-basecamp/pull/554)
+- [Test/MCP lifecycle L7: unresolvable dependency is surfaced](https://github.com/logos-co/logos-basecamp/pull/555)
 
 ### Release validation
 

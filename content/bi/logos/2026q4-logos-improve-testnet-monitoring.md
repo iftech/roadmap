@@ -32,3 +32,5 @@ Improve the Logos Testnet current Monitoring
 
 #### Deliverables
 - Built the first version of the [Logos testnet dashboard](https://superset.bi.status.im/superset/dashboard/158/?native_filters_key=0zLwmtF7pzQ).
+- Updating extraction for Logos Blockchain v0.4, preparing the Logos Delivery extractor, and investigating v0.4 log changes.
+- Updated [Status App download statistics](https://superset.infra.free.technology/superset/dashboard/status-app-download/?native_filters_key=PPvgDikKEFI).

@@ -25,7 +25,7 @@ Select concrete work with stakeholders as needs arise and record the scope and a
 * owner: JulesFiliot
 * status: done
 * start-date: 2026/10/01
-* end-date: 2026/10/13
+* end-date: 2026/12/15
 
 #### Description
 
@@ -80,6 +80,7 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [\[Status app\] Update footer, Terms of Use, and Privacy Policy](https://github.com/status-im/status-web/issues/1419)
 - [docs(repo): sync docs with develop (up to ec77828)](https://github.com/status-im/status-web/pull/1425)
 - [fix(status.app): port the webpack build config to turbopack](https://github.com/status-im/status-web/pull/1414)
+- [fix(ci): run Playwright reviewers on pull_request](https://github.com/status-im/status-web/pull/1427)
 
 ### Website revamp: UI design and copy update
 
@@ -171,7 +172,7 @@ Translations will be reviewed internally, with Jinho proofreading Korean, and us
 * owner: Jules
 * status: done
 * start-date: 2026/10/01
-* end-date: 2026/11/10
+* end-date: 2026/12/15
 
 #### Description
 
@@ -186,3 +187,5 @@ Create dedicated roadmap tasks when a request grows into a substantial project.
 - [status-im/status-web#1349](https://github.com/status-im/status-web/issues/1349) [Status app website] add support for Status app message links
 - [status-im/status-web#1352](https://github.com/status-im/status-web/pull/1352) feat(status.app): support message links
 - [feat(status.app): claim new iOS deep link paths in the AASA file](https://github.com/status-im/status-web/pull/1424)
+- [chore(status.app): remove Status Connector from the website](https://github.com/status-im/status-web/pull/1430)
+- Unpublished the Status Wallet Connector extension from the Chrome Web Store.

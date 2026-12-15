@@ -94,6 +94,8 @@ Perform exploratory and regression testing, test new features in each release, a
 - [\[QA - Mobile & Desktop\] Zero onboarding: status-backend](https://github.com/status-im/status-app/issues/23489)
 - [\[QA - Mobile\] Zero onboarding: compatibility](https://github.com/status-im/status-app/issues/23490)
 - [\[QA - Mobile & Desktop\] Zero onboarding: security](https://github.com/status-im/status-app/issues/23491)
+- Prepared the Status 2.40 regression list and pilot test-day site.
+- [status-app#23553](https://github.com/status-im/status-app/pull/23553) removed the zero-onboarding test switch used to start the Android tests.
 
 ### Maintenance
 
@@ -131,6 +133,9 @@ Address flaky tests and assist developers with test changes in pull requests as 
 - [status-im/status-app#23403](https://github.com/status-im/status-app/pull/23403) ci: add AI review on ai-review label (one-week trial, off by default)
 - [status-im/status-app#23386](https://github.com/status-im/status-app/issues/23386) \[Android\] App stops responding when the browser opens under UiAutomator2
 - [ci(ai-review): trigger on pull_request instead of pull_request_target](https://github.com/status-im/status-app/pull/23502)
+- [ci(e2e): run the Android gate in the nightly](https://github.com/status-im/status-app/pull/23569)
+- [fix(e2e_appium): reach the chat list before checking the Messages landing](https://github.com/status-im/status-app/pull/23585)
+- [ci(ai-review): drop the author association check](https://github.com/status-im/status-app/pull/23572)
 
 ### Coverage for existing features
 

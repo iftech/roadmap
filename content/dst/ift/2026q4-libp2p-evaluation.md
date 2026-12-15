@@ -53,12 +53,14 @@ and ensure they don't happen again.
 - Reports:
     - Tested Kademlia liveness-loop and bucket-rotation changes and updated the [nim-libp2p v2.4.0 regression report](https://app.notion.com/p/3dd8f96fb65c81c194b8ce51ea753a52).
     - [nim-libp2p v2.5.0 regression report](https://github.com/iftech/dst-reports/blob/main/nim-libp2p-regression/v2.5.0/v2.5.0.md)
+    - [nim-libp2p v2.5.2 regression report](https://github.com/iftech/dst-reports/blob/main/nim-libp2p-regression/v2.5.2/v2.5.2.md)
 - Other:
     - Ran nim-libp2p v2.5.0 regression tests at 1,000 nodes on Kubernetes and Shadow, including degraded, churn and partition scenarios.
     - Ran the cluster matrix at cap 1,100 to compare with v2.4.0.
     - Found increased yamux memory per node in builds using Chronos 4.2.2, also confirmed with Chronos 4.4.1.
     - Confirmed with a controlled rerun that the lower publish rate explains the v2.3.0 bandwidth gap; ran four v2.4.0 repeats to measure variation.
-
+    - Ran the nim-libp2p v2.5.2 regression campaign on the cluster and in Shadow.
+    - Found publishers delaying QUIC 50 KB message sends by up to 630 ms on nodes 3, 4 and 5, where CPU frequency was lower than on nodes 1 and 2.
 
 ### Interop at scale
 

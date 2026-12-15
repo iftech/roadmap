@@ -67,6 +67,11 @@ Triage issues, address regressions and compatibility problems, support downstrea
 - [status-im/nim-chronos#742](https://github.com/status-im/nim-chronos/pull/742) Add missing `asyncengine` nimdoc symbols
 - [docker-library/official-images#22631](https://github.com/docker-library/official-images/pull/22631) Add Nim 2.4.0 and 2.2.14.
 - [status-im/nimbus-common-workflow#46](https://github.com/status-im/nimbus-common-workflow/issues/46) Common workflow doesn't work for packages that use the Nim compiler API
+- [Bump websock to 0.5.x](https://github.com/status-im/nim-json-rpc/pull/312)
+- [Bump chronos to 4.6.x](https://github.com/status-im/nim-websock/pull/204)
+- [Fix flaky autobahn tests](https://github.com/status-im/nim-websock/pull/205)
+- [`isRelativeTo`: fix for paths on different drive or network on Windows](https://github.com/nim-lang/Nim/pull/26571)
+- [nimsuggest: don't recompile a module on every query when its buffer is unchanged](https://github.com/nim-lang/Nim/pull/26446)
 
 ### Nimlangserver improvements
 
@@ -211,6 +216,12 @@ Aim to benefit from incremental compilation and other applicable Nimony-related 
 - [status-im/nimbus-eth2#9483](https://github.com/status-im/nimbus-eth2/pull/9483) Fix `LightClientManager` stop function
 - [nim-lang/Nim#26828](https://github.com/nim-lang/Nim/pull/26828) IC: fields of a generic instance from another module lose their line info
 - [Fix #26826; IC: `localPassC` not applied to the extra C files of a split module](https://github.com/nim-lang/Nim/pull/26854)
+- [Fix missing imports in tests](https://github.com/status-im/nimbus-eth2/pull/9572)
+- [fixes #26889; IC refc: `invalid use of incomplete typedef` on a generic ref object](https://github.com/nim-lang/Nim/pull/26919)
+- [fixes #26891; IC: `{.exportc, dynlib.}` variable fails to link with 'multiple definition'...](https://github.com/nim-lang/Nim/pull/26903)
+- [fixes #26980; IC: `up references do not agree` error when a generic with closures is emitted into several modules](https://github.com/nim-lang/Nim/pull/26981)
+- [fixes #26927, #26928, #26933, #26934; IC compiling errors](https://github.com/nim-lang/Nim/pull/26962)
+- [fixes #26972, #26973; closure is lost when assigned through a lifted hook on `refc`](https://github.com/nim-lang/Nim/pull/26974)
 
 ### Nim lint
 
@@ -257,3 +268,9 @@ Provide initial rules for IFT projects, such as flagging `asyncSpawn`, with seve
 - Released Nim Lint 1.2.0 with improved targeted runs, source selection and ignored patterns, and the first stock header check.
 - Released Nim Lint 1.2.1 with a generic regular-expression pattern check.
 - Merged all 12 nim-libp2p lint checks, including two semantic checks.
+- [GitHub Action: Use comments instead of annotations](https://github.com/iftech/nim-lint/issues/11)
+- [add std output with total time execution summary](https://github.com/iftech/nim-lint/issues/10)
+- [configurable lint scope](https://github.com/iftech/nim-lint/issues/19)
+- [lint: no global values](https://github.com/iftech/nim-lint/issues/13)
+- [ci(lint): Add a check for global vars usage](https://github.com/iftech/nim-libp2p/pull/3673)
+- Released Nim Lint [1.3.0, 1.3.1 and 1.3.2](https://iftech.github.io/nim-lint/changelog.html), adding configurable lint strategies and a global-variable check.

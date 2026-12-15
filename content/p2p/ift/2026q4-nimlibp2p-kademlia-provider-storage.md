@@ -52,9 +52,9 @@ semantics, adding other operations only where existing DHT behavior requires the
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-kademlia-provider-storage:integration`
 * owner: Gabe
-* status: in progress (97%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/15
 
 #### Description
 
@@ -72,3 +72,4 @@ expiration, and locally provided key iteration across backends.
 - [iftech/nim-libp2p#3532](https://github.com/iftech/nim-libp2p/pull/3532) test(kad): custom store serves every storage call
 - [iftech/nim-libp2p#3535](https://github.com/iftech/nim-libp2p/pull/3535) feat(kad): store record gauges and store error counter
 - [feat(kad): serve provider addresses only within an address TTL](https://github.com/iftech/nim-libp2p/pull/3534)
+- Dropped the example usage from the Kademlia provider-storage work.

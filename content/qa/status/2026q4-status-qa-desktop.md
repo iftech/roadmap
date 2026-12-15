@@ -53,6 +53,9 @@ Report bugs and release risks and verify fixes with the Status team.
 - [Wallet History tab stays on the skeleton (does not load)](https://github.com/status-im/status-app/issues/23518)
 - [SIGSEGV: Illegal storage access when opening Messages after local pairing with message restore](https://github.com/status-im/status-app/issues/22315)
 - [SIGSEGV on Discover Communities when most curated communities are unknown (including featured)](https://github.com/status-im/status-app/issues/22444)
+- [test_spellingMenu_extensionClearsEntireUnderline fails from time to time](https://github.com/status-im/status-app/issues/23634)
+- [Settings sync right after local pairing is sent without a prekey bundle and never applied on the paired device](https://github.com/status-im/status-app/issues/23606)
+- [SIGSEGV: read from nil while loading fees if test.eth-rpc.status.im is down](https://github.com/status-im/status-app/issues/23577)
 
 ### Maintenance
 
@@ -112,6 +115,10 @@ Assist developers with test changes in pull requests.
 - [chore(@e2e): fix failure summary script](https://github.com/status-im/status-app/pull/23421)
 - [Fix Windows nightly E2E: quit shortcut, testnet toggle, WSL fleet](https://github.com/status-im/status-app/pull/23472)
 - [chore(@e2e): skip keycard test on macOS temporarily](https://github.com/status-im/status-app/pull/23458)
+- [chore(@e2e): cleanup](https://github.com/status-im/status-app/pull/23587)
+- [chore(@e2e): fix nightly failures](https://github.com/status-im/status-app/pull/23584)
+- [chore(@e2e): fix race condition in benchmarks test](https://github.com/status-im/status-app/pull/23557)
+- [chore(@e2e): bump benchmarks test timeout](https://github.com/status-im/status-app/pull/23552)
 
 ### Performance tests for desktop application on Windows
 
@@ -170,6 +177,10 @@ Choose scenarios as feature scope and the automation backlog are clarified with 
 - [test(e2e): fix deep links on Windows and Linux](https://github.com/status-im/status-app/pull/23516)
 - [test(e2e): cover desktop open-file handoff in e2e and nim](https://github.com/status-im/status-app/pull/23452)
 - [tests: stop hiding auto-login behind test mode](https://github.com/status-im/status-app/pull/23429)
+- [tests(@e2e): minimise on close](https://github.com/status-im/status-app/pull/23633)
+- [tests(@qml): search content types and browser clear data](https://github.com/status-im/status-app/pull/23603)
+- [tests: add test for syncing devices with already existing profile and some regression UI tests](https://github.com/status-im/status-app/pull/23595)
+- [tests(@e2e): zero onboarding tests](https://github.com/status-im/status-app/pull/23553)
 
 ### Performance tests for desktop application on Mac
 

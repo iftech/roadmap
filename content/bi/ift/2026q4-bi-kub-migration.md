@@ -32,3 +32,4 @@ Migrate GitHub data extraction to the new Kubernetes environment for Airbyte.
 * GitHub extraction configured in Airbyte on the new Kubernetes environment.
 * Validation of a successful extraction run and availability of the extracted GitHub data in its destination.
 * Rebuilt the BI environment and restored Twitter, Forum and Umami data extractions.
+* Restoring GitHub, X, YouTube, forum, Shopify, website-analytics and Logos-log data extractions after the environment rebuild.

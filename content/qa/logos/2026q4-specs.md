@@ -21,7 +21,7 @@ Keep published documents consistent, usable by developers, and aligned with feed
 
 * fully qualified name: `ift-ts:qa:logos:2026q4-specs:lip-maintenance`
 * owner: florin
-* status: not started
+* status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -34,12 +34,13 @@ Implement site rules, features, and improvements agreed with the teams.
 
 - PRs correcting content, metadata, and publication issues.
 - Site improvements and tracked maintenance issues.
+- [fix: resolve Dependabot dependency vulnerabilities](https://github.com/logos-co/logos-lips/pull/598)
 
 ### Review Specs
 
 * fully qualified name: `ift-ts:qa:logos:2026q4-specs:review-specs`
 * owner: florin
-* status: not started
+* status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
