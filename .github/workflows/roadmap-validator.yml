@@ -28,40 +28,46 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.x'
 
       - name: Install dependencies
         run: pip install --disable-pip-version-check --no-cache-dir pyyaml
 
-      - name: Detect changed markdown files
-        if: ${{ github.event_name != 'workflow_dispatch' }}
-        id: changed-files
-        uses: tj-actions/changed-files@v42
-        with:
-          files: |
-            content/**/*.md
-
       - name: Run roadmap validator
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_PATHS: ${{ inputs.paths }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
-          set -eo pipefail
+          python - <<'PY'
+          import os
+          import shlex
+          import subprocess
+          import sys
 
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            TARGETS="${{ github.event.inputs.paths }}"
-          else
-            TARGETS="${{ steps.changed-files.outputs.all_changed_files }}"
-            if [ -z "$TARGETS" ]; then
-              echo "No roadmap markdown changes detected."
-              exit 0
-            fi
-          fi
+          if os.environ["EVENT_NAME"] == "workflow_dispatch":
+              targets = shlex.split(os.environ["INPUT_PATHS"])
+          else:
+              changed = subprocess.check_output([
+                  "git", "diff", "--name-only", "--diff-filter=ACMR", "-z",
+                  f'{os.environ["BASE_SHA"]}...{os.environ["HEAD_SHA"]}',
+                  "--", ":(glob)content/**/*.md",
+              ])
+              targets = [os.fsdecode(path) for path in changed.split(b"\0") if path]
+              if not targets:
+                  print("No roadmap markdown changes detected.")
+                  sys.exit(0)
 
-          echo "Validating targets:"
-          printf '%s\n' $TARGETS
-          python tools/roadmap_validator/validate.py $TARGETS
+          print("Validating targets:", targets or ["content"], flush=True)
+          subprocess.run([
+              sys.executable, "tools/roadmap_validator/validate.py", *targets,
+          ], check=True)
+          PY
