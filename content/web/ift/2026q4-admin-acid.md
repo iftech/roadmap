@@ -43,7 +43,7 @@ Absorb Notion API version bumps and deprecations, repair syncs that drift when o
 
 * fully qualified name: `ift-ts:web:ift:2026q4-admin-acid:notion-emailing`
 * owner: JulesFiliot
-* status: in progress (25%)
+* status: in progress (50%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -64,6 +64,9 @@ Ship the template and trigger changes stakeholders request during the quarter, a
 - [ci(email-templates): back up email templates nightly](https://github.com/acid-info/admin-acid.logos.co/pull/139)
 - [ci(nightly): split template backup age math for semgrep](https://github.com/acid-info/admin-acid.logos.co/pull/142)
 - [chore(forms): remove the unused take-action route](https://github.com/acid-info/admin-acid.logos.co/pull/147)
+- [feat(newsletters): verify hCaptcha on subscribe](https://github.com/acid-info/admin-acid.logos.co/pull/150)
+- [fix(cors): allow nimbus.team origin](https://github.com/acid-info/admin-acid.logos.co/pull/155)
+- Restored welcome emails for Logos Newsletter and Regional Newsletter signups in [newsletter auto-replies](https://admin-acid.logos.co/forms/auto-reply).
 
 ### Ad hoc requests
 
@@ -121,3 +124,11 @@ Create a dedicated roadmap task when a request grows into a substantial project.
 - [fix(admin-acid.logos.co): bypass oauth on public API routes](https://github.com/status-im/infra-sites/issues/178)
 - [fix(runtime): update Node to 24.23.0 and patch Alpine CVEs](https://github.com/acid-info/admin-acid.logos.co/pull/144)
 - [fix(redis): pin 8.2.11 and renew advisory review](https://github.com/acid-info/admin-acid.logos.co/pull/145)
+- [Admin Acid documentation sync](https://github.com/acid-info/admin-acid.logos.co/pull/152)
+- [December Logos security scan: fixes and remaining follow-ups](https://github.com/acid-info/admin-acid.logos.co/issues/153)
+- [chore(admin-acid): add and update environment variables](https://github.com/status-im/infra-sites/issues/187)
+- [fix(deps): patch next, glob and minimatch advisories](https://github.com/acid-info/admin-acid.logos.co/pull/143)
+- [fix(redis): pin 8.2.13 and renew advisory review](https://github.com/acid-info/admin-acid.logos.co/pull/156)
+- [ci(image-scan): scan only when image inputs change](https://github.com/acid-info/admin-acid.logos.co/pull/157)
+- Fixed local events after correcting the Luma API key with new Infra environment variables.
+- Reconciled the November Logos security checklist and documented completed fixes and remaining follow-ups in the December scan.

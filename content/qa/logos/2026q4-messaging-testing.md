@@ -23,7 +23,7 @@ Adapt tests to messaging component changes, address regressions, and keep covera
 * owner: Florin/Radek
 * status: done
 * start-date: 2026/10/01
-* end-date: 2026/10/13
+* end-date: 2026/12/15
 
 #### Description
 
@@ -38,6 +38,7 @@ Port the remaining scenarios to the repository's E2E workflow, preserve relevant
 - [logos-messaging/logos-delivery-python-bindings#9](https://github.com/logos-messaging/logos-delivery-python-bindings/pull/9) chore: bump logos-delivery and move the wrapper to the CBOR ABI
 - [status-im/status-go#7816](https://github.com/status-im/status-go/pull/7816) ci: test Logos Delivery nightly and issue reporting in Jenkins
 - [logos-messaging/logos-delivery#4422](https://github.com/logos-messaging/logos-delivery/pull/4422) test: include orphaned suites
+- [ci: run nightly UI tests against Logos Delivery nightly](https://github.com/status-im/status-app/pull/23605)
 
 ### Maintenance
 

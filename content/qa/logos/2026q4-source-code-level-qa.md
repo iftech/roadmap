@@ -140,3 +140,5 @@ Prototype an AI code analysis workflow covering:
 - [vacp2p/zerokit#458](https://github.com/vacp2p/zerokit/issues/458) FFI slashing functions return the recovered secret as opaque FFI_SecretFr, not a plain FFI_Fr (F-d5a673a0)
 - [vacp2p/zerokit#459](https://github.com/vacp2p/zerokit/issues/459) generateProof traps on a zkey/graph pair from different circuits instead of returning an error (F-17e8e7d1)
 - [iftech/qa-audits#48](https://github.com/iftech/qa-audits/issues/48) \[REPORT\] \[RFP-004\] Privacy-Preserving Decentralized Exchange (DEX): QA audit report (lez-programs@1cfaa5e)
+- [feat(memory): per-repository memory limits, admission by memory, start gap](https://github.com/iftech/bork/pull/25)
+- [feat(audit): reader budgets for a finding's text](https://github.com/iftech/bork/pull/27)

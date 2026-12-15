@@ -89,6 +89,13 @@ Add regression coverage for fixes and update usage documentation when behavior c
 - [Make nimble build and nimble run debug builds again, as documented](https://github.com/nim-lang/nimble/pull/1953)
 - [Report a loop of package aliases instead of following it](https://github.com/nim-lang/nimble/pull/1952)
 - [Reject a second & in a version range before parsing the rest](https://github.com/nim-lang/nimble/pull/1951)
+- [Bump 0.28.1](https://github.com/nim-lang/nimble/pull/1968)
+- [Fetch the tags of a new clone before trusting the version cache. Fixes #1964](https://github.com/nim-lang/nimble/pull/1966)
+- [Warn when a locked package doesn't match the lock file's checksum](https://github.com/nim-lang/nimble/pull/1965)
+- [Isolate package-list test fixtures from the public registry](https://github.com/nim-lang/nimble/pull/1963)
+- [Warn when a package comes from another repository than its package li…](https://github.com/nim-lang/nimble/pull/1962)
+- [Check downloaded Nim archives against their published checksums](https://github.com/nim-lang/nimble/pull/1961)
+- Released Nimble 0.28.1.
 
 ### CI integration review
 

@@ -42,6 +42,8 @@ Define concrete testing scope with the program and project owners as deliverable
 - [\[REPORT\] \[RFP-020\] RedStone Oracle / Kanon: QA audit report (kanon@322e359)](https://github.com/iftech/qa-audits/issues/82)
 - [\[REPORT\] \[RFP-008\] Lending & Borrowing / Argo: QA audit report (argo@de4e523)](https://github.com/iftech/qa-audits/issues/84)
 - [\[REPORT\] \[RFP-016\] LBP Launchpad: QA audit report (lez-weighted-math@f99195f)](https://github.com/iftech/qa-audits/issues/128)
+- [\[REPORT\] \[RFP-015\] Bonding-Curve Launchpad: QA audit report (logos-launchpad@2efd37f)](https://github.com/iftech/qa-audits/issues/152)
+- Completed the [RFP-015 Bonding-Curve Launchpad](https://github.com/logos-co/rfp/blob/master/RFPs/RFP-015-bonding-curve-launchpad.md) audit.
 
 ### Lambda Prizes submissions QA
 

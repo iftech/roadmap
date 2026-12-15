@@ -155,7 +155,7 @@ Test early negotiation and optimistic protocol selection ([PR 3216](https://gith
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:logos-libp2p-module-coverage`
 * owner: Radek
-* status: in progress (10%)
+* status: in progress (25%)
 * start-date: 2026/11/03
 * end-date: 2026/12/31
 
@@ -166,6 +166,12 @@ Identify missing test coverage in [logos-libp2p-module](https://github.com/logos
 #### Deliverables
 
 - A coverage-gap report and follow-up issues.
+- [test(service-disco): add repro tests for #3653 and #2430](https://github.com/iftech/nim-libp2p/pull/3667)
+- [cbind: service_disco_register_interest returns true when the interest is already registered](https://github.com/iftech/nim-libp2p/issues/3644)
+- [service-disco: advertiser fills empty registration slots only at the 10-minute maintenance tick](https://github.com/iftech/nim-libp2p/issues/3653)
+- [cbind: service discovery durations that the binding accepts overflow and end the process](https://github.com/iftech/nim-libp2p/issues/3656)
+- [service-disco: message metrics label the type as ok(register) instead of register](https://github.com/iftech/nim-libp2p/issues/3670)
+- [cbind: service_disco_start does not restore adverts, and advertising them again fails](https://github.com/iftech/nim-libp2p/issues/3669)
 
 ### Unified Testing Migration
 

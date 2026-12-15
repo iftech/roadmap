@@ -25,7 +25,7 @@ Select concrete work with stakeholders as needs arise and record the scope and a
 - owner: Jinho/JulesFiliot
 - status: done
 - start-date: 2026/10/01
-- end-date: 2026/10/20
+- end-date: 2026/12/15
 
 #### Description
 
@@ -131,6 +131,17 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [perf(web): build pages from the media script's CMS read](https://github.com/logos-co/logos-web/pull/387)
 - [chore(repo): remove the logos-crm and logos-demos apps](https://github.com/logos-co/logos-web/pull/393)
 - Rotated the Logos CMS GitHub app secret keys with Jakub.
+- [fix(web): replace retired Discord invites in press content](https://github.com/logos-co/logos-web/pull/416)
+- [fix: update roadmap Discord invite](https://github.com/logos-co/roadmap/pull/631)
+- [docs: remove outdated documentation files](https://github.com/logos-co/logos-web/pull/418)
+- [docs(repo): sync docs with develop (up to fab6516)](https://github.com/logos-co/logos-web/pull/413)
+- [docs(repo): sync docs with develop (up to 9091d7e)](https://github.com/logos-co/logos-web/pull/419)
+- [chore(e2e): bump the playwright group across 1 directory with 2 updates](https://github.com/logos-co/logos-web/pull/409)
+- [fix(cms): scope GitHub App tokens and gate production actions](https://github.com/logos-co/logos-web/pull/426)
+- [fix(web): serve crisp PriFi supply chain illustrations](https://github.com/logos-co/logos-web/pull/411)
+- [fix(web): restore admin-acid newsletter signups](https://github.com/logos-co/logos-web/pull/412)
+- [chore(web): remove the funnel manual location flag](https://github.com/logos-co/logos-web/pull/414)
+- [fix(ci): run Playwright reviewers on pull_request](https://github.com/logos-co/logos-web/pull/420)
 
 ### Past Present Future: content update and migration
 
@@ -138,7 +149,7 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - owner: Jinho
 - status: done
 - start-date: 2026/10/01
-- end-date: 2026/10/06
+- end-date: 2026/12/15
 
 #### Description
 
@@ -161,6 +172,8 @@ Document ownership, dependencies, and acceptance criteria before work that cross
 - [logos-co/logos-web#344](https://github.com/logos-co/logos-web/pull/344) Add TomorrowMart to Past Present Future
 - [logos-co/logos-web#348](https://github.com/logos-co/logos-web/pull/348) Update TomorrowMart's Morocco inflation rate
 - Published [TomorrowMart](https://logos.co/past-present-future/tomorrowmart) with country/year controls, search, basket and receipt interactions, background video and social artwork.
+- [feat: add community museum exhibits for December](https://github.com/logos-co/logos-web/pull/394)
+- Published 10 December community exhibits with supplied images and curator credits, bringing the [Museum of Civil Liberties](https://logos.co/past-present-future/museum-of-civil-liberties) to 37 exhibits.
 
 ### Logos Zine
 
@@ -168,7 +181,7 @@ Document ownership, dependencies, and acceptance criteria before work that cross
 - owner: Jinho
 - status: done
 - start-date: 2026/10/12
-- end-date: 2026/10/27
+- end-date: 2026/12/15
 
 #### Description
 
@@ -188,6 +201,8 @@ Before implementation, collect the final PDF, approved copy and assets, and a de
 - [logos-co/logos-web#246](https://github.com/logos-co/logos-web/pull/246) fix(web): make zine generation independent of system fonts
 - Published the [Logos zine catalogue and PDF readers](https://logos.co/zines).
 - [logos-co/logos-web#254](https://github.com/logos-co/logos-web/pull/254) fix(web): update LAN 02 with corrected PDF
+- [feat(web): add Local Area Network Issue 03](https://github.com/logos-co/logos-web/pull/415)
+- Published the [December Local Area Network issue](https://logos.co/zines/lan-03) with all 24 pages, a searchable reader, table of contents and original print PDF.
 
 ### Node Program landing page
 
@@ -216,7 +231,7 @@ This is a large page, so kick off requirements, copy, and design with the Comms 
 - owner: Jinho
 - status: done
 - start-date: 2026/10/01
-- end-date: 2026/11/03
+- end-date: 2026/12/15
 
 #### Description
 
@@ -233,6 +248,8 @@ Make the page more explanatory, expand its content, and focus it on conversion.
 - [logos-co/logos-web#253](https://github.com/logos-co/logos-web/pull/253) fix(web): use full-resolution Basecamp build screenshot
 - [logos-co/logos-web#259](https://github.com/logos-co/logos-web/pull/259) fix(web): clarify Basecamp participation copy
 - [logos-co/logos-web#347](https://github.com/logos-co/logos-web/pull/347) fix: update Basecamp node guide version label
+- [fix(web): add pre-launch dialog for Basecamp app cards](https://github.com/logos-co/logos-web/pull/422)
+- [Basecamp page: "Load app →" does nothing when Basecamp isn't installed](https://github.com/logos-co/logos-web/issues/421)
 
 ### RFP and Lambda Prize landing page updates
 
@@ -260,10 +277,10 @@ Audit the current pages and agree a design strategy with Comms before starting t
 ### Parallel Societies campaign landing page
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-website:parallel-societies-lp`
-- owner: Jinho/JulesFiliot
-- status: not started
+- owner: Jinho
+- status: done
 - start-date: 2026/11/01
-- end-date: 2026/11/30
+- end-date: 2026/12/15
 
 #### Description
 
@@ -275,6 +292,9 @@ The page links out to other properties, such as Luma, for details. It is not mea
 - Approved copy, event list, and media for past Parallel Societies events.
 - A responsive campaign page with outbound links to event properties.
 - Desktop and mobile QA.
+- [Restore the Parallel Society static homepage and policy pages](https://github.com/acid-info/parallel-society/pull/4)
+- Restored the [Parallel Society homepage](https://ps.logos.co/) as a static site without Sanity, using archived speaker profiles, schedules and the coalition directory.
+- Restored the [Parallel Society policy pages](https://github.com/acid-info/parallel-society/commit/edcc5043ca7955f05b21d5fc2fead4e03f1d0163).
 
 ### Thesis Phase 3 deployment
 
@@ -319,9 +339,9 @@ Design and production ownership (in-house or agency) is still to be decided. Con
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-website:ad-hoc-features`
 - owner: Jinho/JulesFiliot
-- status: in progress (90%)
+- status: done
 - start-date: 2026/10/01
-- end-date: 2026/10/20
+- end-date: 2026/12/15
 
 #### Description
 
@@ -360,3 +380,11 @@ Create dedicated roadmap tasks when a request grows into a substantial project.
 - [logos-co/logos-web#357](https://github.com/logos-co/logos-web/pull/357) fix(web): restore Field Station button feedback and content motion
 - [logos-co/logos-web#359](https://github.com/logos-co/logos-web/pull/359) fix(web): update Field Station OG image to 30 residents
 - Published the [Field Station case study](https://logos.co/case-studies/field-station) with a responsive project carousel and Basecamp diagram.
+- [feat(web): scaffold the Gateway case study](https://github.com/logos-co/logos-web/pull/405)
+- [fix(web): update the Gateway case study social preview image](https://github.com/logos-co/logos-web/pull/459)
+- [fix(web): link the Railgun next case study to Gateway](https://github.com/logos-co/logos-web/pull/460)
+- [feat(web): add the case studies index and its navigation](https://github.com/logos-co/logos-web/pull/366)
+- [fix(web): index the case studies page and Gateway](https://github.com/logos-co/logos-web/pull/461)
+- [fix(web): relabel Basecamp checksums link](https://github.com/logos-co/logos-web/pull/424)
+- Published the [Gateway case study](https://logos.co/case-studies/gateway) with responsive layouts, an atomic-swap diagram and reviewed text.
+- Published the [Case Studies index](https://logos.co/case-studies), added it to Explore and verified the index and Gateway in the production sitemap.

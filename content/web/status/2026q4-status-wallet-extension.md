@@ -24,7 +24,7 @@ Select concrete work with stakeholders as needs arise and record scope and accep
 * owner: Jules
 * status: done
 * start-date: 2026/10/01
-* end-date: 2026/11/03
+* end-date: 2026/12/15
 
 #### Description
 
@@ -54,6 +54,8 @@ Investigate production failures reported by users or stakeholders and ship hotfi
 - [status-im/status-web#1381](https://github.com/status-im/status-web/pull/1381) fix(wallet): bound dapp-requested permissions
 - [status-im/status-web#1382](https://github.com/status-im/status-web/pull/1382) fix(wallet): reject internal API calls from non-extension senders
 - [status-im/status-web#1383](https://github.com/status-im/status-web/pull/1383) fix(wallet): ignore provider requests from sandboxed documents
+- [fix(wallet): show requesting origin in approval popup](https://github.com/status-im/status-web/pull/1358)
+- [Security checklist](https://github.com/acid-info/security-checks/issues/1)
 
 ### Ad hoc requests
 

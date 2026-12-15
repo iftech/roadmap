@@ -26,7 +26,7 @@ Shared AI workflow tooling is tracked separately under [[web/ift/2026q4-ai-tooli
 * owner: Jinho/JulesFiliot
 * status: done
 * start-date: 2026/10/01
-* end-date: 2026/10/13
+* end-date: 2026/12/15
 
 #### Description
 
@@ -63,3 +63,16 @@ Resolve shared infrastructure or tooling failures, coordinate with Infra where n
 - [feat(route-access): show route access on the dashboard](https://github.com/acid-info/ift-pulse/pull/14)
 - Restored roadmap.vac.dev, cms.logos.co, psc.logos.co and ps.logos.co with Infra.
 - Shut down guide.logos.co, peripatos.free.technology and assembly.logos.co with Infra.
+- [ci(release): publish with npm trusted publishing](https://github.com/acid-info/logos-docusaurus-plugins/pull/320)
+- [fix(ci): declare typescript in packages that build with tsc](https://github.com/acid-info/logos-docusaurus-plugins/pull/321)
+- [fix(logos-docusaurus-theme): read the admin-acid subscribe response](https://github.com/acid-info/logos-docusaurus-plugins/pull/319)
+- [chore: release v1.0.4](https://github.com/acid-info/logos-docusaurus-plugins/pull/324)
+- [fix(newsletter): read the admin-acid subscribe response](https://github.com/status-im/nimbus-site/pull/182)
+- [docs: update service units and spec links](https://github.com/iftech/research.logos.co/pull/214)
+- Published lip.logos.co and fixed its build issues.
+- Released v1.0.4 of eight logos-docusaurus-plugins packages with the newsletter form fix.
+- Updated [Freequencies](https://freequencies-web.vercel.app/) event and archive content: [content commit](https://github.com/acid-info/freequencies-web/commit/748cf9e9359a985fb1991899c2619ffc34f00f4a)
+- [Update Freequencies site content and artist imagery](https://github.com/acid-info/freequencies-web/commit/29c0ec86e643db133a553364e259b2982c48e78f)
+- [Update Freequencies responsive layouts](https://github.com/acid-info/freequencies-web/commit/f764a5a07c7a7a1c24a96c3f47d10ff93e01c05a)
+- [Add the Freequencies language dropdown](https://github.com/acid-info/freequencies-web/commit/c365d84d716c96eaa8d7e0b5627dc23e253639d0)
+- Updated the [Logos Research forum welcome post](https://forum.research.logos.co/t/welcome-to-logos-research/7), category names, logo and site title.
