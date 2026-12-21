@@ -142,6 +142,11 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [fix(web): restore admin-acid newsletter signups](https://github.com/logos-co/logos-web/pull/412)
 - [chore(web): remove the funnel manual location flag](https://github.com/logos-co/logos-web/pull/414)
 - [fix(ci): run Playwright reviewers on pull_request](https://github.com/logos-co/logos-web/pull/420)
+- [fix(web): subscribe UK Debt signups to the Logos newsletter](https://github.com/logos-co/logos-web/pull/537)
+- [fix(web): block cross-origin use of zine PDFs and media](https://github.com/logos-co/logos-web/pull/533)
+- [fix(package): rename project to logos-web in package.json](https://github.com/logos-co/logos-web/pull/527)
+- [fix(content): point misrouted docs and sample app links at the right pages](https://github.com/logos-co/logos-web/pull/484)
+- [fix(content): update the node content for testnet v0.4](https://github.com/logos-co/logos-web/pull/483)
 
 ### Past Present Future: content update and migration
 
@@ -250,6 +255,9 @@ Make the page more explanatory, expand its content, and focus it on conversion.
 - [logos-co/logos-web#347](https://github.com/logos-co/logos-web/pull/347) fix: update Basecamp node guide version label
 - [fix(web): add pre-launch dialog for Basecamp app cards](https://github.com/logos-co/logos-web/pull/422)
 - [Basecamp page: "Load app →" does nothing when Basecamp isn't installed](https://github.com/logos-co/logos-web/issues/421)
+- [fix(content): match the Basecamp wallet privacy copy to what the apps do](https://github.com/logos-co/logos-web/pull/482)
+- [fix(content): small accuracy fixes on the Basecamp and stack pages](https://github.com/logos-co/logos-web/pull/485)
+- [fix(content): say the Basecamp node runs on macOS and Linux](https://github.com/logos-co/logos-web/pull/481)
 
 ### RFP and Lambda Prize landing page updates
 

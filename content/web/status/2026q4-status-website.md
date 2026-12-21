@@ -22,7 +22,7 @@ Select concrete work with stakeholders as needs arise and record the scope and a
 ### Maintenance
 
 * fully qualified name: `ift-ts:web:status:2026q4-status-website:maintenance`
-* owner: JulesFiliot
+* owner: Jinho/JulesFiliot
 * status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/15
@@ -81,6 +81,8 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [docs(repo): sync docs with develop (up to ec77828)](https://github.com/status-im/status-web/pull/1425)
 - [fix(status.app): port the webpack build config to turbopack](https://github.com/status-im/status-web/pull/1414)
 - [fix(ci): run Playwright reviewers on pull_request](https://github.com/status-im/status-web/pull/1427)
+- [fix(status.app): stop 500s on malformed share links](https://github.com/status-im/status-web/pull/1436)
+- [fix(status-js): accept unpadded and zero-member url data](https://github.com/status-im/status-web/pull/1435)
 
 ### Website revamp: UI design and copy update
 

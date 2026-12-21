@@ -22,9 +22,9 @@ Human approval before merge stays a hard requirement for every tool here.
 
 * fully qualified name: `ift-ts:web:ift:2026q4-ai-tooling:monorepo`
 * owner: JulesFiliot
-* status: in progress (80%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 
@@ -39,9 +39,9 @@ Consolidate ai-review and ai-docs-sync in [acid-info/ai-tools](https://github.co
 
 * fully qualified name: `ift-ts:web:ift:2026q4-ai-tooling:ai-review`
 * owner: JulesFiliot
-* status: in progress (60%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 
@@ -65,9 +65,9 @@ Onboard remaining Web repositories and keep the `@v1` tag stable for consumers.
 
 * fully qualified name: `ift-ts:web:ift:2026q4-ai-tooling:ai-auto-fix`
 * owner: JulesFiliot
-* status: not started
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 
@@ -76,18 +76,15 @@ Nothing exists yet, so the task starts from specification: which finding severit
 Reuse the ai-review pipeline's shape -- reusable workflow, zero npm dependencies, Node 22 `fetch`, pinned `@v1` -- and keep every produced change inside normal PR review with no branch-protection bypass.
 
 #### Deliverables
-
-- Written specification covering eligible findings, trigger mechanism, patch delivery, and refusal rules.
-- Prototype workflow producing patches against real ai-review findings on Web repositories.
-- Documented guardrails: disallowed change types, secret handling, and required human approval before merge.
+- Closed the ai-auto-fix proposal as superseded by the planned Hermes agent system.
 
 ### ai-docs-sync
 
 * fully qualified name: `ift-ts:web:ift:2026q4-ai-tooling:ai-docs-sync`
 * owner: JulesFiliot
-* status: in progress (90%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 

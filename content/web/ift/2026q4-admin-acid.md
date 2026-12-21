@@ -23,9 +23,9 @@ Work arrives from operators and stakeholders during the quarter, so scope is agr
 
 * fully qualified name: `ift-ts:web:ift:2026q4-admin-acid:notion-infrastructure`
 * owner: JulesFiliot
-* status: in progress (10%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 
@@ -43,9 +43,9 @@ Absorb Notion API version bumps and deprecations, repair syncs that drift when o
 
 * fully qualified name: `ift-ts:web:ift:2026q4-admin-acid:notion-emailing`
 * owner: JulesFiliot
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 
@@ -71,7 +71,7 @@ Ship the template and trigger changes stakeholders request during the quarter, a
 ### Ad hoc requests
 
 * fully qualified name: `ift-ts:web:ift:2026q4-admin-acid:ad-hoc-requests`
-* owner: JulesFiliot
+* owner: Jinho/JulesFiliot
 * status: done
 * start-date: 2026/10/01
 * end-date: 2026/10/20

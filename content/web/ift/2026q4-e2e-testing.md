@@ -23,9 +23,9 @@ Playwright is the proposed runner since it covers both browsers; reuse the exist
 
 * fully qualified name: `ift-ts:web:ift:2026q4-e2e-testing:status-app`
 * owner: Jules
-* status: in progress (95%)
+* status: done
 * start-date: 2026/10/05
-* end-date: 2026/10/30
+* end-date: 2026/12/21
 
 #### Description
 
@@ -38,14 +38,16 @@ Check that each page loads without errors, that key elements (navigation, hero, 
 - Smoke tests for critical pages and key elements, plus navigation tests for the main user journeys, passing in Chromium and Firefox.
 - [status-im/status-web#1348](https://github.com/status-im/status-web/pull/1348) test(e2e): add daily status.app suite
 - [feat(e2e): run daily suite on firefox](https://github.com/status-im/status-web/pull/1390)
+- Established the operational status.app E2E suite; subsequent coverage and framework changes move to maintenance.
+- [fix(e2e): search blog posts by their full title](https://github.com/status-im/status-web/pull/1439)
 
 ### logos.co E2E suite
 
 * fully qualified name: `ift-ts:web:ift:2026q4-e2e-testing:logos-co`
 * owner: Jules
-* status: in progress (95%)
+* status: done
 * start-date: 2026/10/19
-* end-date: 2026/11/20
+* end-date: 2026/12/21
 
 #### Description
 
@@ -59,14 +61,15 @@ Cover the new `/media` article and podcast routes once they reach production thr
 - `/media` coverage and a redirect sample added after the media cutover.
 - [logos-co/logos-web#273](https://github.com/logos-co/logos-web/pull/273) test(e2e): add daily e2e suite for the web site
 - [feat(e2e): run daily suite on firefox](https://github.com/logos-co/logos-web/pull/320)
+- Established the operational logos.co E2E suite; subsequent coverage and framework changes move to maintenance.
 
 ### Nightly runs and reporting
 
 * fully qualified name: `ift-ts:web:ift:2026q4-e2e-testing:nightly-ci`
 * owner: Jules
-* status: in progress (90%)
+* status: done
 * start-date: 2026/11/02
-* end-date: 2026/12/04
+* end-date: 2026/12/21
 
 #### Description
 
@@ -91,3 +94,4 @@ Keep the runs trustworthy: retry once before failing, keep traces and screenshot
 - [chore(ci): request reviewers on Playwright upgrade PRs](https://github.com/logos-co/logos-web/pull/338)
 - [fix(e2e): abort the run when the site does not answer](https://github.com/status-im/status-web/pull/1399)
 - [fix(e2e): abort the run when the site does not answer](https://github.com/logos-co/logos-web/pull/336)
+- Established operational nightly E2E runs and reporting; subsequent work focuses on maintenance and enhancements.

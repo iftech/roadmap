@@ -21,9 +21,9 @@ Show shipped website features, fixes, and improvements to the organization, shar
 
 * fully qualified name: `ift-ts:web:ift:2026q4-demos:ift-townhall`
 * owner: unassigned
-* status: not started
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 

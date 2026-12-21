@@ -119,9 +119,9 @@ Merge and deploy the migration only after the credentialed Jenkins build succeed
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:redirect-cutover`
 - owner: Jinho
-- status: in progress (50%)
+- status: done
 - start-date: 2026/10/26
-- end-date: 2026/11/13
+- end-date: 2026/12/21
 
 #### Description
 
@@ -138,14 +138,15 @@ Keep the query string on every redirect. Do not redirect CMS preview, API, or as
 - Verification that temporary exceptions such as required preview, API, and asset paths still return the expected response until their retirement task is complete.
 - A rollback procedure for redirect or feed regressions.
 - Completed blog.logos.co redirects to logos.co/media with Infra.
+- Completed the legacy blog redirects and migrated sitemap, canonical URL and RSS feed handling.
 
 ### Remove legacy dependencies and retire the blog frontend
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:legacy-retirement`
 - owner: Jinho
-- status: in progress (80%)
+- status: done
 - start-date: 2026/11/09
-- end-date: 2026/12/04
+- end-date: 2026/12/21
 
 #### Description
 
@@ -162,14 +163,16 @@ When logs and workflow checks show that the legacy frontend is no longer require
 - Legacy blog frontend decommissioned by Infra, with Strapi and other retained content services explicitly excluded.
 - Post-decommission checks covering production pages, builds, previews, feeds, search, and redirects.
 - [status-im/infra-sites#168](https://github.com/status-im/infra-sites/issues/168) Followed up with Infra on retiring the old blog after the redirects were configured; waiting for confirmation from the Comms team before requesting shutdown
+- Scraped the legacy business-unit blogs, migrated their content to Ghost, and shut down the old blog frontends.
+- [docs: remove obsolete media migration and OSS scanner documentation](https://github.com/logos-co/logos-web/pull/526)
 
 ### Monitor SEO, content integrity, and operational health
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:post-cutover-monitoring`
 - owner: Jinho
-- status: in progress (90%)
+- status: done
 - start-date: 2026/11/02
-- end-date: 2026/12/31
+- end-date: 2026/12/21
 
 #### Description
 
@@ -186,11 +189,12 @@ Track old URLs moving to redirect status and new `/media` URLs becoming the inde
 - A migration closeout note summarising completed cutover work, retained services, known follow-ups, and final ownership.
 - [fix(web): repair migrated article rendering and references](https://github.com/logos-co/logos-web/pull/410)
 - [fix(web): guard KaTeX formula rendering against stack overflow](https://github.com/logos-co/logos-web/pull/425)
+- Completed the Q4 SEO and feed migration checks covering sitemaps, canonical URLs and RSS feeds.
 
 ### Move Logos media from Strapi to the Logos CMS
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:strapi-to-logos-cms`
-- owner: JulesFiliot
+- owner: Jinho/JulesFiliot
 - status: in progress (70%)
 - start-date: 2026/11/26
 - end-date: 2026/12/31
@@ -217,9 +221,11 @@ The work is planned in [logos-co/logos-web#375](https://github.com/logos-co/logo
 - [logos-co/logos-web#440](https://github.com/logos-co/logos-web/pull/440) feat(cms): one-click publish for press records
 - [logos-co/logos-web#441](https://github.com/logos-co/logos-web/pull/441) feat(cms): live preview for press records
 - [logos-co/logos-web#444](https://github.com/logos-co/logos-web/pull/444) chore(content): import press content and images from Strapi
-- [logos-co/logos-web#451](https://github.com/logos-co/logos-web/pull/451) fix(content): request Actions permission only for Actions calls
-- [logos-co/logos-web#445](https://github.com/logos-co/logos-web/pull/445) feat(web): read /media from content/press instead of Strapi
-- [logos-co/logos-web#446](https://github.com/logos-co/logos-web/pull/446) chore(repo): retire the Strapi press importer
+- [logos-co/logos-web#451](https://github.com/logos-co/logos-web/pull/451) fix(content): scope CMS tokens to the permissions the App grants
+- [fix(content): stop foreign develop to master PRs from blocking promotion](https://github.com/logos-co/logos-web/pull/532)
+- [fix(web): raise the press snapshot test timeout](https://github.com/logos-co/logos-web/pull/525)
+- [fix(repo): point @repo/media at the locked Playwright version](https://github.com/logos-co/logos-web/pull/521)
+
 
 ## Out of scope for Q4
 
