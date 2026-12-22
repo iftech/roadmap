@@ -26,6 +26,12 @@ The unit's work directly supports IFT's strategic objective of scaling project c
 * [[web/ift/2027q1-infra|infra]]
 * [[web/ift/2027q1-seo-geo|seo-geo]]
 
+### `status:`
+
+* [[web/status/2027q1-community-curation|community-curation]]
+* [[web/status/2027q1-status-wallet-extension|status-wallet-extension]]
+* [[web/status/2027q1-status-website|status-website]]
+
 ### `logos:`
 
 * [[web/logos/2027q1-logos-website|logos-website]]
