@@ -5,14 +5,14 @@ tags:
   - "web"
   - "logos"
 draft: false
-description: Refresh core Logos website pages, deliver the Node Programme launch pages, support the PriFi campaign, and publish new case studies.
+description: Refresh core Logos website pages, deliver the Node Programme launch pages, support the PriFi campaign, publish new case studies, and handle smaller Comms requests.
 ---
 
 `ift-ts:web:logos:2027q1-logos-website-comms`
 
 ## Description
 
-Support the Logos Comms team's Q1 2027 requests for logos.co. January work covers the core website refresh and Node Programme launch pages. The tentative PriFi campaign runs from February into April, and new case studies will be published throughout the quarter.
+Support the Logos Comms team's Q1 2027 requests for logos.co. January work covers the core website refresh and Node Programme launch pages. The tentative PriFi campaign runs from February into April, and new case studies will be published throughout the quarter. Smaller Comms requests are also handled all quarter.
 
 ## Task List
 
@@ -83,3 +83,20 @@ Continue publishing new Logos case studies throughout the quarter as Comms suppl
 #### Deliverables
 
 - New case study pages published on logos.co and linked from the Case Studies index.
+
+### Maintenance and ad hoc requests
+
+- fully qualified name: `ift-ts:web:logos:2027q1-logos-website-comms:maintenance`
+- owner: Jinho/JulesFiliot
+- status: not started
+- start-date: 2027/01/01
+- end-date: 2027/03/31
+
+#### Description
+
+Keep the pages and content that the Comms team manages on logos.co up to date, and handle the team's smaller requests by priority and capacity. This covers copy, image, and link changes, legal page updates, articles and podcasts, and small additions to existing pages. General upkeep of logos.co is tracked under [[web/logos/2027q1-logos-website|Logos Website]].
+
+#### Deliverables
+
+- Content updates and small changes requested by Comms, published on logos.co and checked by the team.
+- An issue for each larger request, with the scope agreed with Comms.

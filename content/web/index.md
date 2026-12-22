@@ -24,7 +24,10 @@ The unit's work directly supports IFT's strategic objective of scaling project c
 
 * [[web/ift/2027q1-admin-acid|admin-acid]]
 * [[web/ift/2027q1-agentic-workflow|agentic-workflow]]
+* [[web/ift/2027q1-demos|demos]]
+* [[web/ift/2027q1-e2e-testing|e2e-testing]]
 * [[web/ift/2027q1-infra|infra]]
+* [[web/ift/2027q1-maintenance|maintenance]]
 * [[web/ift/2027q1-seo-geo|seo-geo]]
 
 ### `status:`
