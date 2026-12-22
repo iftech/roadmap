@@ -24,6 +24,7 @@ The unit's work directly supports IFT's strategic objective of scaling project c
 
 * [[web/ift/2027q1-agentic-workflow|agentic-workflow]]
 * [[web/ift/2027q1-infra|infra]]
+* [[web/ift/2027q1-seo-geo|seo-geo]]
 
 ### `logos:`
 
