@@ -96,6 +96,10 @@ Add regression coverage for fixes and update usage documentation when behavior c
 - [Warn when a package comes from another repository than its package li…](https://github.com/nim-lang/nimble/pull/1962)
 - [Check downloaded Nim archives against their published checksums](https://github.com/nim-lang/nimble/pull/1961)
 - Released Nimble 0.28.1.
+- [Build every macOS binary in one binaries job](https://github.com/nim-lang/nimble/pull/1974)
+- [Extract llvm-mingw without unzip in the binaries workflow](https://github.com/nim-lang/nimble/pull/1973)
+- [Solve the requirements of an installed package's active features](https://github.com/nim-lang/nimble/pull/1972)
+- [Refresh a stale package list when a dependency isn't in it](https://github.com/nim-lang/nimble/pull/1971)
 
 ### CI integration review
 

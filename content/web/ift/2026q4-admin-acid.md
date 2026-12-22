@@ -23,9 +23,9 @@ Work arrives from operators and stakeholders during the quarter, so scope is agr
 
 * fully qualified name: `ift-ts:web:ift:2026q4-admin-acid:notion-infrastructure`
 * owner: JulesFiliot
-* status: in progress (10%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 
@@ -43,9 +43,9 @@ Absorb Notion API version bumps and deprecations, repair syncs that drift when o
 
 * fully qualified name: `ift-ts:web:ift:2026q4-admin-acid:notion-emailing`
 * owner: JulesFiliot
-* status: in progress (50%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/21
 
 #### Description
 
@@ -67,11 +67,15 @@ Ship the template and trigger changes stakeholders request during the quarter, a
 - [feat(newsletters): verify hCaptcha on subscribe](https://github.com/acid-info/admin-acid.logos.co/pull/150)
 - [fix(cors): allow nimbus.team origin](https://github.com/acid-info/admin-acid.logos.co/pull/155)
 - Restored welcome emails for Logos Newsletter and Regional Newsletter signups in [newsletter auto-replies](https://admin-acid.logos.co/forms/auto-reply).
+- [fix(newsletters): restore the nimbus.team signup](https://github.com/acid-info/admin-acid.logos.co/issues/151)
+- Restored nimbus.team newsletter signups after Infra fixed the admin-acid production image build.
+- Activated the nightly email-template backup in production using the [template export endpoint](https://admin-acid.logos.co/api/email-templates/export).
+- Enabled Marina's welcome email for [Node Programme](https://logos.co/node-programme) newsletter signups through the [auto-reply templates](https://admin-acid.logos.co/forms/auto-reply), and tested it in production.
 
 ### Ad hoc requests
 
 * fully qualified name: `ift-ts:web:ift:2026q4-admin-acid:ad-hoc-requests`
-* owner: JulesFiliot
+* owner: Jinho/JulesFiliot
 * status: done
 * start-date: 2026/10/01
 * end-date: 2026/10/20
@@ -132,3 +136,10 @@ Create a dedicated roadmap task when a request grows into a substantial project.
 - [ci(image-scan): scan only when image inputs change](https://github.com/acid-info/admin-acid.logos.co/pull/157)
 - Fixed local events after correcting the Luma API key with new Infra environment variables.
 - Reconciled the November Logos security checklist and documented completed fixes and remaining follow-ups in the December scan.
+- [fix(local-events): keep editor line breaks and link to the Ghost admin](https://github.com/acid-info/admin-acid.logos.co/pull/160)
+- [fix(local-events): make the tag pattern parseable by Semgrep](https://github.com/acid-info/admin-acid.logos.co/pull/163)
+- [fix(runtime): update Node to 24.24.0 and drop apk upgrade](https://github.com/acid-info/admin-acid.logos.co/pull/162)
+- [fix(deps): update semver for GHSA-rfgr-cjwv-66j6](https://github.com/acid-info/admin-acid.logos.co/pull/164)
+- [fix(security): ignore unreachable Redis busybox CVEs until 2027-01-08](https://github.com/acid-info/admin-acid.logos.co/pull/165)
+- [fix(rate-limit): key client quotas on X-Real-IP](https://github.com/acid-info/admin-acid.logos.co/pull/167)
+- [fix(auth): key login quotas on the signed-in user](https://github.com/acid-info/admin-acid.logos.co/pull/168)

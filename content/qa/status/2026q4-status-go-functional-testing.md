@@ -22,7 +22,7 @@ The maintenance and coverage tasks below continue the Q3 direction; concrete sce
 ### Maintenance
 
 * fully qualified name: `ift-ts:qa:status:2026q4-status-go-functional-testing:maintenance`
-* owner: Nastya
+* owner: Nastya/Radek
 * status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/14
@@ -41,6 +41,7 @@ Investigate failing or flaky tests, update fixtures and the Python SDK where nee
 - [status-im/status-go#7916](https://github.com/status-im/status-go/pull/7916) fix(wallet): omit relay API key on testnet
 - [status-im/status-go#7965](https://github.com/status-im/status-go/pull/7965) fix(functional-tests): time out the backend health check
 - [ci: go tool gotestsum](https://github.com/status-im/status-go/pull/8087)
+- [test(reliability): use local fleet](https://github.com/status-im/status-go/pull/8221)
 
 ### Functional test coverage
 
@@ -82,3 +83,5 @@ Select concrete scenarios from the existing backlog and issues found during desk
 - [test(functional): self chat test](https://github.com/status-im/status-go/pull/8148)
 - [tests: defer sends and close accounts](https://github.com/status-im/status-go/pull/8178)
 - [test(functional): cover community SDS periodic sync and hash-fetch recovery](https://github.com/status-im/status-go/pull/8177)
+- [test(functional): keep ENS register pending until the block is mined](https://github.com/status-im/status-go/pull/8230)
+- [test(functional): start thread from album](https://github.com/status-im/status-go/pull/8218)

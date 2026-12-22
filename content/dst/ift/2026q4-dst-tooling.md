@@ -62,6 +62,10 @@ Should be made general when possible.
     - [iftech/10ksim#466](https://github.com/iftech/10ksim/pull/466) Remove tests that restate the code
     - [Remove the jswaku experiment and hand-applied waku and nimlibp2p manifests](https://github.com/iftech/10ksim/pull/468)
     - [Waku builders for lightpush and filter servers and edge clients](https://github.com/iftech/10ksim/pull/414)
+    - [fix(deployments): drain parallel tasks before cleanup and prepare missing namespaces](https://github.com/iftech/10ksim/pull/475)
+    - [Experiment reservations](https://github.com/iftech/10ksim/pull/481)
+    - [Publish a run summary: delivery check and latency](https://github.com/iftech/10ksim/pull/469)
+    - [Wait for a dashboard create that is still being processed](https://github.com/iftech/10ksim/pull/472)
 - Reports:
 - Other:
     - Added an interactive message-propagation view for nim-libp2p runs.
