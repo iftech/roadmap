@@ -20,6 +20,11 @@ The unit's work directly supports IFT's strategic objective of scaling project c
 
 ## 2027q1
 
+### `ift:`
+
+* [[web/ift/2027q1-agentic-workflow|agentic-workflow]]
+* [[web/ift/2027q1-infra|infra]]
+
 ### `logos:`
 
 * [[web/logos/2027q1-logos-website|logos-website]]
