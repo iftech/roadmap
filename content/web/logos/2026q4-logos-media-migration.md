@@ -191,11 +191,13 @@ Track old URLs moving to redirect status and new `/media` URLs becoming the inde
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:strapi-to-logos-cms`
 - owner: JulesFiliot
-- status: in progress (70%)
+- status: in progress (90%)
 - start-date: 2026/11/26
 - end-date: 2026/12/31
 
 #### Description
+
+Continues in Q1 2027: [[web/logos/2027q1-logos-media-migration|2027q1-logos-media-migration]].
 
 Articles and podcast episodes are still written in Strapi at `cms-press.logos.co`, and `apps/web` fetches them over GraphQL at build time. Move every Strapi feature into the Logos CMS (`apps/cms`) so all Logos media work lives in one place: records stored as files under `content/press/**` like every other content type, previewed in the admin, and published to `dev.logos.co` and `logos.co` from a button.
 
