@@ -61,8 +61,8 @@ Compare results with old status-go.
 ### Logos delivery integration
 
 * fully qualified name: `ift-ts:dst:status:2026q4-status-evaluation:logos-delivery-integration`
-* owner: TBD
-* status: not started
+* owner: Alberto
+* status: in progress (50%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -71,5 +71,4 @@ Compare results with old status-go.
 Compare results with old status-go.
 
 #### Deliverables
-- Github PRs:
-- Documents:
+- Added communities to the Status benchmarks and ran 8-hour and 24-hour experiments using the Logos Delivery backend.

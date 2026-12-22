@@ -142,3 +142,5 @@ Prototype an AI code analysis workflow covering:
 - [iftech/qa-audits#48](https://github.com/iftech/qa-audits/issues/48) \[REPORT\] \[RFP-004\] Privacy-Preserving Decentralized Exchange (DEX): QA audit report (lez-programs@1cfaa5e)
 - [feat(memory): per-repository memory limits, admission by memory, start gap](https://github.com/iftech/bork/pull/25)
 - [feat(audit): reader budgets for a finding's text](https://github.com/iftech/bork/pull/27)
+- [feat(audit): audit-guide, a guide's steps run on a target over ssh](https://github.com/iftech/bork/pull/28)
+- [\[REPORT\] Run a Logos node guide / Logos Docs: QA audit report (logos-docs@5c51724)](https://github.com/iftech/qa-audits/issues/153)

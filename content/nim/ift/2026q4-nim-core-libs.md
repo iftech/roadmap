@@ -72,6 +72,7 @@ Triage issues, address regressions and compatibility problems, support downstrea
 - [Fix flaky autobahn tests](https://github.com/status-im/nim-websock/pull/205)
 - [`isRelativeTo`: fix for paths on different drive or network on Windows](https://github.com/nim-lang/Nim/pull/26571)
 - [nimsuggest: don't recompile a module on every query when its buffer is unchanged](https://github.com/nim-lang/Nim/pull/26446)
+- [Add Nim 2.4.2 and Nim 2.4.4.](https://github.com/docker-library/official-images/pull/23033)
 
 ### Nimlangserver improvements
 
@@ -222,6 +223,12 @@ Aim to benefit from incremental compilation and other applicable Nimony-related 
 - [fixes #26980; IC: `up references do not agree` error when a generic with closures is emitted into several modules](https://github.com/nim-lang/Nim/pull/26981)
 - [fixes #26927, #26928, #26933, #26934; IC compiling errors](https://github.com/nim-lang/Nim/pull/26962)
 - [fixes #26972, #26973; closure is lost when assigned through a lifted hook on `refc`](https://github.com/nim-lang/Nim/pull/26974)
+- [Fix test missing import](https://github.com/status-im/nim-json-rpc/pull/313)
+- [Fix conflicting blst types when `blst.h` is included before `blscurve`](https://github.com/status-im/nim-blscurve/pull/201)
+- [Fix misc compile errors](https://github.com/status-im/nimbus-eth1/pull/5361)
+- [IC: escape `.` in field names](https://github.com/nim-lang/Nim/pull/27064)
+- [IC: fix signature type name collisions](https://github.com/nim-lang/Nim/pull/27061)
+- [fixes #27004; IC: `expression has no type` for a generic call returning a recursive generic type](https://github.com/nim-lang/Nim/pull/27062)
 
 ### Nim lint
 
@@ -274,3 +281,7 @@ Provide initial rules for IFT projects, such as flagging `asyncSpawn`, with seve
 - [lint: no global values](https://github.com/iftech/nim-lint/issues/13)
 - [ci(lint): Add a check for global vars usage](https://github.com/iftech/nim-libp2p/pull/3673)
 - Released Nim Lint [1.3.0, 1.3.1 and 1.3.2](https://iftech.github.io/nim-lint/changelog.html), adding configurable lint strategies and a global-variable check.
+- [Checks: Add a TO&#68;O comment check.](https://github.com/iftech/nim-lint/pull/28)
+- [feat(action): remove old findings](https://github.com/iftech/nim-lint/pull/33)
+- Released Nim Lint 1.3.3 and 1.3.4.
+- [Add the implicit result check to the stock checks](https://github.com/iftech/nim-lint/commit/759c81590d8917dee44ed1930c0729241f2b5d27)

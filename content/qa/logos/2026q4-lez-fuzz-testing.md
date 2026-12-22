@@ -40,3 +40,7 @@ Keep targets compatible with upstream changes and preserve useful corpus handlin
 - [logos-blockchain/lez-fuzzing#40](https://github.com/logos-blockchain/lez-fuzzing/pull/40) chore: automated weekly corpus update
 - [logos-blockchain/lez-fuzzing#41](https://github.com/logos-blockchain/lez-fuzzing/pull/41) chore: automated weekly corpus update
 - [logos-blockchain/lez-fuzzing#42](https://github.com/logos-blockchain/lez-fuzzing/pull/42) chore: automated weekly corpus update
+- [chore: sync with LEZ actors, rotating signing keys and transaction receipts](https://github.com/logos-blockchain/lez-fuzzing/pull/48)
+- [fix: make weekly AFL++ corpus minimisation work](https://github.com/logos-blockchain/lez-fuzzing/pull/49)
+- [chore: automated weekly corpus update](https://github.com/logos-blockchain/lez-fuzzing/pull/50)
+- [ci: run the corpus update monthly instead of weekly](https://github.com/logos-blockchain/lez-fuzzing/pull/51)

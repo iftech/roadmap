@@ -105,6 +105,7 @@ Compare service discovery and discv5 in network-wide and node-to-node discovery 
 
 #### Deliverables
 - Code:
+    - [feat(waku): add shared infrastructure for discovery experiments](https://github.com/iftech/10ksim/pull/476)
 - Reports:
     - [Service discovery vs discv5 report](https://app.notion.com/p/Service-discovery-vs-Discv5-4258f96fb65c80df97dec31b181a5c5e)
 - Other:
@@ -115,3 +116,4 @@ Compare service discovery and discv5 in network-wide and node-to-node discovery 
     - Created new measurements and plots for the service-discovery comparison.
     - Improved the second discovery experiment with deployment settling time, updated measurements and plots, and separate detection of intentional and accidental service discoveries.
     - Reran longer service-discovery versus discv5 experiments with updated versions. Both experiments produced clearer comparisons; the first still showed issues between minutes 15 and 30.
+    - Repeated the service-discovery versus discv5 experiments over QUIC with 1,500 nodes per scenario and updated the comparison report.

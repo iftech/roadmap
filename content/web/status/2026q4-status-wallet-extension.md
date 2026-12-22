@@ -21,7 +21,7 @@ Select concrete work with stakeholders as needs arise and record scope and accep
 ### Maintenance
 
 * fully qualified name: `ift-ts:web:status:2026q4-status-wallet-extension:maintenance`
-* owner: Jules
+* owner: Jinho/JulesFiliot
 * status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/15
@@ -56,6 +56,7 @@ Investigate production failures reported by users or stakeholders and ship hotfi
 - [status-im/status-web#1383](https://github.com/status-im/status-web/pull/1383) fix(wallet): ignore provider requests from sandboxed documents
 - [fix(wallet): show requesting origin in approval popup](https://github.com/status-im/status-web/pull/1358)
 - [Security checklist](https://github.com/acid-info/security-checks/issues/1)
+- [fix(e2e): expand the compacted origin in the requesting-origin test](https://github.com/status-im/status-web/pull/1432)
 
 ### Ad hoc requests
 

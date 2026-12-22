@@ -96,6 +96,9 @@ Perform exploratory and regression testing, test new features in each release, a
 - [\[QA - Mobile & Desktop\] Zero onboarding: security](https://github.com/status-im/status-app/issues/23491)
 - Prepared the Status 2.40 regression list and pilot test-day site.
 - [status-app#23553](https://github.com/status-im/status-app/pull/23553) removed the zero-onboarding test switch used to start the Android tests.
+- [\[QA - Mobile & Desktop\] Threads: exploratory](https://github.com/status-im/status-app/issues/22564)
+- [test(manual): add the manual regression test cases and charters](https://github.com/status-im/status-app/pull/23661)
+- Ran the Threads Android lab checks for issues [#22564](https://github.com/status-im/status-app/issues/22564) and [#23134](https://github.com/status-im/status-app/issues/23134); no blockers were found in those checks.
 
 ### Maintenance
 
@@ -136,6 +139,7 @@ Address flaky tests and assist developers with test changes in pull requests as 
 - [ci(e2e): run the Android gate in the nightly](https://github.com/status-im/status-app/pull/23569)
 - [fix(e2e_appium): reach the chat list before checking the Messages landing](https://github.com/status-im/status-app/pull/23585)
 - [ci(ai-review): drop the author association check](https://github.com/status-im/status-app/pull/23572)
+- [fix(e2e_appium): reach Welcome from the silent profile](https://github.com/status-im/status-app/pull/23677)
 
 ### Coverage for existing features
 
@@ -157,6 +161,13 @@ Prioritize gaps with the Status team based on user impact and the feasibility of
 - Wrote four Android thread end-to-end tests that pass on the test build.
 - [status-im/status-app#22849](https://github.com/status-im/status-app/pull/22849) test(e2e_appium): share to Status on Android
 - Wrote a script listing mobile features with and without end-to-end test coverage.
+- [test(threads): mobile coverage for QA tree 22527](https://github.com/status-im/status-app/pull/23737)
+- [test(functional): cover threads in local backups](https://github.com/status-im/status-go/pull/8119)
+- [test(functional): cover incoming thread search](https://github.com/status-im/status-go/pull/8120)
+- [test(protocol): cover incoming thread pins](https://github.com/status-im/status-go/pull/8121)
+- [test(e2e_appium): open a thread from its card and from the chat list](https://github.com/status-im/status-app/pull/23747)
+- [test(functional): mark the thread root tests with T40](https://github.com/status-im/status-go/pull/8238)
+- [test(threads): check thread messages use their parent chat's encryption](https://github.com/status-im/status-go/pull/8239)
 
 ### Framework improvements
 

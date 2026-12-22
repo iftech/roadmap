@@ -22,7 +22,7 @@ TBD
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-logos-core-consulting:consulting`
 * owner: Gabe
-* status: in progress (80%)
+* status: in progress (88%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -42,3 +42,5 @@ Maintain the Logos libp2p module interfaces used by Logos Core. Fix service-disc
 - [logos-co/logos-libp2p-module#128](https://github.com/logos-co/logos-libp2p-module/pull/128) fix(stream): log the submit failure reason in callAsync
 - [feat(cbind): separate tcp and quic transport flags](https://github.com/iftech/nim-libp2p/pull/3561)
 - [fix(cbind): service_disco_register_interest replies false for a repeated interest](https://github.com/iftech/nim-libp2p/pull/3646)
+- [fix(service-disco): return partial lookup results at a deadline](https://github.com/logos-co/logos-libp2p-module/pull/137)
+- [fix(cbind): fail service discovery calls after service_disco_stop](https://github.com/iftech/nim-libp2p/pull/3677)
