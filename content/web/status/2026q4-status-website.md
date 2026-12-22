@@ -83,6 +83,7 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [fix(ci): run Playwright reviewers on pull_request](https://github.com/status-im/status-web/pull/1427)
 - [fix(status.app): stop 500s on malformed share links](https://github.com/status-im/status-web/pull/1436)
 - [fix(status-js): accept unpadded and zero-member url data](https://github.com/status-im/status-web/pull/1435)
+- [fix(hub): find the unlock receiver without scanning the whole chain](https://github.com/status-im/status-web/pull/1437)
 
 ### Website revamp: UI design and copy update
 

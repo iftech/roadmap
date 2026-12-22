@@ -56,6 +56,9 @@ Report bugs and release risks and verify fixes with the Status team.
 - [test_spellingMenu_extensionClearsEntireUnderline fails from time to time](https://github.com/status-im/status-app/issues/23634)
 - [Settings sync right after local pairing is sent without a prekey bundle and never applied on the paired device](https://github.com/status-im/status-app/issues/23606)
 - [SIGSEGV: read from nil while loading fees if test.eth-rpc.status.im is down](https://github.com/status-im/status-app/issues/23577)
+- [Windows benchmark pushes to status-app-benchmarks rejected because of unsigned commits](https://github.com/status-im/infra-ci/issues/299)
+- [EFP feature](https://github.com/status-im/status-app/issues/20618)
+- [Private Transactions POC](https://github.com/status-im/status-app/issues/19700)
 
 ### Maintenance
 
@@ -119,6 +122,13 @@ Assist developers with test changes in pull requests.
 - [chore(@e2e): fix nightly failures](https://github.com/status-im/status-app/pull/23584)
 - [chore(@e2e): fix race condition in benchmarks test](https://github.com/status-im/status-app/pull/23557)
 - [chore(@e2e): bump benchmarks test timeout](https://github.com/status-im/status-app/pull/23552)
+- [chore(@e2e): deep links cleanup](https://github.com/status-im/status-app/pull/23733)
+- [chore(@e2e): add a skill for writing desktop tests](https://github.com/status-im/status-app/pull/23736)
+- [chore(@e2e): fix deep links tests](https://github.com/status-im/status-app/pull/23732)
+- [tests(@e2e): fix derivation path selection](https://github.com/status-im/status-app/pull/23716)
+- [tests(@e2e): fix nightly logos-delivery flake on community tokens](https://github.com/status-im/status-app/pull/23703)
+- [chore(@e2e): extend tests scope in PR](https://github.com/status-im/status-app/pull/23672)
+- [test(e2e): enable back swap and bridge tests](https://github.com/status-im/status-app/pull/23656)
 
 ### Performance tests for desktop application on Windows
 
@@ -181,6 +191,9 @@ Choose scenarios as feature scope and the automation backlog are clarified with 
 - [tests(@qml): search content types and browser clear data](https://github.com/status-im/status-app/pull/23603)
 - [tests: add test for syncing devices with already existing profile and some regression UI tests](https://github.com/status-im/status-app/pull/23595)
 - [tests(@e2e): zero onboarding tests](https://github.com/status-im/status-app/pull/23553)
+- [test(ens): cover search, list rows, and ENS UI](https://github.com/status-im/status-app/pull/23714)
+- [tests: start thread from payment request](https://github.com/status-im/status-app/pull/23673)
+- [tests(@e2e): fix nightly failure and add missing coverage](https://github.com/status-im/status-app/pull/23655)
 
 ### Performance tests for desktop application on Mac
 

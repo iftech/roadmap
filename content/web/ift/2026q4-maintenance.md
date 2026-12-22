@@ -78,3 +78,8 @@ Resolve shared infrastructure or tooling failures, coordinate with Infra where n
 - Updated the [Logos Research forum welcome post](https://forum.research.logos.co/t/welcome-to-logos-research/7), category names, logo and site title.
 - [chore(ci): replace the Vercel deploy workflow with native Git deploys](https://github.com/status-im/status-web/pull/1440)
 - [fix(ci): skip Vercel preview builds for develop merged into a branch](https://github.com/status-im/status-web/pull/1433)
+- [docs(web): add Q1 2027 Logos website roadmap from the Eco Dev team](https://github.com/iftech/roadmap/pull/580)
+- [Proposed an agentic workflow using Hermes or Paperclip](https://github.com/acid-info/web-weekly/issues/5)
+- [Proposed a tech community support program modeled on the Forward Deployed Engineer model](https://github.com/acid-info/web-weekly/issues/6)
+- [Restored IFT Pulse email alerts by updating SMTP credentials and closed the issue after agreeing to defer Discord alerts](https://github.com/acid-info/ift-pulse/issues/10)
+- [Updated Freequencies canonical URLs, language alternates, sitemap and social metadata to use `freequencies.xyz`. The new domain is still awaiting public DNS](https://github.com/acid-info/freequencies-web/pull/2)

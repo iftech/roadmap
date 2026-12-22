@@ -143,7 +143,7 @@ Keep the query string on every redirect. Do not redirect CMS preview, API, or as
 ### Remove legacy dependencies and retire the blog frontend
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:legacy-retirement`
-- owner: Jinho
+- owner: Jinho/JulesFiliot
 - status: done
 - start-date: 2026/11/09
 - end-date: 2026/12/21
@@ -165,6 +165,7 @@ When logs and workflow checks show that the legacy frontend is no longer require
 - [status-im/infra-sites#168](https://github.com/status-im/infra-sites/issues/168) Followed up with Infra on retiring the old blog after the redirects were configured; waiting for confirmation from the Comms team before requesting shutdown
 - Scraped the legacy business-unit blogs, migrated their content to Ghost, and shut down the old blog frontends.
 - [docs: remove obsolete media migration and OSS scanner documentation](https://github.com/logos-co/logos-web/pull/526)
+- [refactor(cms): remove legacy Waku blog and Strapi code from the CMS](https://github.com/logos-co/logos-web/issues/529)
 
 ### Monitor SEO, content integrity, and operational health
 
@@ -195,7 +196,7 @@ Track old URLs moving to redirect status and new `/media` URLs becoming the inde
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:strapi-to-logos-cms`
 - owner: Jinho/JulesFiliot
-- status: in progress (70%)
+- status: in progress (80%)
 - start-date: 2026/11/26
 - end-date: 2026/12/31
 
@@ -225,7 +226,12 @@ The work is planned in [logos-co/logos-web#375](https://github.com/logos-co/logo
 - [fix(content): stop foreign develop to master PRs from blocking promotion](https://github.com/logos-co/logos-web/pull/532)
 - [fix(web): raise the press snapshot test timeout](https://github.com/logos-co/logos-web/pull/525)
 - [fix(repo): point @repo/media at the locked Playwright version](https://github.com/logos-co/logos-web/pull/521)
-
+- [feat(cms): polish the press editor UI](https://github.com/logos-co/logos-web/issues/530)
+- [feat(cms): publish linked authors and tags with a press record](https://github.com/logos-co/logos-web/pull/543)
+- [feat(cms): show record states and plain publish actions](https://github.com/logos-co/logos-web/pull/549)
+- [fix(cms): press editor layout, pickers and author/tag/show fields](https://github.com/logos-co/logos-web/pull/546)
+- Released the press collections, shared renderer, live preview and one-click publishing to production and tested the flow end to end.
+- Imported 208 Strapi articles, 15 episodes and their 672 images into the repository.
 
 ## Out of scope for Q4
 

@@ -22,7 +22,7 @@ Validate release artifacts and maintain the existing smoke, UI, sandbox, and doc
 
 * fully qualified name: `ift-ts:qa:logos:2026q4-logos-basecamp:mcp-tests`
 * owner: Roman
-* status: in progress (50%)
+* status: in progress (55%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -54,6 +54,7 @@ Keep new scenarios compatible with the existing test framework and track any sco
 - [Test/MCP lifecycle L5: downgrade gate leads with warning wording](https://github.com/logos-co/logos-basecamp/pull/553)
 - [Test/MCP lifecycle L6: cancelling the upgrade gate keeps the old version](https://github.com/logos-co/logos-basecamp/pull/554)
 - [Test/MCP lifecycle L7: unresolvable dependency is surfaced](https://github.com/logos-co/logos-basecamp/pull/555)
+- Completed [Basecamp v0.4.2 manual testing](https://discord.com/channels/973324189794697286/1581961342020096051) without finding issues.
 
 ### Release validation
 

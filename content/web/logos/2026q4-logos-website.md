@@ -147,6 +147,11 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [fix(package): rename project to logos-web in package.json](https://github.com/logos-co/logos-web/pull/527)
 - [fix(content): point misrouted docs and sample app links at the right pages](https://github.com/logos-co/logos-web/pull/484)
 - [fix(content): update the node content for testnet v0.4](https://github.com/logos-co/logos-web/pull/483)
+- [Working with the Infra team regarding object storage and a CDN to move Logos and Status images and videos out of Git and reduce dependence on the CMS VM disk](https://github.com/status-im/infra-sites/issues/190)
+- [chore(cms): move CMS media out of Git and the VM](https://github.com/logos-co/logos-web/issues/528)
+- [docs(repo): sync docs with develop (up to 45051d7)](https://github.com/logos-co/logos-web/pull/535)
+- Organized the [Logos zines Umami statistics](https://docs.google.com/spreadsheets/d/12P-NlTurMqs5U-5tZ2oh_jBYSeKp9C5ESoCZrUssOks/edit?usp=sharing) for Santi.
+- Moved 6,914 UK Debt subscribers to the Logos newsletter, preserving the opt-out of 65 unsubscribed contacts.
 
 ### Past Present Future: content update and migration
 
@@ -258,6 +263,8 @@ Make the page more explanatory, expand its content, and focus it on conversion.
 - [fix(content): match the Basecamp wallet privacy copy to what the apps do](https://github.com/logos-co/logos-web/pull/482)
 - [fix(content): small accuracy fixes on the Basecamp and stack pages](https://github.com/logos-co/logos-web/pull/485)
 - [fix(content): say the Basecamp node runs on macOS and Linux](https://github.com/logos-co/logos-web/pull/481)
+- [content(basecamp): remove the Swap ETH and LEZ tokens guide link](https://github.com/logos-co/logos-web/pull/464)
+- [Basecamp download: after the file arrives, show the next steps for the person's system](https://github.com/logos-co/logos-web/issues/520)
 
 ### RFP and Lambda Prize landing page updates
 

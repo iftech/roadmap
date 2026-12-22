@@ -155,7 +155,7 @@ Test early negotiation and optimistic protocol selection ([PR 3216](https://gith
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:logos-libp2p-module-coverage`
 * owner: Radek
-* status: in progress (25%)
+* status: in progress (50%)
 * start-date: 2026/11/03
 * end-date: 2026/12/31
 
@@ -172,6 +172,15 @@ Identify missing test coverage in [logos-libp2p-module](https://github.com/logos
 - [cbind: service discovery durations that the binding accepts overflow and end the process](https://github.com/iftech/nim-libp2p/issues/3656)
 - [service-disco: message metrics label the type as ok(register) instead of register](https://github.com/iftech/nim-libp2p/issues/3670)
 - [cbind: service_disco_start does not restore adverts, and advertising them again fails](https://github.com/iftech/nim-libp2p/issues/3669)
+- [feat: expose service discovery config options](https://github.com/logos-co/logos-libp2p-module/pull/138)
+- [test(service disco): calls in the wrong state and advertiser registrations \[1\] + fix `discoRegisterInterest` return value](https://github.com/logos-co/logos-libp2p-module/pull/140)
+- [test(service-disco): start and stop, interest, calls after stop and random lookup \[2\]](https://github.com/logos-co/logos-libp2p-module/pull/142)
+- [test(service-disco): lookup, registrar waiting times and faster polls \[3\]](https://github.com/logos-co/logos-libp2p-module/pull/143)
+- [test(service-disco): ad contents, XPR helpers and node roles \[4\]](https://github.com/logos-co/logos-libp2p-module/pull/144)
+- [test(service-disco): improvements \[5\]](https://github.com/logos-co/logos-libp2p-module/pull/146)
+- [fix: reject NUL bytes in string arguments instead of cutting them](https://github.com/logos-co/logos-libp2p-module/pull/147)
+- [cbind: service_disco calls still run after service_disco_stop](https://github.com/iftech/nim-libp2p/issues/3675)
+- [service-disco: a serviceId with a NUL byte is cut short at the NUL](https://github.com/logos-co/logos-libp2p-module/issues/145)
 
 ### Unified Testing Migration
 

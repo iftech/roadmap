@@ -59,7 +59,8 @@ and ensure they don't happen again.
     - Confirmed the filter-stream fix in logos-delivery v0.41.0-rc.2 against v0.40.0 using 1 KB and 50 KB messages.
     - [Logos Delivery v0.41.0-rc.0 regression report](https://github.com/iftech/dst-reports/blob/main/logos-delivery-regression/v0.41.0/v0.41.0-rc.0.md)
     - [Logos Delivery v0.41.0-rc.2 regression report](https://github.com/iftech/dst-reports/blob/main/logos-delivery-regression/v0.41.0/v0.41.0-rc.2.md)
-
+    - [Logos Delivery v0.42.0-rc.0 regression report against v0.41.1](https://github.com/iftech/dst-reports/blob/main/logos-delivery-regression/v0.42.0/v0.42.0-rc.0.md)
+    - Completed follow-up Store message-copy runs and updated the regression report: the observed difference was run-to-run variation.
 
 ### Messaging API — General Availability
 * fully qualified name: `ift-ts:dst:logos:2026q4-messaging-evaluation:messaging-api`

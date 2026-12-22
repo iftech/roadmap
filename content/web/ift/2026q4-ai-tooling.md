@@ -127,3 +127,4 @@ Finish [acid-info/ai-docs-sync](https://github.com/acid-info/ai-docs-sync), whic
 - [status-im/status-web#1362](https://github.com/status-im/status-web/pull/1362) ci: scope ai-docs-sync write permissions to the job
 - [docs(repo): sync docs with master (up to 55e2bf6)](https://github.com/acid-info/ai-tools/pull/28)
 - [fix(ai-docs-sync): stop documenting how secrets are generated](https://github.com/acid-info/ai-tools/pull/27)
+- Restored the AI Docs Sync workflow by deleting its stale branch after failures since 11 December ([successful run](https://github.com/logos-co/logos-web/actions/runs/49567829333)).
