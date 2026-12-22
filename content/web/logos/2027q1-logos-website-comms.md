@@ -19,7 +19,7 @@ Support the Logos Comms team's Q1 2027 requests for logos.co. January work cover
 ### Website refresh
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website-comms:website-refresh`
-- owner: TBD
+- owner: Jinho
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/01/31
@@ -36,7 +36,7 @@ Redesign the homepage, About Us page, and Policy page with Comms. Update the pat
 ### Node Programme launch pages
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website-comms:node-programme-launch-pages`
-- owner: TBD
+- owner: Jinho
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/01/31
@@ -54,7 +54,7 @@ Build the public-facing pages requested by Comms for the planned January Node Pr
 ### PriFi campaign
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website-comms:prifi-campaign`
-- owner: TBD
+- owner: Jinho
 - status: not started
 - start-date: 2027/02/01
 - end-date: 2027/04/30
@@ -71,7 +71,7 @@ Support Comms' proposed gamified PriFi education campaign, with a tentative Febr
 ### Case studies
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website-comms:case-studies`
-- owner: TBD
+- owner: Jinho
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
