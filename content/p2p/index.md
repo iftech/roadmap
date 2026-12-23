@@ -14,6 +14,22 @@ Major future work items on nim-libp2p (also beyond this reporting period are cap
 
 [[p2p/preview|Roadmap Preview]]
 
+## 2027q1 `ift-ts:p2p:`
+
+### `ift:`
+
+* [[p2p/ift/2027q1-nimlibp2p-downstream-network-tuning|nimlibp2p-downstream-network-tuning]]
+* [[p2p/ift/2027q1-nimlibp2p-gossipsub-idontwant|nimlibp2p-gossipsub-idontwant]]
+* [[p2p/ift/2027q1-nimlibp2p-kademlia-provider-withdrawal|nimlibp2p-kademlia-provider-withdrawal]]
+* [[p2p/ift/2027q1-nimlibp2p-maintenance|nimlibp2p-maintenance]]
+* [[p2p/ift/2027q1-nimlibp2p-multistream-select-v2|nimlibp2p-multistream-select-v2]]
+* [[p2p/ift/2027q1-nimlibp2p-pkix-key-encoding|nimlibp2p-pkix-key-encoding]]
+* [[p2p/ift/2027q1-nimlibp2p-quic-handshake-errors|nimlibp2p-quic-handshake-errors]]
+* [[p2p/ift/2027q1-nimlibp2p-selectable-features|nimlibp2p-selectable-features]]
+* [[p2p/ift/2027q1-nimlibp2p-tls|nimlibp2p-tls]]
+* [[p2p/ift/2027q1-nimlibp2p-unified-testing-perf|nimlibp2p-unified-testing-perf]]
+* [[p2p/ift/2027q1-nimlibp2p-waggle|nimlibp2p-waggle]]
+
 ## 2026q4 `ift-ts:p2p:`
 
 ### `ift:`
