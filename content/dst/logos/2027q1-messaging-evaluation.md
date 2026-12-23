@@ -33,6 +33,8 @@ Verify that Edge clients keep receiving messages and that Store nodes archive an
 Repeat runs when differences could reflect normal variation.
 
 #### Deliverables
+- Code:
+- Report:
 
 
 ### RLN
@@ -50,6 +52,8 @@ Check whether messages within the limit reach subscribers and whether nodes reje
 Measure delivery latency and resource use as the number of publishers grows.
 
 #### Deliverables
+- Code:
+- Report:
 
 
 ### Store Sync
@@ -67,6 +71,8 @@ Start Store nodes with known gaps in their message histories.
 Measure how long synchronization takes and verify that each node recovers the expected messages.
 
 #### Deliverables
+- Code:
+- Report:
 
 
 ### Status logos delivery
@@ -85,3 +91,5 @@ Run the same Status chat and community benchmarks with `logos-delivery` and `go-
 Compare delivery latency, missing messages, duplicates and retransmissions during sustained traffic.
 
 #### Deliverables
+- Code:
+- Report:

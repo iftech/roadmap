@@ -32,6 +32,8 @@ Rerun affected scenarios after changes, when the team reports unexpected results
 Compare discovery times and success rates with previous runs under the same conditions.
 
 #### Deliverables
+- Code:
+- Report:
 
 
 ### Mix with Storage
@@ -48,6 +50,8 @@ Extend the [Storage experiment](https://github.com/iftech/10ksim/pull/454) to up
 Vary file size and concurrent client count, verify downloaded contents and record timeouts separately from integrity failures.
 
 #### Deliverables
+- Code:
+- Report:
 
 
 ### Mix with Delivery
@@ -64,4 +68,6 @@ Run the same Logos Delivery workload with Mix enabled and disabled.
 Keep the topology, message sizes and publish rate fixed to isolate the effect of routing messages through Mix.
 
 #### Deliverables
+- Code:
+- Report:
 

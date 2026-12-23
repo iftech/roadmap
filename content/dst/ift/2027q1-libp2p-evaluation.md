@@ -41,6 +41,8 @@ Measure delivery, latency, memory and bandwidth before, during and after a disru
 Repeat unexpected results and use Shadow to check whether they also occur in simulation.
 
 #### Deliverables
+- Code:
+- Report:
 
 
 ### Interoperability at scale
@@ -57,3 +59,5 @@ Agree on a second implementation and supported transports with the P2P team.
 Compare peer connectivity and message delivery in a mixed network against a nim-libp2p-only run of the same size.
 
 #### Deliverables
+- Code:
+- Report:

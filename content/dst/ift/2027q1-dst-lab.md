@@ -27,7 +27,7 @@ while allow provisioning to other teams dedicated machines if they are needed.
 
 ### Analyze current stack (recurrent)
 
-* fully qualified name: `ift-ts:dst:ift:2026q4-dst-lab:analyze-current-stack`
+* fully qualified name: `ift-ts:dst:ift:2027q1-dst-lab:analyze-current-stack`
 * owner: Gokul
 * status: not started
 * start-date: 2027/01/01
@@ -39,3 +39,5 @@ Study if changes are helpful and improve overall performance of the lab.
 Report findings with analysis and benchmarks of the results.
 
 #### Deliverables
+- Code:
+- Report:
