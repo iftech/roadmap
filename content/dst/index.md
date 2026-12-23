@@ -20,6 +20,24 @@ are not only effective but also maintain or improve system performance and scala
 
 [[dst/preview|Roadmap Preview]]
 
+## 2027q1 `ift-ts:dst:`
+---
+### `ift`
+* [[dst/ift/2027q1-dst-lab|dst-lab]]
+* [[dst/ift/2027q1-dst-tooling|dst-tooling]]
+* [[dst/ift/2027q1-libp2p-evaluation|libp2p-evaluation]]
+
+### `logos`
+* [[dst/logos/2027q1-anoncomms-evaluation|anoncomms-evaluation]]
+* [[dst/logos/2027q1-blockchain-evaluation|blockchain-evaluation]]
+* [[dst/logos/2027q1-logos-core-evaluation|logos-core-evaluation]]
+* [[dst/logos/2027q1-messaging-evaluation|messaging-evaluation]]
+* [[dst/logos/2027q1-storage-evaluation|storage-evaluation]]
+
+### `status`
+* [[dst/status/2027q1-status-evaluation|status-evaluation]]
+
+---
 ## 2026q4 `ift-ts:dst:`
 ---
 ### `ift`
