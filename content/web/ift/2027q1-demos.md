@@ -19,7 +19,7 @@ Show the organization what the Web team has shipped and collect feedback from ot
 ### IFT Townhall demos (recurring)
 
 - fully qualified name: `ift-ts:web:ift:2027q1-demos:ift-townhall`
-- owner: JulesFiliot
+- owner: JulesFiliot/Jinho
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31

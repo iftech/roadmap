@@ -19,7 +19,7 @@ Keep the published Status Wallet browser extension working, continuing from [[we
 ### Maintenance
 
 - fully qualified name: `ift-ts:web:status:2027q1-status-wallet-extension:maintenance`
-- owner: JulesFiliot
+- owner: JulesFiliot/Jinho
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
