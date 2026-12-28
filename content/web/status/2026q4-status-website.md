@@ -95,6 +95,8 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 
 #### Description
 
+Moved to Q1 2027: [[web/status/2027q1-status-website|2027q1-status-website]].
+
 Revamp the Status website UI and copy so they reflect the privacy focus of the app, based on requirements provided by Volodymyr.
 Start with the homepage hero banners, then rewrite copy substantially, replace images, adjust the colour palette towards a calmer, privacy-oriented tone, and recompose page sections.
 Reuse existing blocks (image and text, bullet lists) wherever possible, adding new blocks only when the requirements need them.
@@ -117,6 +119,8 @@ Assess the requirements with stakeholders before implementation and agree a ligh
 
 #### Description
 
+Moved to Q1 2027: [[web/status/2027q1-status-website|2027q1-status-website]].
+
 Measure and improve Status website performance, building on the existing ping dashboards.
 Evaluate content loading times across different locations for desktop and especially mobile, identify bottlenecks, and ship prioritized improvements.
 Run this work progressively, in parallel with the UI revamp where capacity allows.
@@ -137,6 +141,8 @@ Run this work progressively, in parallel with the UI revamp where capacity allow
 
 #### Description
 
+Moved to Q1 2027: [[web/status/2027q1-status-website|2027q1-status-website]].
+
 Simplify the Status website by removing old pages that are no longer relevant, keeping the site light.
 Check each candidate page's organic search traffic and ranking before removal, keeping or updating pages that still matter for search.
 Add redirects for removed pages where needed so existing links and search results do not break.
@@ -156,6 +162,8 @@ Add redirects for removed pages where needed so existing links and search result
 * end-date: 2026/12/31
 
 #### Description
+
+Moved to Q1 2027: [[web/status/2027q1-status-website|2027q1-status-website]].
 
 Translate the Status website into the six or seven languages currently supported by the Status app, once the new copy and site structure from the UI revamp are in place.
 Review the current state of website localization support and complete any missing implementation, since the site currently serves English only.

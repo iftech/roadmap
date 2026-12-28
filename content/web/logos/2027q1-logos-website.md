@@ -5,21 +5,38 @@ tags:
   - "web"
   - "logos"
 draft: false
-description: Support the Node Programme launch, improve Basecamp onboarding, scope a module catalogue, and update builder resources.
+description: Support the Node Programme launch, improve Basecamp onboarding, scope a module catalogue, update builder resources, and maintain logos.co.
 ---
 
 `ift-ts:web:logos:2027q1-logos-website`
 
 ## Description
 
-Support the Q1 2027 EcoDev and DevRel requests for logos.co. Plan website updates around the confirmed Node Programme launch requirements, improve the Basecamp onboarding journey, scope the module catalogue with EcoDev and Legal, and keep Get Started current.
+Support the Q1 2027 EcoDev and DevRel requests for logos.co. Plan website updates around the confirmed Node Programme launch requirements, improve the Basecamp onboarding journey, scope the module catalogue with EcoDev and Legal, and keep Get Started current. This page also covers the general maintenance of logos.co.
 
 ## Task List
+
+### Maintenance
+
+- fully qualified name: `ift-ts:web:logos:2027q1-logos-website:maintenance`
+- owner: Jinho/JulesFiliot
+- status: not started
+- start-date: 2027/01/01
+- end-date: 2027/03/31
+
+#### Description
+
+Keep logos.co and its integrations working as dependencies, content, and releases change. This covers security updates, release and download links, newsletter signups, the CMS, and production fixes. Requests from specific teams are tracked under [[web/logos/2027q1-logos-website-comms|Logos Website Comms]] and [[web/logos/2027q1-logos-website-movement|Logos Website Movement]], and tooling shared with other websites under [[web/ift/2027q1-maintenance|Web Maintenance & Support]].
+
+#### Deliverables
+
+- PRs in `logos-co/logos-web` for upkeep, dependency and security updates, and production fixes.
+- Release and download links updated with each Logos release.
 
 ### Get Started updates
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website:get-started`
-- owner: TBD
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -35,7 +52,7 @@ Work with DevRel to keep the Get Started page current as new builder resources a
 ### Node Programme launch support
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website:node-programme`
-- owner: TBD
+- owner: Jinho
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -52,7 +69,7 @@ Prepare the website updates needed to move the existing email sign-up page to th
 ### Basecamp onboarding
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website:basecamp-onboarding`
-- owner: TBD
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -70,7 +87,7 @@ Review the journey from the website's download button through installation and f
 ### Basecamp module catalogue discovery
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website:basecamp-module-catalogue`
-- owner: TBD
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
