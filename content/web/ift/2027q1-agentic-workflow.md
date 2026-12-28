@@ -21,7 +21,7 @@ Start small, with free or low-cost models, and measure the result. If the pilot 
 ### Web team agent workflow pilot
 
 - fully qualified name: `ift-ts:web:ift:2027q1-agentic-workflow:agent-workflow-pilot`
-- owner: Jinho/Jules
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -49,7 +49,7 @@ The use of Nemotron is not decided and is open to discussion, because NVIDIA log
 ### Security and dependency fixer
 
 - fully qualified name: `ift-ts:web:ift:2027q1-agentic-workflow:security-dependency-fixer`
-- owner: Jinho/Jules
+- owner: JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -70,7 +70,7 @@ Start with the nightly checks of [admin-acid.logos.co](https://github.com/acid-i
 ### Docs sync pull requests
 
 - fully qualified name: `ift-ts:web:ift:2027q1-agentic-workflow:docs-sync-merge`
-- owner: Jinho/Jules
+- owner: JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31

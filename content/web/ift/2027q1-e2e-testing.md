@@ -19,7 +19,7 @@ The browser tests built in [[web/ift/2026q4-e2e-testing|2026q4-e2e-testing]] che
 ### Maintenance
 
 - fully qualified name: `ift-ts:web:ift:2027q1-e2e-testing:maintenance`
-- owner: JulesFiliot
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31

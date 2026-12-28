@@ -58,7 +58,7 @@ Help the Movement team add a small advertisement block to the new wiki. The team
 ### Maintenance and ad hoc requests
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website-movement:maintenance`
-- owner: JulesFiliot
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31

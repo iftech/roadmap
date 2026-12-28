@@ -36,7 +36,7 @@ Keep logos.co and its integrations working as dependencies, content, and release
 ### Get Started updates
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website:get-started`
-- owner: TBD
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -52,7 +52,7 @@ Work with DevRel to keep the Get Started page current as new builder resources a
 ### Node Programme launch support
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website:node-programme`
-- owner: TBD
+- owner: Jinho
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -69,7 +69,7 @@ Prepare the website updates needed to move the existing email sign-up page to th
 ### Basecamp onboarding
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website:basecamp-onboarding`
-- owner: TBD
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -87,7 +87,7 @@ Review the journey from the website's download button through installation and f
 ### Basecamp module catalogue discovery
 
 - fully qualified name: `ift-ts:web:logos:2027q1-logos-website:basecamp-module-catalogue`
-- owner: TBD
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31

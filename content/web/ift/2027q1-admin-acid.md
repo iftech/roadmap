@@ -23,7 +23,7 @@ The logos.co forms that feed the funnel are part of the website and are tracked 
 ### Maintenance
 
 - fully qualified name: `ift-ts:web:ift:2027q1-admin-acid:maintenance`
-- owner: JulesFiliot
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -41,7 +41,7 @@ Keep the backend and its connections to Notion, Ghost, Luma, and the email servi
 ### Ad hoc requests
 
 - fully qualified name: `ift-ts:web:ift:2027q1-admin-acid:ad-hoc-requests`
-- owner: JulesFiliot
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31

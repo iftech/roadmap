@@ -105,7 +105,7 @@ Translations will be reviewed internally, with Jinho proofreading Korean, and us
 ### Maintenance
 
 - fully qualified name: `ift-ts:web:status:2027q1-status-website:maintenance`
-- owner: JulesFiliot
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
@@ -121,7 +121,7 @@ Keep status.app and its integrations working as dependencies, content, and app r
 ### Ad hoc features
 
 - fully qualified name: `ift-ts:web:status:2027q1-status-website:ad-hoc-features`
-- owner: JulesFiliot
+- owner: Jinho/JulesFiliot
 - status: not started
 - start-date: 2027/01/01
 - end-date: 2027/03/31
