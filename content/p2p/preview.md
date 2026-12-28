@@ -9,9 +9,6 @@ tags:
 
 
 ### 2026Q3 and beyond
-- Cross-compilation for mobile
-    - Enable nim-libp2p builds for arm64/aarch64 targeting Android/iOS
-    - Needed for integration into Status App.
 - Connection abstraction refactor
     - The current implementation of nim-libp2p includes abstractions that are difficult to understand, 
       which makes development and collaboration more challenging. 
@@ -29,20 +26,12 @@ The following items are not part of our current roadmap. They haven't been reque
     - [ble exploration by berty](https://berty.tech/fr/blog/bluetooth-low-energy/).
     - Low-power proximity-based connections over BLE, mostly relevant in mobile/offline-first contexts.
     - Not part of libp2p spec rn but has been explored in the ecosystem.
-- tls secure transport
-    - [spec](https://github.com/libp2p/specs/blob/master/secure-channels/tls.md). 
-    - Reuse standard TLS instead of Noise for encryption/auth.
 - tls/sni multiaddress support
 - webrtc-direct
     - [spec](https://github.com/libp2p/specs/blob/master/webrtc/direct.md). 
     - Connects peers via WebRTC datachannels without signaling servers. 
     - Useful for browser-to-native or p2p-web setups.
     - Available in js/go.
-- mdns discovery
-    - [spec](https://github.com/libp2p/specs/blob/master/discovery/mdns.md)
-    - local network peer discovery using multicast DNS. 
-    - Simplifies peer bootstrapping in LANs. 
-    - Trivial in theory, might depend on whether there are multicast DNS libraries in nim or having to implement one
 - wasm support
     - compile nim-libp2p to a wasm library for embedding in browser environments. 
     - no spec, but precedent exists in js-libp2p and rust efforts.
