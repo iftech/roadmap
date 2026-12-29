@@ -29,7 +29,7 @@ ensuring that nim-libp2p remains functional and usable for its primary users —
 
 * fully qualified name: `ift-ts:p2p:ift:2026q4-nimlibp2p-maintenance:maintenance`
 * owner: Richard/Vlado/Gabe
-* status: in progress (88%)
+* status: in progress (96%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -380,3 +380,20 @@ as issues arise during the quarter.
 - [fix(service-disco): reject a reply whose type does not match the request](https://github.com/iftech/nim-libp2p/pull/3682)
 - [fix(service-discovery): keep adverts across stop and start](https://github.com/iftech/nim-libp2p/pull/3671)
 - [Add Address Manager spec](https://github.com/libp2p/specs/pull/738)
+- [chore(metrics): standardize byte metric names](https://github.com/iftech/nim-libp2p/pull/3750)
+- [chore(ProtoCodec): move utilities close to type](https://github.com/iftech/nim-libp2p/pull/3762)
+- [feat(mdns): restrict mDNS discovery to addresses matching the datagram source IP](https://github.com/iftech/nim-libp2p/pull/3756)
+- [fix(PartialMessage): full-message delivery on topics without partial support](https://github.com/iftech/nim-libp2p/pull/3759)
+- [fix(identify): advertise all mounted protocol versions](https://github.com/iftech/nim-libp2p/pull/3758)
+- [chore(metrics): standardize duration on float second values](https://github.com/iftech/nim-libp2p/pull/3751)
+- [chore(metrics): fix counters with `_total` suffix](https://github.com/iftech/nim-libp2p/pull/3742)
+- [chore: metrics help text update](https://github.com/iftech/nim-libp2p/pull/3740)
+- [fix(gossipsub): metric types and score updates](https://github.com/iftech/nim-libp2p/pull/3739)
+- [feat: support AutoNAT v2 with hole punching](https://github.com/iftech/nim-libp2p/pull/3723)
+- [fix(connmanager): complete expected connections below the per-peer limit](https://github.com/iftech/nim-libp2p/pull/3733)
+- [test(gossipsub): replace polls that are true on entry with check](https://github.com/iftech/nim-libp2p/pull/3747)
+- [test(addr-mgr): await stub verifier events instead of polling](https://github.com/iftech/nim-libp2p/pull/3745)
+- [test(autotls): stubs fire an event on record](https://github.com/iftech/nim-libp2p/pull/3746)
+- [test(conn-mgr): plain check after awaited dial and drop](https://github.com/iftech/nim-libp2p/pull/3749)
+- [test(service-disco): drain admission probes instead of polling](https://github.com/iftech/nim-libp2p/pull/3748)
+- [perf(kad): default republish interval of 22h](https://github.com/iftech/nim-libp2p/pull/3731)

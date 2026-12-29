@@ -21,7 +21,7 @@ Prioritize release changes and agreed audit scopes, including threat-model updat
 
 * fully qualified name: `ift-ts:sec:ift:2027q1-internal-audit:logos-blockchain-security-review`
 * owner: Joo
-* status: not started
+* status: in progress (25%)
 * start-date: 2027/01/01
 * end-date: 2027/03/31
 
@@ -33,6 +33,11 @@ Audit Logos Blockchain releases, circuits, modules, and relevant dependencies, r
 
 - Security review reports and updated audit scopes.
 - Findings with severity, reproduction evidence, and remediation verification.
+- Reviewed logos-blockchain: 1 high, 1 medium, [#482](https://github.com/logos-co/audit-reports/issues/482), [#484](https://github.com/logos-co/audit-reports/issues/484) (@bacv)
+- Reviewed uplink: 1 critical, 4 high, 3 medium, 3 low, [#485](https://github.com/logos-co/audit-reports/issues/485) (jonesmarvin8)
+- Reviewed logos-zone-sdk: 7 high, 3 medium, 6 low, [#486](https://github.com/logos-co/audit-reports/issues/486) (@pradovic)
+- Reviewed logos-blockchain-circuit: 1 medium, [#487](https://github.com/logos-co/audit-reports/issues/487) (@thomaslavaur)
+- Reviewed logos-blockchain-module: 2 high, 3 medium, 2 low, [#494](https://github.com/logos-co/audit-reports/issues/494) (@strinnityk)
 
 ### Logos Execution Zone security review
 
@@ -72,7 +77,7 @@ Audit selected LEZ programs and RFP implementations, including financial logic a
 
 * fully qualified name: `ift-ts:sec:ift:2027q1-internal-audit:logos-messaging-security-review`
 * owner: Joo
-* status: not started
+* status: in progress (25%)
 * start-date: 2027/01/01
 * end-date: 2027/03/31
 
@@ -84,6 +89,8 @@ Review Delivery, Chat, and messaging integrations as their implementations evolv
 
 - Messaging security review reports for agreed releases and code changes.
 - Validated findings and remediation verification, with duplicate or false-positive results recorded.
+- Reviewed logos-chat: 1 high, [#490](https://github.com/logos-co/audit-reports/issues/490) (@jazzz)
+- Reviewed nim-ffi: 3 medium, 13 low, [#491](https://github.com/logos-co/audit-reports/issues/491) (@Ivansete-status)
 
 ### Logos Storage security review
 
@@ -106,7 +113,7 @@ Audit Logos Storage releases and relevant integration changes, reproduce securit
 
 * fully qualified name: `ift-ts:sec:ift:2027q1-internal-audit:logos-co-security-review`
 * owner: Joo
-* status: not started
+* status: in progress (25%)
 * start-date: 2027/01/01
 * end-date: 2027/03/31
 
@@ -118,6 +125,13 @@ Audit shared Logos components and tooling, including Basecamp, package managemen
 
 - Component security review reports and prioritized audit scopes.
 - Validated findings and remediation verification across reviewed components.
+- Reviewed logos-bitcoind-module: 1 high, 1 medium and 3 low, [#479](https://github.com/logos-co/audit-reports/issues/479) (@dlipicar)
+- Reviewed logos-logoscore-cli: 4 medium, 6 low, [#480](https://github.com/logos-co/audit-reports/issues/480) (@dlipicar)
+- Reviewed logos-execution-zone-module: 3 high, 3 medium, 9 low, [#481](https://github.com/logos-co/audit-reports/issues/481) (@Pravdyvy)
+- Reviewed logos-evm-signer-cli: 2 high, 1 medium, 1 low, [#488](https://github.com/logos-co/audit-reports/issues/488) (@dlipicar)
+- Reviewed logos-capability-module: 1 high, 2 medium, 2 low, [#489](https://github.com/logos-co/audit-reports/issues/489) (@dlipicar)
+- Reviewed nim-libp2p: 3 high, 13 medium, 1 low, [#492](https://github.com/logos-co/audit-reports/issues/492) (@richard-ramos)
+- Reviewed logos-chat-module: 2 high, 1 medium, 1 low, [#493](https://github.com/logos-co/audit-reports/issues/493) (@igor-sirotin)
 
 ### Logos Web security review
 

@@ -100,6 +100,10 @@ Add regression coverage for fixes and update usage documentation when behavior c
 - [Extract llvm-mingw without unzip in the binaries workflow](https://github.com/nim-lang/nimble/pull/1973)
 - [Solve the requirements of an installed package's active features](https://github.com/nim-lang/nimble/pull/1972)
 - [Refresh a stale package list when a dependency isn't in it](https://github.com/nim-lang/nimble/pull/1971)
+- [Adds boringssl](https://github.com/nim-lang/packages/pull/3672)
+- [Add a published package at a random place in packages.json](https://github.com/nim-lang/nimble/pull/1977)
+- [Start git and hg directly on Windows](https://github.com/nim-lang/nimble/pull/1976)
+- [Stop when a listed package's repository has another package](https://github.com/nim-lang/nimble/pull/1975)
 
 ### CI integration review
 

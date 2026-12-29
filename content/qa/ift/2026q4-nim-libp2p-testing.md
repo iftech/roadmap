@@ -155,7 +155,7 @@ Test early negotiation and optimistic protocol selection ([PR 3216](https://gith
 
 * fully qualified name: `ift-ts:qa:ift:2026q4-nim-libp2p-testing:logos-libp2p-module-coverage`
 * owner: Radek
-* status: in progress (50%)
+* status: in progress (60%)
 * start-date: 2026/11/03
 * end-date: 2026/12/31
 
@@ -181,6 +181,8 @@ Identify missing test coverage in [logos-libp2p-module](https://github.com/logos
 - [fix: reject NUL bytes in string arguments instead of cutting them](https://github.com/logos-co/logos-libp2p-module/pull/147)
 - [cbind: service_disco calls still run after service_disco_stop](https://github.com/iftech/nim-libp2p/issues/3675)
 - [service-disco: a serviceId with a NUL byte is cut short at the NUL](https://github.com/logos-co/logos-libp2p-module/issues/145)
+- [test(service-disco): REGISTER task lifetime, Rejected retries and kRegister slots \[1\]](https://github.com/iftech/nim-libp2p/pull/3727)
+- [test(service-disco): lookup quota, F_return replies and GET_ADS timeouts \[2\]](https://github.com/iftech/nim-libp2p/pull/3736)
 
 ### Unified Testing Migration
 
