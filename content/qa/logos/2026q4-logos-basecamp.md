@@ -22,7 +22,7 @@ Validate release artifacts and maintain the existing smoke, UI, sandbox, and doc
 
 * fully qualified name: `ift-ts:qa:logos:2026q4-logos-basecamp:mcp-tests`
 * owner: Roman
-* status: in progress (55%)
+* status: in progress (58%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 

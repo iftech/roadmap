@@ -96,9 +96,9 @@ TBD
 
 * fully qualified name: `ift-ts:dst:logos:2026q4-anoncomms-evaluation:discovery-vs-discv5`
 * owner: Alberto
-* status: in progress (99%)
+* status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/31
+* end-date: 2026/12/29
 
 #### Description
 Compare service discovery and discv5 in network-wide and node-to-node discovery experiments. Run both protocols against updated versions with longer observation windows, publish comparison results, and investigate remaining mid-run issues.
@@ -108,6 +108,8 @@ Compare service discovery and discv5 in network-wide and node-to-node discovery 
     - [feat(waku): add shared infrastructure for discovery experiments](https://github.com/iftech/10ksim/pull/476)
 - Reports:
     - [Service discovery vs discv5 report](https://app.notion.com/p/Service-discovery-vs-Discv5-4258f96fb65c80df97dec31b181a5c5e)
+    - Updated the service-discovery versus discv5 report with anoncomms feedback and the latest benchmark baseline.
+    - Published the [service-discovery versus discv5 comparison](https://forum.research.logos.co/t/comparison-between-logos-service-discovery-and-discv5/744), added connection-origin information and answered comments.
 - Other:
     - Implemented an experiment comparing service discovery with discv5.
     - Created an image with custom service-discovery changes for the comparison.

@@ -85,3 +85,4 @@ Select concrete scenarios from the existing backlog and issues found during desk
 - [test(functional): cover community SDS periodic sync and hash-fetch recovery](https://github.com/status-im/status-go/pull/8177)
 - [test(functional): keep ENS register pending until the block is mined](https://github.com/status-im/status-go/pull/8230)
 - [test(functional): start thread from album](https://github.com/status-im/status-go/pull/8218)
+- [test: cover recent wallet, ENS, pairing, and DNS changes](https://github.com/status-im/status-go/pull/8255)

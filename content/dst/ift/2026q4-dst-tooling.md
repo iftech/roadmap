@@ -66,6 +66,7 @@ Should be made general when possible.
     - [Experiment reservations](https://github.com/iftech/10ksim/pull/481)
     - [Publish a run summary: delivery check and latency](https://github.com/iftech/10ksim/pull/469)
     - [Wait for a dashboard create that is still being processed](https://github.com/iftech/10ksim/pull/472)
+    - [chore(dst): add 2027 Q1 roadmap commitments](https://github.com/iftech/roadmap/pull/583)
 - Reports:
 - Other:
     - Added an interactive message-propagation view for nim-libp2p runs.

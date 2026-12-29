@@ -25,7 +25,7 @@ Select concrete work with stakeholders as needs arise and record the scope and a
 - owner: Jinho/JulesFiliot
 - status: done
 - start-date: 2026/10/01
-- end-date: 2026/12/15
+- end-date: 2026/12/29
 
 #### Description
 
@@ -152,6 +152,16 @@ Investigate production failures and ship necessary hotfixes, coordinating shared
 - [docs(repo): sync docs with develop (up to 45051d7)](https://github.com/logos-co/logos-web/pull/535)
 - Organized the [Logos zines Umami statistics](https://docs.google.com/spreadsheets/d/12P-NlTurMqs5U-5tZ2oh_jBYSeKp9C5ESoCZrUssOks/edit?usp=sharing) for Santi.
 - Moved 6,914 UK Debt subscribers to the Logos newsletter, preserving the opt-out of 65 unsubscribed contacts.
+- [fix(vercel): build the site when the CMS requests a deploy](https://github.com/logos-co/logos-web/pull/574)
+- [fix(web): make the media feeds valid RSS and Atom](https://github.com/logos-co/logos-web/pull/577)
+- [fix(web): tighten page titles, descriptions and social tags](https://github.com/logos-co/logos-web/pull/578)
+- [fix(web): give the form pages a heading and clean up RFP bodies](https://github.com/logos-co/logos-web/pull/582)
+- [feat(web): enrich structured data on media pages](https://github.com/logos-co/logos-web/pull/579)
+- [feat(web): add structured data for FAQs, the book, zines and the glossary](https://github.com/logos-co/logos-web/pull/580)
+- [fix(web): redirect legacy URLs at the edge and add llms.txt](https://github.com/logos-co/logos-web/pull/581)
+- [docs(repo): sync docs with develop (up to c305f77)](https://github.com/logos-co/logos-web/pull/575)
+- [fix(web): read the new lambda prize amount format](https://github.com/logos-co/logos-web/pull/568)
+- Restored CMS-triggered Vercel builds and confirmed a successful [production publish](https://github.com/logos-co/logos-web/actions/runs/51358576192).
 
 ### Past Present Future: content update and migration
 
@@ -191,7 +201,7 @@ Document ownership, dependencies, and acceptance criteria before work that cross
 - owner: Jinho
 - status: done
 - start-date: 2026/10/12
-- end-date: 2026/12/15
+- end-date: 2026/12/29
 
 #### Description
 
@@ -213,6 +223,7 @@ Before implementation, collect the final PDF, approved copy and assets, and a de
 - [logos-co/logos-web#254](https://github.com/logos-co/logos-web/pull/254) fix(web): update LAN 02 with corrected PDF
 - [feat(web): add Local Area Network Issue 03](https://github.com/logos-co/logos-web/pull/415)
 - Published the [December Local Area Network issue](https://logos.co/zines/lan-03) with all 24 pages, a searchable reader, table of contents and original print PDF.
+- [fix(web): replace LAN 03 PDF with updated edition](https://github.com/logos-co/logos-web/pull/576)
 
 ### Node Program landing page
 

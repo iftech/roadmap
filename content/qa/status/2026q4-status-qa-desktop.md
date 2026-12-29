@@ -59,6 +59,8 @@ Report bugs and release risks and verify fixes with the Status team.
 - [Windows benchmark pushes to status-app-benchmarks rejected because of unsigned commits](https://github.com/status-im/infra-ci/issues/299)
 - [EFP feature](https://github.com/status-im/status-app/issues/20618)
 - [Private Transactions POC](https://github.com/status-im/status-app/issues/19700)
+- [Community member sees "You don’t have permission to view this channel." on unrestricted #general](https://github.com/status-im/status-app/issues/23780)
+- [feat(i18n): add Belarusian](https://github.com/status-im/status-app/pull/23781)
 
 ### Maintenance
 
@@ -129,6 +131,8 @@ Assist developers with test changes in pull requests.
 - [tests(@e2e): fix nightly logos-delivery flake on community tokens](https://github.com/status-im/status-app/pull/23703)
 - [chore(@e2e): extend tests scope in PR](https://github.com/status-im/status-app/pull/23672)
 - [test(e2e): enable back swap and bridge tests](https://github.com/status-im/status-app/pull/23656)
+- [test(e2e): stabilize saved address list checks after model refresh](https://github.com/status-im/status-app/pull/23810)
+- [test(e2e): open the needed community channel instead of waiting on the active chat](https://github.com/status-im/status-app/pull/23806)
 
 ### Performance tests for desktop application on Windows
 
@@ -194,6 +198,9 @@ Choose scenarios as feature scope and the automation backlog are clarified with 
 - [test(ens): cover search, list rows, and ENS UI](https://github.com/status-im/status-app/pull/23714)
 - [tests: start thread from payment request](https://github.com/status-im/status-app/pull/23673)
 - [tests(@e2e): fix nightly failure and add missing coverage](https://github.com/status-im/status-app/pull/23655)
+- [test(e2e): cover expandable StatusChatInput](https://github.com/status-im/status-app/pull/23823)
+- [test: cover recent wallet, ENS, and chat fixes](https://github.com/status-im/status-app/pull/23767)
+- [test(e2e): recovery phrase pairing fallback](https://github.com/status-im/status-app/pull/23779)
 
 ### Performance tests for desktop application on Mac
 

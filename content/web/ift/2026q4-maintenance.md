@@ -26,7 +26,7 @@ Shared AI workflow tooling is tracked separately under [[web/ift/2026q4-ai-tooli
 * owner: Jinho/JulesFiliot
 * status: done
 * start-date: 2026/10/01
-* end-date: 2026/12/15
+* end-date: 2026/12/29
 
 #### Description
 
@@ -83,3 +83,4 @@ Resolve shared infrastructure or tooling failures, coordinate with Infra where n
 - [Proposed a tech community support program modeled on the Forward Deployed Engineer model](https://github.com/acid-info/web-weekly/issues/6)
 - [Restored IFT Pulse email alerts by updating SMTP credentials and closed the issue after agreeing to defer Discord alerts](https://github.com/acid-info/ift-pulse/issues/10)
 - [Updated Freequencies canonical URLs, language alternates, sitemap and social metadata to use `freequencies.xyz`. The new domain is still awaiting public DNS](https://github.com/acid-info/freequencies-web/pull/2)
+- [docs(web): update Q1 2027 web dev requests](https://github.com/iftech/roadmap/pull/581)

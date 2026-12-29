@@ -196,7 +196,7 @@ Track old URLs moving to redirect status and new `/media` URLs becoming the inde
 
 - fully qualified name: `ift-ts:web:logos:2026q4-logos-media-migration:strapi-to-logos-cms`
 - owner: Jinho/JulesFiliot
-- status: in progress (80%)
+- status: in progress (90%)
 - start-date: 2026/11/26
 - end-date: 2026/12/31
 
@@ -232,6 +232,8 @@ The work is planned in [logos-co/logos-web#375](https://github.com/logos-co/logo
 - [fix(cms): press editor layout, pickers and author/tag/show fields](https://github.com/logos-co/logos-web/pull/546)
 - Released the press collections, shared renderer, live preview and one-click publishing to production and tested the flow end to end.
 - Imported 208 Strapi articles, 15 episodes and their 672 images into the repository.
+- [feat(cms): sort press articles and episodes newest first](https://github.com/logos-co/logos-web/pull/567)
+- [feat(cms): give editors one publish and one retract button for press records](https://github.com/logos-co/logos-web/pull/571)
 
 ## Out of scope for Q4
 

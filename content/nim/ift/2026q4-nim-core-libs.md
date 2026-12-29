@@ -39,7 +39,7 @@ Improve documentation tooling where it helps keep package documentation accurate
 ### Maintenance
 
 * fully qualified name: `ift-ts:nim:ift:2026q4-nim-core-libs:maintenance`
-* owner: Constantine
+* owner: Constantine/Esteban
 * status: done
 * start-date: 2026/10/01
 * end-date: 2026/12/31
@@ -73,6 +73,12 @@ Triage issues, address regressions and compatibility problems, support downstrea
 - [`isRelativeTo`: fix for paths on different drive or network on Windows](https://github.com/nim-lang/Nim/pull/26571)
 - [nimsuggest: don't recompile a module on every query when its buffer is unchanged](https://github.com/nim-lang/Nim/pull/26446)
 - [Add Nim 2.4.2 and Nim 2.4.4.](https://github.com/docker-library/official-images/pull/23033)
+- [Bump to v0.10.0](https://github.com/nitely/nim-normalize/pull/19)
+- [Ensure `raises: [], gcsafe`](https://github.com/nitely/nim-normalize/pull/18)
+- [Auto generate docs](https://github.com/nitely/nim-normalize/pull/17)
+- [Validate utf8 in debug mode](https://github.com/nitely/nim-normalize/pull/16)
+- [Remove deprecated APIs](https://github.com/nitely/nim-normalize/pull/15)
+- [Fix `isNF`](https://github.com/nitely/nim-normalize/pull/14)
 
 ### Nimlangserver improvements
 
@@ -174,12 +180,22 @@ Use the nim-web3 approach as the model for the LSP implementation:
 - [status-im/nim-chronos#741](https://github.com/status-im/nim-chronos/pull/741) Fix `POSIX_SPAWN` flags &amp; avoid inheriting `SIG_IGN` in spawned processes
 - [nim-lang/Nim#26798](https://github.com/nim-lang/Nim/pull/26798) `getTypeImpl`: copy field and parameter name nodes
 - [Refactor `getNimsuggestPathAndVersion`](https://github.com/nim-lang/langserver/pull/549)
+- [Small refactor for the progress api](https://github.com/nim-lang/langserver/pull/561)
+- [Show nimsuggest creation progress](https://github.com/nim-lang/langserver/pull/560)
+- [Remove nimsuggest startup timeout](https://github.com/nim-lang/langserver/pull/559)
+- [Add `maxNimsuggestInits` concurrency cap](https://github.com/nim-lang/langserver/pull/553)
+- [Add `nim.maxNimsuggestBuildProcesses` concurrency cap](https://github.com/nim-lang/langserver/pull/552)
+- [Filter supported file extensions](https://github.com/nim-lang/langserver/pull/558)
+- [Run nimble and nims in a new nimsuggest](https://github.com/nim-lang/langserver/pull/557)
+- [Multi-project entrypoints support](https://github.com/nim-lang/langserver/pull/551)
+- [Stop nimsuggest on exit signals](https://github.com/nim-lang/langserver/pull/555)
+- [Bump dependencies](https://github.com/nim-lang/langserver/pull/554)
 
 ### Nimlangserver and nimsuggest support for IFT projects
 
 * fully qualified name: `ift-ts:nim:ift:2026q4-nim-core-libs:ift-project-ide-support`
-* owner: TBD
-* status: not started
+* owner: Esteban
+* status: in progress (10%)
 * start-date: 2026/10/01
 * end-date: 2026/12/31
 
@@ -229,6 +245,7 @@ Aim to benefit from incremental compilation and other applicable Nimony-related 
 - [IC: escape `.` in field names](https://github.com/nim-lang/Nim/pull/27064)
 - [IC: fix signature type name collisions](https://github.com/nim-lang/Nim/pull/27061)
 - [fixes #27004; IC: `expression has no type` for a generic call returning a recursive generic type](https://github.com/nim-lang/Nim/pull/27062)
+- [fixes #27006; IC: proc taking a generic `distinct` type runs the instance for a different type argument](https://github.com/nim-lang/Nim/pull/27065)
 
 ### Nim lint
 
@@ -285,3 +302,8 @@ Provide initial rules for IFT projects, such as flagging `asyncSpawn`, with seve
 - [feat(action): remove old findings](https://github.com/iftech/nim-lint/pull/33)
 - Released Nim Lint 1.3.3 and 1.3.4.
 - [Add the implicit result check to the stock checks](https://github.com/iftech/nim-lint/commit/759c81590d8917dee44ed1930c0729241f2b5d27)
+- [Feature: Add checks for chronicles](https://github.com/iftech/nim-lint/pull/30)
+- [Feature/check silent exceptions](https://github.com/iftech/nim-lint/pull/38)
+- [Checks: patterns: Add `includeComments` setting (false by default).](https://github.com/iftech/nim-lint/pull/36)
+- [chore: Replace custom linters with stock ones, cover custom linters with tests](https://github.com/iftech/nim-libp2p/pull/3679)
+- Released [Nim Lint 1.3.5](https://iftech.github.io/nim-lint/changelog.html#changelog-Z1dot3dot5-december-23-2026).
